@@ -1,0 +1,204 @@
+{
+  "https://www.trivn-doosan-gaheung.com/assets/pdf/1127_%ED%8A%B8%EB%A6%AC%EB%B8%90%20%EA%B0%80%ED%9D%A5%20%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0_%EC%A0%84%EB%AC%B8%28841%201215%29.pdf": {
+    "sites": [
+      {
+        "name": "트리븐 가흥",
+        "address": "경상북도 영주시 가흥동 1059-10 일원",
+        "homes": "765세대",
+        "move": "2030.02",
+        "units": [
+          {
+            "name": "84A",
+            "area": 84.9772,
+            "count": 301,
+            "maxPrice": 52700
+          },
+          {
+            "name": "84B",
+            "area": 84.8065,
+            "count": 113,
+            "maxPrice": 49900
+          },
+          {
+            "name": "84C",
+            "area": 84.8909,
+            "count": 271,
+            "maxPrice": 55600
+          },
+          {
+            "name": "84D",
+            "area": 84.8894,
+            "count": 23,
+            "maxPrice": 55700
+          },
+          {
+            "name": "113",
+            "area": 113.9804,
+            "count": 57,
+            "maxPrice": 76100
+          }
+        ],
+        "point": {
+          "lat": 36.8205429691,
+          "lon": 128.6014989338,
+          "source": "https://partnexa.com/local/applyhome-pblanc-view.asp?HOUSE_MANAGE_NO=2026000589&PBLANC_NO=2026000589&PblancNo=6271"
+        }
+      }
+    ],
+    "notes": [
+      "계약금 5%, 중도금 60%, 잔금 35%입니다. 발코니 확장과 선택품목 비용은 별도입니다."
+    ],
+    "extraDates": [
+      {
+        "name": "당첨자 발표",
+        "value": "2026-12-10"
+      },
+      {
+        "name": "서류접수",
+        "value": "2026-12-12 ~ 2026-12-18"
+      },
+      {
+        "name": "계약",
+        "value": "2026-12-21 ~ 2026-12-23"
+      }
+    ],
+    "compare": [
+      {
+        "locality": "같은 가흥동 · 영주가흥더리브스위트엠",
+        "url": "https://www.currentq.kr/apt/gyeongbuk/yeongju-si/yeongjugaheungdeoribeuseuwiteuem-09lu86i",
+        "checked": "2026-12-04",
+        "contracts": [
+          {
+            "day": "2026-11-23",
+            "name": "영주가흥더리브스위트엠",
+            "area": 84.94,
+            "floor": "1층",
+            "kind": "매매",
+            "price": "3억 4,800만 원"
+          },
+          {
+            "day": "2026-11-22",
+            "name": "영주가흥더리브스위트엠",
+            "area": 84.95,
+            "floor": "19층",
+            "kind": "매매",
+            "price": "3억 7,500만 원"
+          },
+          {
+            "day": "2026-11-18",
+            "name": "영주가흥더리브스위트엠",
+            "area": 84.94,
+            "floor": "18층",
+            "kind": "매매",
+            "price": "4억 500만 원"
+          }
+        ]
+      }
+    ]
+  },
+  "https://www.xn--3-3u6ey6lv7rsa.kr/kor/CMS/Board/Board.do?mCode=MN023&mode=view&mgr_seq=5&board_seq=532": {
+    "sites": [
+      {
+        "name": "왕숙 한신더휴 센텀",
+        "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+        "homes": "379세대",
+        "move": "2029.07",
+        "units": [
+          {
+            "name": "59A",
+            "area": 59.96,
+            "maxPrice": 60750,
+            "minPrice": 57105,
+            "count": 241
+          },
+          {
+            "name": "59B",
+            "area": 59.71,
+            "maxPrice": 60496,
+            "minPrice": 57471,
+            "count": 63
+          },
+          {
+            "name": "59C",
+            "area": 59.14,
+            "maxPrice": 59919,
+            "minPrice": 56923,
+            "count": 75
+          }
+        ],
+        "point": {
+          "lat": 37.6583068247,
+          "lon": 127.166455991,
+          "source": "https://partnexa.com/local/applyhome-pblanc-view.asp?PblancNo=6230"
+        }
+      }
+    ],
+    "notes": [
+      "계약금 10%, 중도금 60%, 잔금 30%입니다. 분양가상한제 적용 단지로 발코니 확장비와 유상옵션은 별도입니다."
+    ],
+    "compare": [
+      {
+        "locality": "같은 진건읍 · 용정리 기존 아파트",
+        "url": "https://apt.k9gle.com/region/경기/남양주시/진건읍%20용정리",
+        "checked": "2026-12-04",
+        "contracts": [
+          {
+            "day": "2026-11-28",
+            "name": "현대",
+            "area": 59.45,
+            "floor": "13층",
+            "kind": "매매",
+            "price": "2억 9,900만 원"
+          },
+          {
+            "day": "2026-11-15",
+            "name": "금강",
+            "area": 59.86,
+            "floor": "6층",
+            "kind": "매매",
+            "price": "2억 7,000만 원"
+          }
+        ]
+      }
+    ]
+  },
+  "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026": {
+    "sites": [
+      {
+        "name": "원주무실5단지",
+        "address": "강원특별자치도 원주시 만대로 96(무실동,원주무실5단지아파트, 501동)",
+        "homes": "496",
+        "move": "2020.02",
+        "units": [
+          {
+            "name": "51",
+            "area": 51.93,
+            "count": 40,
+            "deposit": "30,831,000",
+            "rent": "250,850"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "기본 임대조건은 공고일 기준입니다. 예비자로 선정된 후 공가가 생기면 계약하며, 계약 시점에 임대조건이 달라질 수 있습니다."
+    ],
+    "compare": [
+      {
+        "locality": "같은 무실동 · 전용 51㎡대 임대차",
+        "url": "https://apt.k9gle.com/region/강원/원주시/무실동",
+        "checked": "2026-12-04",
+        "contracts": [
+          {
+            "day": "2026-11-25",
+            "name": "무실주공1단지",
+            "area": 51.88,
+            "floor": "15층",
+            "kind": "월세",
+            "price": "보증금 4,033만 원 / 월 12만 원"
+          }
+        ]
+      }
+    ]
+  }
+}

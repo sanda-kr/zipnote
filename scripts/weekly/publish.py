@@ -29,10 +29,12 @@ def api(url, token, payload=None):
     with urlopen(req, timeout=35) as res:
         return json.load(res)
 
-def run():
-    now=dt.datetime.now(KST)
+def credentials():
     # Use the established account explicitly regardless of the user's active gh account.
     token=subprocess.check_output(["/opt/homebrew/bin/gh","auth","token","--hostname","github.com","--user","sanda-kr"],text=True,timeout=15).strip()
+    return token
+
+def publish(now,token):
     files=api(REPO+"?ref=main",token)
     editions=sorted(dt.date.fromisoformat(f["name"][:-5]) for f in files if f["name"].endswith(".json"))
     if not editions:
@@ -68,4 +70,14 @@ if __name__=="__main__":
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         except BlockingIOError:
             sys.exit(0)
-        run()
+        from refresh import refresh
+        token=credentials()
+        now=dt.datetime.now(KST)
+        failed=False
+        for task in (publish,refresh):
+            try:
+                task(now,token)
+            except Exception as exc:
+                print(task.__name__,type(exc).__name__,str(exc),file=sys.stderr,flush=True)
+                failed=True
+        sys.exit(int(failed))

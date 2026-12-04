@@ -3,11 +3,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "집노트 — 주택 거래·정책·정비사업 브리핑",
+    default: "집노트 — 청약 캘린더·지역 시세·주택시장 리포트",
     template: "%s | 집노트",
   },
   description:
-    "관심 단지의 공개 거래와 관련 정책·공고를 모아, 변화와 확인할 근거를 전하는 부동산 리서치 서비스입니다.",
+    "공식 청약 공고, 단지 주변 실거래·생활시설, 전국 지역별 매매·전세와 월요일 주택시장 리포트를 확인하세요.",
   applicationName: "집노트",
   icons: { icon: "/icon.svg" },
 };

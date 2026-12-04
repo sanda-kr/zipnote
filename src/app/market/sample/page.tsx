@@ -1,3 +1,4 @@
+import { DeskHeader, DeskFoot } from "@/components/property-desk";
 import type { Metadata } from "next";
 import { MarketHeader, MarketReport } from "@/components/market-report";
 import sample from "@/lib/market/sample.json";
@@ -8,14 +9,18 @@ export const metadata: Metadata = {
 };
 export default function Sample() {
   return (
-    <main id="main-content" className="market-wrap">
-      <MarketHeader sample />
-      <MarketReport data={sample} sample />
-      <nav className="market-actions">
-        <a download href="/reports/mapo-2026-11.pdf">
-          이 리포트 PDF 내려받기 ↓
-        </a>
-      </nav>
-    </main>
+    <>
+      <DeskHeader active="/regions" />
+      <main id="main-content" className="market-wrap">
+        <MarketHeader sample />
+        <MarketReport data={sample} sample />
+        <nav className="market-actions">
+          <a download href="/reports/mapo-2026-11.pdf">
+            이 리포트 PDF 내려받기 ↓
+          </a>
+        </nav>
+      </main>
+      <DeskFoot />
+    </>
   );
 }

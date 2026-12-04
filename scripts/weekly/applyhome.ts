@@ -1,18 +1,21 @@
 // Optional approved Open Data Portal access. Each stage retains its own dates.
 import { shift } from "../../src/lib/weekly/dates";
-export async function applyHome(monday: string) {
+export async function applyHome(
+  monday: string,
+  end = shift(monday, 6),
+  asOf = monday,
+) {
   const secret = process.env.APPLYHOME_SERVICE_KEY;
   if (!secret) return [];
-  const end = shift(monday, 6),
-    results = [];
+  const results = [];
   const root =
     "https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail";
   for (let page = 1; page <= 100; page++) {
     const q = new URLSearchParams({
       page: String(page),
       perPage: "100",
-      "cond[RCRIT_PBLANC_DE::GTE]": shift(monday, -90),
-      "cond[RCRIT_PBLANC_DE::LTE]": monday,
+      "cond[RCRIT_PBLANC_DE::GTE]": shift(asOf, -90),
+      "cond[RCRIT_PBLANC_DE::LTE]": asOf,
     });
     const r = await fetch(root + "?" + q, {
       headers: { Authorization: "Infuser " + secret },
@@ -27,7 +30,7 @@ export async function applyHome(monday: string) {
     )
       throw Error("청약홈 응답 구조 변경");
     for (const h of v.data) {
-      if (h.RCRIT_PBLANC_DE > monday || h.RCRIT_PBLANC_DE < shift(monday, -90))
+      if (h.RCRIT_PBLANC_DE > asOf || h.RCRIT_PBLANC_DE < shift(asOf, -90))
         throw Error("청약홈 공고일 필터 불일치");
       const url = h.PBLANC_URL;
       if (
@@ -57,6 +60,21 @@ export async function applyHome(monday: string) {
         if (start && finish && start <= end && finish >= monday)
           results.push({
             name: String(h.HOUSE_NM),
+            profile: {
+              sites: [
+                {
+                  name: String(h.HOUSE_NM),
+                  address: String(h.HSSPLY_ADRES ?? ""),
+                  homes: h.TOT_SUPLY_HSHLDCO
+                    ? String(h.TOT_SUPLY_HSHLDCO)
+                    : undefined,
+                  move: h.MVN_PREARNGE_YM
+                    ? String(h.MVN_PREARNGE_YM)
+                    : undefined,
+                  units: [],
+                },
+              ],
+            },
             type: "청약홈 " + type,
             start,
             end: finish,

@@ -7,7 +7,9 @@ test("public preview opens a clearly labelled sample and filters its evidence", 
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
   await expect(
-    page.getByText("이 지면의 단지·가격·사건은 가상 예시입니다.", { exact: false }),
+    page.getByText("샘플 브리핑의 단지·가격·사건은 가상 예시입니다.", {
+      exact: false,
+    }),
   ).toBeVisible();
   await page
     .getByRole("link", { name: "샘플 브리핑 읽기", exact: true })

@@ -19,9 +19,12 @@ if not os.access(poppler,os.X_OK):
 with tempfile.TemporaryDirectory(dir=root) as folder:
     tmp=Path(folder)
     subprocess.run([str(repo/"node_modules/.bin/esbuild"),"scripts/weekly/build.ts","--bundle","--platform=node","--target=node24","--format=cjs","--outfile="+str(tmp/"worker.cjs")],cwd=repo,check=True)
+    subprocess.run([str(repo/"node_modules/.bin/esbuild"),"scripts/weekly/calendar-run.ts","--bundle","--platform=node","--target=node24","--format=cjs","--outfile="+str(tmp/"calendar.cjs")],cwd=repo,check=True)
+    for script in ["refresh.py","regional.py"]:
+        shutil.copy2(repo/"scripts/weekly"/script,tmp/script)
     shutil.copy2(node,tmp/"node")
     shutil.copy2(repo/"scripts/weekly/publish.py",tmp/"publish.py")
-    for name in ["worker.cjs","node","publish.py"]:
+    for name in ["worker.cjs","calendar.cjs","node","publish.py","refresh.py","regional.py"]:
         os.replace(tmp/name,root/name)
 label="kr.sanda.zipnote.weekly"
 agent=home/"Library/LaunchAgents"/(label+".plist")

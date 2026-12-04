@@ -1,3 +1,4 @@
+import { lhProfile, townProfile } from "./property";
 import { load } from "cheerio";
 import { execFileSync } from "node:child_process";
 import { shift } from "../../src/lib/weekly/dates";
@@ -50,9 +51,16 @@ export async function rate(monday: string) {
   if (changes.length < 2) throw Error("한국은행 금리 표 확인 필요");
   return { sourceUrl: rateUrl, changes };
 }
-export async function calendar(monday: string) {
-  const end = shift(monday, 6),
-    found = new Map<string, { url: string; name: string; days: string[] }>();
+export async function calendar(
+  monday: string,
+  end = shift(monday, 6),
+  asOf = monday,
+  limit = 10,
+) {
+  const found = new Map<
+    string,
+    { url: string; name: string; days: string[] }
+  >();
   for (const ym of new Set([monday.slice(0, 7), end.slice(0, 7)])) {
     const $ = await doc(
       calendarUrl +
@@ -94,7 +102,7 @@ export async function calendar(monday: string) {
         a.days[0].localeCompare(b.days[0]) ||
         a.name.localeCompare(b.name, "ko"),
     )
-    .slice(0, 24)) {
+    .slice(0, Math.max(24, limit * 2))) {
     const $ = await doc(item.url);
     const published = date(
       $("li")
@@ -106,7 +114,7 @@ export async function calendar(monday: string) {
     );
     if (
       !published ||
-      published > monday ||
+      published > asOf ||
       !$("h2,h3,h4")
         .toArray()
         .some((e) => compact($(e).text()).includes(item.name.slice(0, 12)))
@@ -126,8 +134,9 @@ export async function calendar(monday: string) {
       start: dates[0],
       end: dates[1],
       type: "LH 주거 모집",
+      profile: lhProfile($),
     });
-    if (out.length === 10) break;
+    if (out.length === limit) break;
   }
   if (found.size && !out.length)
     throw Error("LH 공고 상세의 접수기간 검증 실패");
@@ -218,9 +227,12 @@ export async function policies(monday: string) {
 }
 export const newTownUrl =
   "https://www.xn--3-3u6ey6lv7rsa.kr/kor/CMS/Board/Board.do?mCode=MN023";
-export async function newTowns(monday: string) {
-  const $ = await doc(newTownUrl),
-    end = shift(monday, 6);
+export async function newTowns(
+  monday: string,
+  end = shift(monday, 6),
+  asOf = monday,
+) {
+  const $ = await doc(newTownUrl);
   const notices = $('a[href*="board_seq="]')
     .toArray()
     .filter(
@@ -244,7 +256,7 @@ export async function newTowns(monday: string) {
     const pub = rows.find((c) => c[0] === "모집공고일");
     if (!pub) continue;
     const published = date(pub.join(" "));
-    if (!published || published > monday) continue;
+    if (!published || published > asOf) continue;
     const header = rows
       .find((c) => c.includes("해당지역"))
       ?.filter((v) => !["구분", "접수장소", "청약접수"].includes(v));
@@ -266,6 +278,7 @@ export async function newTowns(monday: string) {
           start: d,
           end: d,
           type: cells[stage] + (region ? " · " + region : ""),
+          profile: townProfile(p),
         });
       }
     }
