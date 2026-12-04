@@ -22,7 +22,7 @@
 - GitHub: `sanda-kr/zipnote` 초기 구현. 이 문서와 migration, 검증 코드 및 CI를 함께 관리한다.
 - 호스팅된 Supabase: SANDA 조직 연결 후 집노트 전용 프로젝트 생성·migration 적용·Auth URL 설정이 필요하다. 코드 작성만으로 프로젝트가 생성되었다고 간주하지 않는다.
 - 배포 대상: SANDA의 Vercel `zipnote` 프로젝트, 프로덕션 도메인 `https://zipnote-alpha.vercel.app`. Node.js 24, 서울 함수 리전, GitHub `main` 연결 및 `APP_URL`을 설정했다. 배포별 실제 상태와 Git SHA는 Vercel에서 확인한다. 자세한 구성은 [배포 문서](DEPLOYMENT.md)를 참고한다.
-- 원천 자료: 실제 단지·거래·공고를 적재하지 않았다. 운영 화면에 최신 실거래가 있다고 주장하지 않는다.
+- 원천 자료: 서울 25개 자치구의 월간 아파트 실거래 리포트는 열린데이터광장의 공식 JSON을 읽는다. 회원 DB의 개별 단지 이벤트와 정책·공고는 아직 적재하지 않았다. [범위와 검증](PUBLIC-DATA.md).
 - 결제: PG 미연결, 유료 청구 비활성.
 - 정기 메일: 리포트 발송 워커 미구현. Auth 로그인 이메일만 Supabase 연결 후 사용할 수 있다.
 

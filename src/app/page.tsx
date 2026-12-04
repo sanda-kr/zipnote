@@ -22,7 +22,7 @@ export default function HomePage() {
       <header className="site-header">
         <Brand />
         <nav className="site-nav" aria-label="메인 메뉴">
-          <a href="#features">집노트 소개</a>
+          <Link href="/market">실거래 리포트</Link>
           <a href="#pricing">구독 안내</a>
           <Link href="/login" className="button button-secondary">
             로그인
@@ -56,8 +56,7 @@ export default function HomePage() {
             </Link>
           </div>
           <small className="hero-footnote">
-            가입 없이 샘플을 둘러보세요. 실제 정보 수집과 정기 발송은 준비
-            중이에요.
+            <Link href="/market" className="text-link">서울 25개 구 실거래 리포트 읽기 →</Link>
           </small>
         </section>
         <section className="product-preview" aria-label="집노트 화면 예시">
@@ -182,7 +181,7 @@ export default function HomePage() {
               개인화 구독은 준비가 끝나는 대로 안내드릴게요.
             </p>
             <Link
-              href="/demo?view=reports"
+              href="/market/sample"
               className="text-link"
               style={{ marginTop: 20, color: "#617c50" }}
             >

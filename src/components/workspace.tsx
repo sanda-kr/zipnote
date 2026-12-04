@@ -31,6 +31,7 @@ import { signOut } from "@/lib/actions/auth";
 import { Brand } from "./brand";
 import { BriefingList } from "./briefing-list";
 import { CityIllustration } from "./city-illustration";
+import { districts } from "@/lib/market/seoul";
 import { ReportCover, ReportReader, ReportsView } from "./reports-view";
 import { SettingsView } from "./settings-view";
 import { AddWatchlistDialog, WatchCard, WatchlistView } from "./watchlist-view";
@@ -509,7 +510,16 @@ export function Workspace({
                 pending={pending}
               />
             ) : (
-              <ReportsView reports={data.reports} onRead={read} />
+              <>
+                {!demo && <section className="panel settings-panel">
+                  <h2>서울 아파트 실거래 리포트</h2>
+                  <p>관심 지역의 공개 거래를 계약월 기준으로 확인하세요.</p>
+                  {[...new Set(data.watchlist.map(item=>item.regionCode.slice(0,5)))].filter(code=>Object.hasOwn(districts,code)).map(code=>
+                    <p key={code}><Link className="text-link" href={"/market?district="+code}>{districts[code]} 실거래 보기 →</Link></p>)}
+                  <Link className="text-link" href="/market">서울 자치구 선택 →</Link>
+                </section>}
+                <ReportsView reports={data.reports} onRead={read} />
+              </>
             ))}
           {view === "settings" && (
             <SettingsView

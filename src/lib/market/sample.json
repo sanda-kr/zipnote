@@ -1,0 +1,84 @@
+{
+  "code": "11440",
+  "name": "마포구",
+  "months": [
+    {
+      "period": "202611",
+      "checkedAt": "2026-12-04T09:10:06.845Z",
+      "sha256": "85040e71e4c819c99e6166eadcdcb2ef0b270d7ea2e211a67619bdc65b6c8987",
+      "stats": {
+        "total": 66,
+        "canceled": 0,
+        "rights": 3,
+        "count": 63,
+        "bandCount": 17,
+        "bandMedian": 165000,
+        "latest": [
+          {
+            "day": "20261127",
+            "name": "상암월드컵파크3단지",
+            "dong": "상암동",
+            "area": 84.84,
+            "floor": 13,
+            "amount": 142000
+          },
+          {
+            "day": "20261126",
+            "name": "신촌포스빌",
+            "dong": "노고산동",
+            "area": 32.34,
+            "floor": 14,
+            "amount": 25000
+          },
+          {
+            "day": "20261124",
+            "name": "마포자이",
+            "dong": "염리동",
+            "area": 84.692,
+            "floor": 3,
+            "amount": 259000
+          }
+        ]
+      }
+    },
+    {
+      "period": "202610",
+      "checkedAt": "2026-12-04T09:10:06.050Z",
+      "sha256": "0cecc91454e67c989191b9158d6b5f25bebca39053c8951a176be2736ab14a3d",
+      "stats": {
+        "total": 133,
+        "canceled": 4,
+        "rights": 3,
+        "count": 126,
+        "bandCount": 50,
+        "bandMedian": 145000,
+        "latest": [
+          {
+            "day": "20261031",
+            "name": "강변타운",
+            "dong": "망원동",
+            "area": 59.85,
+            "floor": 1,
+            "amount": 67000
+          },
+          {
+            "day": "20261031",
+            "name": "밤섬경남아너스빌",
+            "dong": "신수동",
+            "area": 84.83,
+            "floor": 11,
+            "amount": 175000
+          },
+          {
+            "day": "20261031",
+            "name": "상수두산위브",
+            "dong": "상수동",
+            "area": 84.79,
+            "floor": 7,
+            "amount": 158000
+          }
+        ]
+      }
+    }
+  ]
+}
