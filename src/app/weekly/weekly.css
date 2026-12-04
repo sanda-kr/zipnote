@@ -1,0 +1,218 @@
+.week-paper {
+  max-width: 860px;
+  margin: auto;
+  padding: 22px clamp(16px, 4vw, 44px) 72px;
+  word-break: keep-all;
+  color: var(--ink);
+}
+.week-mast,
+.week-contents {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.week-mast {
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 16px;
+  margin-bottom: 32px;
+}
+.week-label,
+.week-date,
+.week-paper small,
+.week-fine {
+  font-size: 13px;
+  color: var(--muted);
+}
+.week-label {
+  color: #994026;
+  font-weight: 700;
+}
+.week-paper h1,
+.week-paper h2,
+.week-paper h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.35;
+}
+.week-paper h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  margin: 12px 0;
+}
+.week-paper h2 {
+  font-size: clamp(23px, 4vw, 31px);
+  margin: 8px 0 14px;
+}
+.week-paper h3 {
+  font-size: 19px;
+  margin: 12px 0 6px;
+}
+.week-paper p {
+  line-height: 1.8;
+  margin-bottom: 9px;
+}
+.week-deck {
+  font-size: 18px;
+}
+.week-contents {
+  justify-content: flex-start;
+  border-block: 1px solid var(--line);
+  padding: 14px 0;
+  margin: 20px 0;
+  gap: 12px 24px;
+}
+.week-paper a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.week-paper .brand {
+  text-decoration: none;
+}
+.week-paper section {
+  border-top: 1px solid var(--line);
+  margin: 35px 0;
+  padding-top: 16px;
+}
+.week-paper .week-lead,
+.week-note {
+  border: 0;
+  background: #f0eee7;
+  padding: 18px 20px;
+}
+.week-lead b {
+  display: inline-block;
+  color: #994026;
+  margin-right: 6px;
+}
+.week-paper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  margin: 15px 0;
+}
+.week-paper caption {
+  text-align: left;
+  color: var(--muted);
+  font-size: 13px;
+  padding-bottom: 6px;
+}
+.week-paper th,
+.week-paper td {
+  text-align: right;
+  padding: 6px 3px;
+  border-bottom: 1px solid var(--line);
+}
+.week-paper th:first-child {
+  text-align: left;
+}
+.wk-bar {
+  position: relative;
+  isolation: isolate;
+}
+.wk-bar i {
+  position: absolute;
+  right: 0;
+  top: 20%;
+  height: 60%;
+  background: #dbe8df;
+  z-index: -1;
+}
+.week-lines {
+  list-style: none;
+  padding: 0;
+}
+.week-lines li,
+.week-story {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.week-lines strong,
+.week-lines small {
+  display: block;
+}
+.week-lines small {
+  margin: 2px 0;
+}
+.week-paper footer {
+  margin-top: 36px;
+  border-top: 2px solid var(--ink);
+  padding-top: 18px;
+  font-size: 13px;
+}
+.week-fine a {
+  white-space: normal;
+}
+@media (max-width: 500px) {
+  .week-paper {
+    padding: 14px 13px 45px;
+  }
+  .week-paper table {
+    font-size: 12px;
+  }
+  .week-paper h3 {
+    font-size: 17px;
+  }
+  .week-paper .week-lead {
+    padding: 13px;
+  }
+  .week-paper th,
+  .week-paper td {
+    padding: 6px 2px;
+  }
+}
+@media print {
+  .week-mast > a:not(.brand),
+  .week-contents,
+  .week-paper footer > a {
+    display: none;
+  }
+  .week-paper {
+    max-width: none;
+    padding: 0;
+    font-size: 11pt;
+  }
+  .week-paper section {
+    margin: 15px 0;
+  }
+  .week-paper h2,
+  .week-paper h3 {
+    break-after: avoid;
+  }
+  .week-paper tr,
+  .week-paper li,
+  .week-story {
+    break-inside: avoid;
+  }
+  .week-paper table {
+    font-size: 10pt;
+  }
+  .week-paper thead {
+    display: table-header-group;
+  }
+  .week-lead,
+  .wk-bar i,
+  .week-note {
+    print-color-adjust: exact;
+  }
+}
+
+.week-tools {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.week-tools button {
+  border: 1px solid var(--line);
+  padding: 4px 9px;
+}
+.week-paper .week-lines li {
+  overflow-wrap: anywhere;
+}
+@media print {
+  .week-tools {
+    display: none;
+  }
+}

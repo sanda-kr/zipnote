@@ -1305,3 +1305,8 @@ span.source-link {
     gap: 12px 20px;
   }
 }
+
+.weekly-front{max-width:850px;padding:28px 0 30px;border-bottom:2px solid var(--ink)}
+.weekly-front h1{font-family:var(--serif);font-size:clamp(29px,4.5vw,52px);font-weight:700;line-height:1.25;letter-spacing:-.06em;margin:10px 0}
+.weekly-front p{max-width:650px;margin:11px 0 17px;word-break:keep-all}
+.weekly-front .text-link{margin-left:15px}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { issues, readIssue } from "@/lib/weekly/archive";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { demoWorkspace } from "@/lib/demo-data";
@@ -11,7 +12,9 @@ const categories = {
   correction: "정정",
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const [latestId] = await issues();
+  const weekly = await readIssue(latestId);
   const { briefings, watchlist, reports } = demoWorkspace;
   const lead = briefings[0];
   return (
@@ -19,7 +22,7 @@ export default function HomePage() {
       <div className="edition-strip">
         <div>
           <span>주택 거래 · 정책 · 정비사업</span>
-          <span>집노트 샘플 에디션</span>
+          <span>매주 월요일 · 주택시장 리포트</span>
         </div>
       </div>
       <header className="publication-header">
@@ -41,13 +44,20 @@ export default function HomePage() {
           <div>
             <Link href="/market">실거래 리포트</Link>
             <Link href="/demo?view=watchlist">관심 단지</Link>
-            <Link href="/demo?view=reports">리포트</Link>
+            <Link href="/weekly">월요일판</Link>
             <a href="#subscription">구독 안내</a>
           </div>
           <span>수도권 아파트 리서치</span>
         </nav>
       </header>
       <main className="front-page" id="main-content">
+        <section aria-labelledby="weekly-front-heading" className="weekly-front">
+          <div className="story-kicker"><span>집노트 월요일판</span><span>{latestId} 기준호</span></div>
+          <h1 id="weekly-front-heading"><Link href={"/weekly/"+latestId}>지난주 주택시장과 이번 주 청약</Link></h1>
+          <p>{weekly.start.slice(5)} ~ {weekly.end.slice(5)} 서울 아파트 계약 {weekly.market.weeks.at(-1)!.n}건, 기준금리 {weekly.interest.changes[0].value.toFixed(2)}%. 12주 흐름과 각 구의 거래, 청약 접수일을 함께 읽어보세요.</p>
+          <Link href={"/weekly/"+latestId} className="button button-primary">이번 호 읽기 <ArrowRight size={15}/></Link>
+          <Link href="/weekly" className="text-link">지난 호 보관함</Link>
+        </section>
         <div className="sample-disclosure">
           <strong>샘플</strong>
           <p>
@@ -57,7 +67,7 @@ export default function HomePage() {
         </div>
         <section aria-labelledby="edition-title">
           <div className="edition-heading">
-            <h1 id="edition-title">오늘의 집노트</h1>
+            <h2 id="edition-title">오늘의 집노트</h2>
             <p>
               <time dateTime="2026-12-04">2026.12.04 금요일</time>
               <span>샘플 기준일</span>
@@ -222,8 +232,8 @@ export default function HomePage() {
         <section className="front-reports" aria-labelledby="reports-heading">
           <div className="section-heading">
             <h2 id="reports-heading">리포트</h2>
-            <Link href="/demo?view=reports" className="text-link">
-              보관함 <ArrowUpRight size={14} />
+            <Link href="/weekly" className="text-link">
+              월요일판 보관함 <ArrowUpRight size={14} />
             </Link>
           </div>
           <div className="front-report-grid">

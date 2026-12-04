@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { aggregate, sourceUrl } from "./seoul";
 
-export async function fetchMonth(period: string) {
+export async function fetchRawMonth(period: string) {
   if (!/^20\d{2}(0[1-9]|1[0-2])$/.test(period)) throw Error("잘못된 계약월");
   const response = await fetch(
     "https://datafile.seoul.go.kr/bigfile/iot/sheet/json/download.do",
@@ -26,10 +26,13 @@ export async function fetchMonth(period: string) {
   if (!response.ok) throw Error("서울시 자료 응답 " + response.status);
   const bytes = Buffer.from(await response.arrayBuffer());
   const hash = createHash("sha256").update(bytes).digest("hex");
-  return aggregate(
-    JSON.parse(bytes.toString("utf8")),
-    period,
-    new Date().toISOString(),
+  return {
+    document: JSON.parse(bytes.toString("utf8")),
+    checkedAt: new Date().toISOString(),
     hash,
-  );
+  };
+}
+export async function fetchMonth(period: string) {
+  const raw = await fetchRawMonth(period);
+  return aggregate(raw.document, period, raw.checkedAt, raw.hash);
 }
