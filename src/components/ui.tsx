@@ -1,6 +1,18 @@
 import { ArrowUpRight, BookOpen, Plus } from "lucide-react";
 import type { ReactNode } from "react";
 
+export function TextWithUnits({ text }: { text: string }) {
+  return text.split(/(\d+(?:\.\d+)?\s?(?:㎡|평|%))/g).map((part, index) =>
+    index % 2 === 1 ? (
+      <span className="text-unit" key={index}>
+        {part}
+      </span>
+    ) : (
+      part
+    ),
+  );
+}
+
 export function EmptyState({
   title,
   description,

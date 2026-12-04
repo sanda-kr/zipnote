@@ -1,238 +1,336 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  BellRing,
-  BookOpen,
-  Bookmark,
-  Check,
-  FileText,
-  LayoutDashboard,
-  LockKeyhole,
-  ScanSearch,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Brand } from "@/components/brand";
-import { CityIllustration } from "@/components/city-illustration";
-import { Sparkline } from "@/components/sparkline";
+import { demoWorkspace } from "@/lib/demo-data";
+import { formatDate, TextWithUnits } from "@/components/ui";
+
+const categories = {
+  trade: "거래",
+  policy: "정책",
+  development: "정비사업",
+  correction: "정정",
+};
 
 export default function HomePage() {
+  const { briefings, watchlist, reports } = demoWorkspace;
+  const lead = briefings[0];
   return (
     <>
-      <header className="site-header">
-        <Brand />
-        <nav className="site-nav" aria-label="메인 메뉴">
-          <Link href="/market">실거래 리포트</Link>
-          <a href="#pricing">구독 안내</a>
-          <Link href="/login" className="button button-secondary">
-            로그인
-            <ArrowUpRight size={14} />
-          </Link>
+      <div className="edition-strip">
+        <div>
+          <span>주택 거래 · 정책 · 정비사업</span>
+          <span>집노트 샘플 에디션</span>
+        </div>
+      </div>
+      <header className="publication-header">
+        <div className="publication-masthead">
+          <div className="publication-identity">
+            <Brand />
+            <p>내 집과 다음 집의 변화를 읽다</p>
+          </div>
+          <div className="publication-account">
+            <Link href="/login" className="publication-login">
+              로그인
+            </Link>
+            <Link href="/demo" className="button button-primary">
+              샘플 브리핑 읽기 <ArrowRight size={15} />
+            </Link>
+          </div>
+        </div>
+        <nav className="publication-nav" aria-label="메인 메뉴">
+          <div>
+            <Link href="/market">실거래 리포트</Link>
+            <Link href="/demo?view=watchlist">관심 단지</Link>
+            <Link href="/demo?view=reports">리포트</Link>
+            <a href="#subscription">구독 안내</a>
+          </div>
+          <span>수도권 아파트 리서치</span>
         </nav>
       </header>
-      <main id="main-content" className="landing-main">
-        <section className="landing-hero">
-          <span className="hero-label">
-            <Sparkles size={12} />
-            나의 다음 집을 위한 작은 습관
-          </span>
-          <h1>
-            관심 있는 집과 동네,
-            <br />
-            <em>변화를 읽는 시간.</em>
-          </h1>
+      <main className="front-page" id="main-content">
+        <div className="sample-disclosure">
+          <strong>샘플</strong>
           <p>
-            공개 거래부터 정책과 정비사업 소식까지.
-            <br />
-            내가 보는 집에 필요한 변화와 근거를 차곡차곡 정리해 드려요.
+            이 지면의 단지·가격·사건은 가상 예시입니다. 회원별 자료 연결과 정기
+            발송은 준비 중입니다.
           </p>
-          <div className="hero-actions">
-            <Link href="/demo" className="button button-primary">
-              집노트 먼저 둘러보기
-              <ArrowRight size={16} />
-            </Link>
-            <Link href="/login" className="button button-secondary">
-              나의 집노트 시작
-            </Link>
+        </div>
+        <section aria-labelledby="edition-title">
+          <div className="edition-heading">
+            <h1 id="edition-title">오늘의 집노트</h1>
+            <p>
+              <time dateTime="2026-12-04">2026.12.04 금요일</time>
+              <span>샘플 기준일</span>
+            </p>
           </div>
-          <small className="hero-footnote">
-            <Link href="/market" className="text-link">서울 25개 구 실거래 리포트 읽기 →</Link>
-          </small>
-        </section>
-        <section className="product-preview" aria-label="집노트 화면 예시">
-          <div className="preview-top">
-            <div className="preview-dots">
-              <i />
-              <i />
-              <i />
-            </div>
-            <div className="preview-address">
-              <LockKeyhole size={10} />
-              집노트 미리보기 · 예시 데이터
-            </div>
-            <ArrowUpRight size={12} color="#9caf89" />
-          </div>
-          <div className="preview-body">
-            <aside className="preview-sidebar" aria-hidden="true" inert>
-              <Brand />
-              <div className="nav-item active">
-                <LayoutDashboard size={14} />
-                오늘의 브리핑
+          <div className="front-news-grid">
+            <article className="front-lead">
+              <div className="story-kicker">
+                <span>주요 브리핑</span>
+                <span>{lead.district} · 거래 예시</span>
               </div>
-              <div className="nav-item">
-                <Bookmark size={14} />
-                관심 단지
-              </div>
-              <div className="nav-item">
-                <FileText size={14} />
-                리포트 보관함
-              </div>
-            </aside>
-            <div className="preview-content">
-              <div className="section-heading">
-                <div>
-                  <p className="eyebrow">YOUR PROPERTY JOURNAL</p>
-                  <h2>오늘의 집노트</h2>
+              <h2>
+                <Link href={`/demo#briefing-${lead.id}`}>
+                  <TextWithUnits text={lead.title} />
+                </Link>
+              </h2>
+              <p className="front-lead-summary">{lead.summary}</p>
+              <div className="trade-exhibit" aria-label="가상 거래 조건 예시">
+                <div className="trade-exhibit-price">
+                  <span>가상 거래금액</span>
+                  <strong>{watchlist[0].samplePrice}</strong>
+                  <small>연남 숲길마을 · {watchlist[0].areaLabel}</small>
                 </div>
-                <span className="badge badge-green">SAMPLE</span>
+                <dl>
+                  <div>
+                    <dt>계약일</dt>
+                    <dd>2026.11.20</dd>
+                  </div>
+                  <div>
+                    <dt>자료 확인일</dt>
+                    <dd>2026.12.04</dd>
+                  </div>
+                  <div>
+                    <dt>거래의 성격</dt>
+                    <dd>서비스 설명용 가상 예시</dd>
+                  </div>
+                </dl>
               </div>
-              <div className="intro-panel">
-                <div>
-                  <p className="eyebrow">A LITTLE CLOSER TO YOUR NEXT HOME</p>
-                  <h2>
-                    집을 고르는 긴 여정,
-                    <br />
-                    <strong>변화부터 함께 읽어요.</strong>
-                  </h2>
-                </div>
-                <CityIllustration />
+              <p className="front-reading-note">
+                확인할 점{" "}
+                <span>
+                  공개된 날과 계약한 날은 다릅니다. 같은 면적의 거래라도
+                  층·조건·정정 여부를 함께 확인합니다.
+                </span>
+              </p>
+              <Link href={`/demo#briefing-${lead.id}`} className="text-link">
+                브리핑과 확인 근거 읽기 <ArrowUpRight size={15} />
+              </Link>
+            </article>
+            <aside className="front-latest" aria-labelledby="latest-heading">
+              <div className="front-rail-heading">
+                <h2 id="latest-heading">함께 볼 변화</h2>
+                <span>샘플 3건</span>
               </div>
-              <div className="preview-bottom">
-                <div className="preview-note">
-                  <span className="badge badge-green">
-                    거래 소식 · 가상 예시
+              {briefings.slice(1).map((item) => (
+                <article className="front-news-item" key={item.id}>
+                  <div className="story-kicker">
+                    <span>{categories[item.category]}</span>
+                    <time dateTime={item.firstSeenAt}>
+                      {formatDate(item.firstSeenAt)}
+                    </time>
+                  </div>
+                  <h3>
+                    <Link href={`/demo#briefing-${item.id}`}>{item.title}</Link>
+                  </h3>
+                  <p>{item.summary}</p>
+                  <span className="front-item-source">
+                    {item.district} · {item.sourceName}
                   </span>
-                  <h3>관심 단지의 거래, 새로 확인했어요.</h3>
-                  <p>
-                    가격만 보지 않고 계약일과 면적, 층까지.
-                    <br />
-                    비교에 필요한 조건을 함께 알려드려요.
-                  </p>
-                </div>
-                <div className="preview-chart">
-                  <strong>내가 지켜보는 집의 흐름</strong>
-                  <small>서비스 설명용 가상 데이터</small>
-                  <Sparkline
-                    points={[45, 49, 46, 53, 55, 51, 60, 58, 64, 68, 66, 72]}
-                    wide
-                  />
-                </div>
-              </div>
-            </div>
+                </article>
+              ))}
+            </aside>
           </div>
         </section>
-        <section className="landing-section" id="features">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">A CLEARER VIEW</p>
-              <h2>많은 정보 속, 내게 필요한 것만.</h2>
+        <div className="front-data-grid">
+          <section className="front-watch" aria-labelledby="watch-heading">
+            <div className="section-heading">
+              <h2 id="watch-heading">관심 단지 한눈에</h2>
+              <Link href="/demo?view=watchlist" className="text-link">
+                목록 관리 <ArrowUpRight size={14} />
+              </Link>
             </div>
+            <p className="front-section-note">
+              보유한 집과 매수 후보를 같은 기준으로 비교합니다.
+            </p>
+            <p className="front-table-hint" id="front-table-guide">
+              가로로 밀어 예시 가격과 구분을 확인하세요.{" "}
+              <ArrowRight size={13} aria-hidden="true" />
+            </p>
+            <div
+              className="front-table-scroll"
+              aria-describedby="front-table-guide"
+              tabIndex={0}
+              role="region"
+              aria-label="샘플 관심 단지 표, 가로 스크롤 가능"
+            >
+              <table className="front-watch-table">
+                <caption className="sr-only">
+                  가상 단지의 면적과 예시 가격
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">단지 / 지역</th>
+                    <th scope="col">전용면적</th>
+                    <th scope="col">가상 가격</th>
+                    <th scope="col">구분</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {watchlist.map((item) => (
+                    <tr key={item.id}>
+                      <th scope="row">
+                        <Link href="/demo?view=watchlist">{item.name}</Link>
+                        <span>{item.district}</span>
+                      </th>
+                      <td>{item.areaLabel.replace("전용 ", "")}</td>
+                      <td>{item.samplePrice}</td>
+                      <td>
+                        <span className="watch-kind-label">
+                          {item.kind === "owned" ? "보유" : "매수 후보"}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="data-footnote">
+              단지명·금액 모두 가상 예시입니다. 실제 실거래가나 시장 가격이
+              아닙니다.
+            </p>
+          </section>
+          <aside className="front-method" aria-labelledby="method-heading">
+            <span className="story-kicker">집노트의 읽는 기준</span>
+            <h2 id="method-heading">
+              숫자 옆에,
+              <br />
+              판단에 필요한 조건.
+            </h2>
+            <ol>
+              <li>
+                <strong>시점</strong>
+                <span>계약일과 자료를 확인한 날을 구분합니다.</span>
+              </li>
+              <li>
+                <strong>근거</strong>
+                <span>확인된 사실과 해석을 나눠 읽습니다.</span>
+              </li>
+              <li>
+                <strong>정정</strong>
+                <span>이전 자료가 바뀌면 다시 확인합니다.</span>
+              </li>
+            </ol>
+            <Link
+              href="/demo?view=reports&report=reading-transactions"
+              className="text-link"
+            >
+              실거래가 읽기 가이드 <ArrowUpRight size={14} />
+            </Link>
+          </aside>
+        </div>
+        <section className="front-reports" aria-labelledby="reports-heading">
+          <div className="section-heading">
+            <h2 id="reports-heading">리포트</h2>
+            <Link href="/demo?view=reports" className="text-link">
+              보관함 <ArrowUpRight size={14} />
+            </Link>
           </div>
-          <div className="feature-grid">
-            {[
-              {
-                icon: ScanSearch,
-                title: "내 관심 단지에 맞춰",
-                description:
-                  "보유한 집과 매수 후보를 등록하세요. 관심 지역과 연결된 변화에 집중할 수 있어요.",
-              },
-              {
-                icon: BookOpen,
-                title: "사실과 해석을 나눠서",
-                description:
-                  "무엇이 바뀌었고, 어떤 근거를 더 확인해야 하는지. 자료의 시점과 한계까지 함께 전해요.",
-              },
-              {
-                icon: BellRing,
-                title: "꾸준히 이어지는 관찰",
-                description:
-                  "새로운 정보와 이전 기록을 연결해요. 바쁜 일상에도 관심 있는 집의 흐름을 이어가세요.",
-              },
-            ].map((item) => (
-              <article className="feature-item" key={item.title}>
-                <item.icon size={25} strokeWidth={1.4} />
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
+          <div className="front-report-grid">
+            {reports.map((report, index) => (
+              <article className="front-report-item" key={report.id}>
+                <div className="front-report-meta">
+                  <span>
+                    {index === 0 ? "주간 브리핑" : "데이터 가이드"} · 샘플
+                  </span>
+                  <time dateTime={report.publishedAt ?? undefined}>
+                    {formatDate(report.publishedAt)}
+                  </time>
+                </div>
+                <h3>
+                  <Link href={`/demo?view=reports&report=${report.slug}`}>
+                    {report.title}
+                  </Link>
+                </h3>
+                <p>{report.summary}</p>
+                <Link
+                  href={`/demo?view=reports&report=${report.slug}`}
+                  className="text-link"
+                >
+                  리포트 읽기 <ArrowRight size={14} />
+                  <span className="muted">약 {report.readingMinutes}분</span>
+                </Link>
               </article>
             ))}
           </div>
         </section>
-        <section className="landing-pricing" id="pricing">
-          <div>
-            <p className="eyebrow">START WITH A SMALL HABIT</p>
-            <h2>
-              좋은 판단은
+        <section
+          className="subscription-section"
+          id="subscription"
+          aria-labelledby="subscription-heading"
+        >
+          <div className="subscription-intro">
+            <span className="story-kicker">구독 안내 · 출시 준비 중</span>
+            <h2 id="subscription-heading">
+              계속 볼 집이 있다면,
               <br />
-              꾸준한 관찰에서 시작되니까.
+              계속 읽을 집노트.
             </h2>
             <p>
-              먼저 샘플 리포트와 무료 베타를 경험해 보세요.
-              <br />
-              개인화 구독은 준비가 끝나는 대로 안내드릴게요.
+              관심 단지의 거래와 지역 소식, 지난 자료의 정정까지.
+              <br className="desktop-break" />
+              매일의 변화와 한 주의 비교를 한곳에서 확인하도록 준비합니다.
             </p>
-            <Link
-              href="/market/sample"
-              className="text-link"
-              style={{ marginTop: 20, color: "#617c50" }}
-            >
-              샘플 리포트 읽어보기
-              <ArrowUpRight size={14} />
+            <Link href="/market/sample" className="button button-secondary">
+              샘플 리포트 읽어보기 <ArrowRight size={15} />
             </Link>
+            <p className="public-report-note">
+              서울시 실제 공개자료로 만든 마포구 보관본과 PDF를 제공합니다.
+            </p>
           </div>
-          <div className="panel settings-panel">
-            <span className="badge badge-green">출시 예정</span>
-            <h3 style={{ fontSize: 21, fontWeight: 700, marginTop: 13 }}>
-              집노트 Pro
-            </h3>
-            <div className="plan-price">
-              19,900<small> 원 / 월 · 부가세 포함</small>
+          <div className="subscription-terms">
+            <div className="subscription-price">
+              <h3>
+                집노트 Pro <span>예정</span>
+              </h3>
+              <p>
+                19,900<span>원 / 월</span>
+              </p>
+              <small>부가세 포함 · 출시 전 확정 안내</small>
             </div>
-            <ul className="plan-features">
-              <li>
-                <Check size={15} />
-                관심 지역 3곳 · 단지 10곳 추적 예정
-              </li>
-              <li>
-                <Check size={15} />
-                개인화 브리핑과 주간 비교 리포트
-              </li>
-              <li>
-                <Check size={15} />
-                중요 변경 및 정정 알림
-              </li>
-            </ul>
-            <Link
-              href="/login"
-              className="button button-primary"
-              style={{ width: "100%" }}
-            >
-              무료 베타 시작하기
-              <ArrowRight size={15} />
-            </Link>
-            <p className="settings-note">
-              현재 유료 결제는 제공하지 않습니다. 가격과 기능은 출시 전 확정해
-              안내합니다.
+            <dl>
+              <div>
+                <dt>관심 범위</dt>
+                <dd>지역 3곳 · 단지 10곳 추적 예정</dd>
+              </div>
+              <div>
+                <dt>브리핑</dt>
+                <dd>관심 대상의 거래·정책·정비사업</dd>
+              </div>
+              <div>
+                <dt>리포트</dt>
+                <dd>주간 비교와 근거 자료</dd>
+              </div>
+              <div>
+                <dt>변경 알림</dt>
+                <dd>중요 변경과 이전 정보의 정정</dd>
+              </div>
+            </dl>
+            <p className="subscription-status">
+              현재 유료 결제는 제공하지 않습니다. 회원별 자료 연결과 정기 발송은
+              준비 중입니다.
             </p>
           </div>
         </section>
-        <footer className="site-footer">
-          <Brand />
-          <div>
-            <p>관심 있는 집과 동네의 변화를 읽다.</p>
-            <p>ZIPNOTE by SANDA · 데이터는 판단을 위한 참고 자료입니다.</p>
-          </div>
-        </footer>
       </main>
+      <footer className="publication-footer">
+        <div>
+          <Brand />
+          <span>ZIPNOTE by SANDA</span>
+        </div>
+        <p>
+          공개 거래와 지역의 변화를 읽는 부동산 리서치.
+          <br />
+          개인화 화면은 가상 샘플이며, 서울 실거래 리포트는 공개 원본을
+          사용합니다.
+        </p>
+        <div className="publication-footer-links">
+          <Link href="/market">실거래 리포트</Link>
+          <Link href="/demo">샘플 브리핑</Link>
+          <a href="#subscription">구독 안내</a>
+          <Link href="/login">로그인</Link>
+        </div>
+      </footer>
     </>
   );
 }

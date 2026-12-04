@@ -17,8 +17,6 @@ export interface Complex {
   kind?: WatchKind;
   note?: string;
   samplePrice?: string;
-  sampleChange?: string;
-  sampleSeries?: number[];
 }
 
 export interface Briefing {
@@ -39,7 +37,11 @@ export interface Briefing {
   status: string;
 }
 
-export interface ReportSection { heading: string; content: string; sourceUrl?: string }
+export interface ReportSection {
+  heading: string;
+  content: string;
+  sourceUrl?: string;
+}
 export interface Report {
   id: string;
   slug: string;
@@ -55,14 +57,29 @@ export interface Report {
 export interface WorkspaceData {
   mode: "demo" | "live";
   user: { email: string; displayName: string } | null;
-  profile: { purpose: Purpose; notificationFrequency: NotificationFrequency; importantAlerts: boolean };
+  profile: {
+    purpose: Purpose;
+    notificationFrequency: NotificationFrequency;
+    importantAlerts: boolean;
+  };
   watchlist: Complex[];
   catalog: Complex[];
   briefings: Briefing[];
   reports: Report[];
-  subscription: { plan: "free" | "pro" | "premium"; status: string; renewalDate: string | null };
-  dataStatus: { lastChecked: string | null; status: "sample" | "ready" | "pending" | "error"; message: string };
+  subscription: {
+    plan: "free" | "pro" | "premium";
+    status: string;
+    renewalDate: string | null;
+  };
+  dataStatus: {
+    lastChecked: string | null;
+    status: "sample" | "ready" | "pending" | "error";
+    message: string;
+  };
   error?: string;
 }
 
-export interface ActionResult { success: boolean; message: string }
+export interface ActionResult {
+  success: boolean;
+  message: string;
+}

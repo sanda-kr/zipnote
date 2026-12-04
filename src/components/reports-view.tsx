@@ -3,16 +3,14 @@
 import { ArrowLeft, ArrowUpRight, ThumbsDown, ThumbsUp } from "lucide-react";
 import type { Report } from "@/lib/domain";
 import { EmptyState, formatDate, SourceLink } from "./ui";
+import "./reading.css";
 
-export function ReportCover({ label = "WEEKLY NOTE" }: { label?: string }) {
+export function ReportCover({ label = "주간 리포트" }: { label?: string }) {
   return (
-    <div className="weekly-cover" aria-hidden="true">
+    <div className="zn-report-cover" aria-hidden="true">
       <span>{label}</span>
-      <strong>
-        집을 읽는
-        <br />한 주.
-      </strong>
-      <i className="cover-lines" />
+      <strong>집노트</strong>
+      <span>지역과 단지의 변화 기록</span>
     </div>
   );
 }
@@ -27,38 +25,45 @@ export function ReportsView({
   if (!reports.length)
     return (
       <EmptyState
-        title="첫 번째 리포트를 준비하고 있어요"
-        description="관심 대상에 연결된 자료가 모이면 근거를 확인하고 읽기 좋은 리포트로 정리할게요."
+        title="아직 발행된 리포트가 없습니다"
+        description="관심 지역과 단지의 자료를 확인한 뒤 리포트를 발행합니다."
       />
     );
+
   return (
-    <div className="reports-grid">
+    <section className="zn-reports" aria-label="발행된 리포트">
+      <div className="zn-report-list-head" aria-hidden="true">
+        <span>발행일 · 분류</span>
+        <span>리포트</span>
+        <span>{reports.length}건</span>
+      </div>
       {reports.map((report) => (
-        <article className="panel report-card" key={report.id}>
-          <ReportCover />
-          <div>
-            <span className="badge badge-green">
-              {report.isSample ? "샘플 리포트" : "주간 리포트"}
-            </span>
+        <article className="zn-report-row report-card" key={report.id}>
+          <div className="zn-report-date">
+            <time dateTime={report.publishedAt || undefined}>
+              {formatDate(report.publishedAt, true)}
+            </time>
+            <span>{report.periodLabel || "집노트 리포트"}</span>
+          </div>
+          <div className="zn-report-description">
+            <div className="zn-report-labels">
+              {report.isSample && <span className="badge">샘플 리포트</span>}
+              <span>{report.readingMinutes}분 읽기</span>
+            </div>
             <h3>{report.title}</h3>
             <p>{report.summary}</p>
           </div>
-          <div className="report-card-bottom">
-            <span>
-              {report.periodLabel || formatDate(report.publishedAt)} ·{" "}
-              {report.readingMinutes}분 읽기
-            </span>
-            <button
-              className="button button-ghost button-small"
-              onClick={() => onRead(report)}
-            >
-              리포트 읽기
-              <ArrowUpRight size={15} />
-            </button>
-          </div>
+          <button
+            className="button button-quiet zn-report-read"
+            type="button"
+            onClick={() => onRead(report)}
+          >
+            리포트 읽기
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </button>
         </article>
       ))}
-    </div>
+    </section>
   );
 }
 
@@ -76,40 +81,54 @@ export function ReportReader({
   pending: boolean;
 }) {
   return (
-    <div className="report-reader">
+    <div className="zn-reader">
       <button
-        className="button button-ghost button-small"
-        style={{ marginBottom: 17 }}
+        className="button button-quiet zn-reader-back"
+        type="button"
         onClick={onBack}
       >
-        <ArrowLeft size={15} />
+        <ArrowLeft size={16} aria-hidden="true" />
         리포트 목록
       </button>
-      <article className="panel">
-        <header className="report-reader-head">
-          <p className="eyebrow">ZIPNOTE WEEKLY</p>
+      <article className="zn-reader-sheet">
+        <header className="zn-reader-head">
+          <div className="zn-reader-kicker">
+            <span>{report.periodLabel || "집노트 리포트"}</span>
+            {report.isSample && <span className="badge">샘플 리포트</span>}
+          </div>
           <h1>{report.title}</h1>
-          <p>{report.summary}</p>
-          <small>
-            {report.periodLabel || formatDate(report.publishedAt, true)} ·{" "}
-            {report.readingMinutes}분 읽기
-          </small>
+          <p className="zn-reader-summary">{report.summary}</p>
+          <div className="zn-reader-meta">
+            <span>
+              발행{" "}
+              <time dateTime={report.publishedAt || undefined}>
+                {formatDate(report.publishedAt, true)}
+              </time>
+            </span>
+            <span>{report.readingMinutes}분 읽기</span>
+            <span>{report.sections.length}개 항목</span>
+          </div>
         </header>
-        <div className="report-reader-content">
+        <div className="zn-reader-content">
           {report.isSample && (
-            <div
-              className="sample-strip"
-              style={{ marginTop: 23, marginBottom: 0 }}
-            >
+            <aside className="zn-reader-sample" aria-label="샘플 안내">
               이 리포트의 단지·가격·사건은 서비스 설명을 위한 가상 예시입니다.
-            </div>
+            </aside>
           )}
           {report.sections.map((section, index) => (
-            <section key={`${index}-${section.heading}`}>
-              <h2>{section.heading}</h2>
+            <section
+              className="zn-reader-section"
+              key={`${index}-${section.heading}`}
+            >
+              <div className="zn-reader-section-title">
+                <span aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h2>{section.heading}</h2>
+              </div>
               <p>{section.content}</p>
               {section.sourceUrl && (
-                <div style={{ marginTop: 10 }}>
+                <div className="zn-reader-source">
                   <SourceLink href={section.sourceUrl}>
                     근거 자료 확인
                   </SourceLink>
@@ -117,29 +136,35 @@ export function ReportReader({
               )}
             </section>
           ))}
-          <div className="feedback-panel">
+          <footer className="zn-reader-feedback">
             <p>이번 리포트가 비교와 판단에 도움이 되었나요?</p>
-            <div className="feedback-buttons">
+            <div
+              className="zn-feedback-options"
+              role="group"
+              aria-label="리포트 평가"
+            >
               <button
-                className={`button ${selectedFeedback === true ? "button-primary" : "button-secondary"} button-small`}
+                className={`button ${selectedFeedback === true ? "button-primary" : "button-secondary"}`}
+                type="button"
                 disabled={pending}
                 aria-pressed={selectedFeedback === true}
                 onClick={() => onFeedback(true)}
               >
-                <ThumbsUp size={14} />
+                <ThumbsUp size={15} aria-hidden="true" />
                 도움이 됐어요
               </button>
               <button
-                className={`button ${selectedFeedback === false ? "button-primary" : "button-secondary"} button-small`}
+                className={`button ${selectedFeedback === false ? "button-primary" : "button-secondary"}`}
+                type="button"
                 disabled={pending}
                 aria-pressed={selectedFeedback === false}
                 onClick={() => onFeedback(false)}
               >
-                <ThumbsDown size={14} />
+                <ThumbsDown size={15} aria-hidden="true" />
                 아쉬워요
               </button>
             </div>
-          </div>
+          </footer>
         </div>
       </article>
     </div>

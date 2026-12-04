@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { BookOpen } from "lucide-react";
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { LoginForm } from "@/components/login-form";
 import { isSupabaseConfigured } from "@/lib/auth";
 
 export const metadata: Metadata = {
-  title: "나의 집노트 시작",
+  title: "로그인",
   robots: { index: false, follow: false },
 };
 export default async function LoginPage({
@@ -18,23 +19,45 @@ export default async function LoginPage({
     <div className="login-page">
       <header className="login-header">
         <Brand />
+        <Link href="/" className="text-link">
+          <ArrowLeft size={14} /> 첫 화면
+        </Link>
       </header>
       <main className="login-main" id="main-content">
-        <section className="panel login-card">
-          <div className="empty-icon" style={{ margin: "0 0 20px" }}>
-            <BookOpen size={24} />
-          </div>
-          <p className="eyebrow">YOUR NEXT CHAPTER</p>
+        <section className="login-context">
+          <span className="story-kicker">나의 집노트</span>
           <h1>
-            나의 집노트를
+            내 집과 다음 집,
             <br />
-            시작해 볼까요?
+            변화를 이어서 읽으세요.
           </h1>
           <p>
-            관심 있는 집과 동네를 담고,
-            <br />
-            나에게 필요한 변화를 모아보세요.
+            관심 단지를 저장하고, 관련 브리핑과 리포트를 한곳에서 확인합니다.
           </p>
+          <dl>
+            <div>
+              <dt>거래</dt>
+              <dd>공개된 가격과 비교 조건</dd>
+            </div>
+            <div>
+              <dt>지역</dt>
+              <dd>정책·공고·정비사업 단계</dd>
+            </div>
+            <div>
+              <dt>기록</dt>
+              <dd>지난 리포트와 이후 정정</dd>
+            </div>
+          </dl>
+          <p className="login-context-note">
+            회원별 자료 연결과 정기 발송을 준비하고 있습니다.
+            <br />
+            가입 전 샘플에서 화면과 기능을 확인할 수 있습니다.
+          </p>
+        </section>
+        <section className="login-card" aria-labelledby="login-title">
+          <p className="story-kicker">계정</p>
+          <h2 id="login-title">이메일로 시작하기</h2>
+          <p>로그인 링크를 이메일로 보내드립니다.</p>
           <LoginForm
             configured={isSupabaseConfigured()}
             reason={params.reason}

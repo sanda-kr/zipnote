@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "집노트 — 관심 있는 집과 동네의 변화를 읽다",
+    default: "집노트 — 주택 거래·정책·정비사업 브리핑",
     template: "%s | 집노트",
   },
   description:
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#244c3b",
+  themeColor: "#161616",
 };
 
 export default function RootLayout({
