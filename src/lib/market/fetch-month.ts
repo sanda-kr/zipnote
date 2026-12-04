@@ -1,7 +1,10 @@
 import { createHash } from "node:crypto";
 import { aggregate, sourceUrl } from "./seoul";
 
-export async function fetchRawMonth(period: string) {
+export async function fetchRawMonth(
+  period: string,
+  dataset: "OA-21275" | "OA-21276" = "OA-21275",
+) {
   if (!/^20\d{2}(0[1-9]|1[0-2])$/.test(period)) throw Error("잘못된 계약월");
   const response = await fetch(
     "https://datafile.seoul.go.kr/bigfile/iot/sheet/json/download.do",
@@ -10,10 +13,10 @@ export async function fetchRawMonth(period: string) {
       cache: "no-store",
       redirect: "error",
       signal: AbortSignal.timeout(25000),
-      headers: { Referer: sourceUrl },
+      headers: { Referer: sourceUrl.replace("OA-21275", dataset) },
       body: new URLSearchParams({
         srvType: "S",
-        infId: "OA-21275",
+        infId: dataset,
         serviceKind: "0",
         pageNo: "1",
         ssUserId: "SAMPLE_VIEW",

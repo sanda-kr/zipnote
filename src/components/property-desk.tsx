@@ -1,0 +1,121 @@
+import Link from "next/link";
+import { Brand } from "./brand";
+import {
+  ArrowUpRight,
+  CalendarDays,
+  ChartNoAxesCombined,
+  BookOpen,
+} from "lucide-react";
+import type { Region, Benchmarks } from "@/lib/weekly/regional";
+import { regionLabel } from "@/lib/weekly/regional";
+import { money } from "@/lib/market/seoul";
+import "@/app/desk.css";
+const nav = [
+  { url: "/calendar", name: "청약 캘린더", icon: CalendarDays },
+  { url: "/regions", name: "지역 시세", icon: ChartNoAxesCombined },
+  { url: "/weekly", name: "월요일 리포트", icon: BookOpen },
+];
+export function DeskHeader({ active }: { active?: string }) {
+  return (
+    <header className="desk-mast">
+      <div className="desk-mast-inner">
+        <Brand />
+        <nav aria-label="부동산 메뉴">
+          {nav.map((x) => (
+            <Link
+              key={x.url}
+              href={x.url}
+              aria-current={active === x.url ? "page" : undefined}
+            >
+              <x.icon size={15} aria-hidden />
+              {x.name}
+            </Link>
+          ))}
+        </nav>
+        <Link className="desk-login" href="/login">
+          로그인
+        </Link>
+      </div>
+    </header>
+  );
+}
+export function DeskFoot() {
+  return (
+    <footer className="desk-foot">
+      <Brand />
+      <div>
+        <Link href="/calendar">청약 캘린더</Link>
+        <Link href="/market">서울 실거래</Link>
+        <Link href="/weekly">리포트 보관함</Link>
+      </div>
+      <span>산다 · 부동산 리서치</span>
+    </footer>
+  );
+}
+export function Price({ v }: { v: number | null | undefined }) {
+  return <>{v == null ? "미공표" : money(v)}</>;
+}
+export function Benchmark({
+  region: r,
+  book: b,
+}: {
+  region: Region;
+  book: Benchmarks;
+}) {
+  return (
+    <section className="region-bench">
+      <div className="desk-section-top">
+        <div>
+          <p className="desk-label">한국부동산원 · {b.period} 조사</p>
+          <h3>{regionLabel(r)} 아파트 시세</h3>
+        </div>
+        <Link href={"/regions?area=" + r.code}>
+          지역 비교 <ArrowUpRight size={15} />
+        </Link>
+      </div>
+      <div className="price-pair">
+        <div>
+          중위 매매가격
+          <strong>
+            <Price v={r.sale.at(-1)} />
+          </strong>
+        </div>
+        <div>
+          중위 전세가격
+          <strong>
+            <Price v={r.lease.at(-1)} />
+          </strong>
+        </div>
+      </div>
+      <p className="desk-note">
+        지역 전체 면적대를 포함한 조사 표본의 중간 가격입니다. 공표일{" "}
+        {b.published}. <a href={b.index}>통계 원문 ↗</a>
+      </p>
+    </section>
+  );
+}
+export function Trend({
+  values,
+  labels,
+  label,
+}: {
+  values: (number | null)[];
+  labels: string[];
+  label: string;
+}) {
+  const present = values.filter((v): v is number => v !== null),
+    max = Math.max(...present, 1);
+  return (
+    <div className="desk-trend" aria-label={label}>
+      {values.map((v, i) => (
+        <div className="trend-col" key={labels[i]}>
+          <span>
+            {v === null ? "—" : Number((v / 10000).toFixed(2)) + "억"}
+          </span>
+          <i style={{ height: (v === null ? 0 : (v / max) * 68) + "px" }} />
+          <small>{labels[i].slice(2).replace("-", ".")}</small>
+        </div>
+      ))}
+    </div>
+  );
+}

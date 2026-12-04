@@ -1,3 +1,4 @@
+import { DeskHeader, DeskFoot } from "@/components/property-desk";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -24,25 +25,31 @@ export default async function Market({
     data = null;
   }
   return (
-    <main id="main-content" className="market-wrap">
-      <MarketHeader code={code} />
-      {data ? (
-        <MarketReport data={data} />
-      ) : (
-        <section role="status" className="market-sheet">
-          <h1>자료 확인이 지연되고 있어요.</h1>
-          <p>
-            서울시 원본을 확인한 뒤 이 지역의 거래를 표시합니다. 잠시 후 다시
-            조회해 주세요.
-          </p>
-        </section>
-      )}
-      <nav className="market-actions">
-        <Link href="/market/sample">마포구 샘플과 PDF 보기 →</Link>
-        {data && (
-          <a href={"/api/market?district=" + code}>이 리포트의 데이터(JSON)</a>
+    <>
+      <DeskHeader active="/regions" />
+      <main id="main-content" className="market-wrap">
+        <MarketHeader code={code} />
+        {data ? (
+          <MarketReport data={data} />
+        ) : (
+          <section role="status" className="market-sheet">
+            <h1>자료 확인이 지연되고 있어요.</h1>
+            <p>
+              서울시 원본을 확인한 뒤 이 지역의 거래를 표시합니다. 잠시 후 다시
+              조회해 주세요.
+            </p>
+          </section>
         )}
-      </nav>
-    </main>
+        <nav className="market-actions">
+          <Link href="/market/sample">마포구 샘플과 PDF 보기 →</Link>
+          {data && (
+            <a href={"/api/market?district=" + code}>
+              이 리포트의 데이터(JSON)
+            </a>
+          )}
+        </nav>
+      </main>
+      <DeskFoot />
+    </>
   );
 }
