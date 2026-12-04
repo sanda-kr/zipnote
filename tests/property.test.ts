@@ -136,3 +136,35 @@ test("published calendar keeps all confirmed complexes and current source links"
   assert.ok(sale.profile.sites[0].places?.some((p) => p.category === "학교"));
   assert.ok(c.entries.some((e) => e.profile.sites.length > 2));
 });
+test("LH separates base pairs from deposit conversion and verifies mixed monetary units", async () => {
+  const { rentTerms } = await import("../scripts/weekly/rent-terms");
+  const profile = {
+    sites: [
+      {
+        name: "거제장평3 국민임대",
+        address: "경상남도 거제시",
+        units: [{ name: "59", area: 59.88 }],
+      },
+    ],
+  };
+  const proof = rentTerms(
+    "임대보증금(원) 월임대료\n계 계약금 잔금 (원)\n(+)28,000,000 57,382,000 104,830\n거제장평3 59 29,382,000 1,469,100 27,912,900 244,830\n",
+    profile,
+  );
+  assert.deepEqual(proof?.low, { deposit: 29382000, rent: 244830, page: 1 });
+  assert.equal(proof?.verifiedPairs, 1);
+  assert.equal(
+    rentTerms(
+      "임대보증금(천원) 월임대료(원)\n계 계약금 잔금\n36형 69,200 3,460 65,740 322,930",
+      { sites: [] },
+    )?.low?.deposit,
+    69200000,
+  );
+  assert.equal(
+    rentTerms(
+      "임대보증금(원) 월임대료\n계 계약금 잔금\n39T 25,688,000 1,284,400 24,403,000 219,760",
+      { sites: [] },
+    )?.verifiedPairs,
+    0,
+  );
+});

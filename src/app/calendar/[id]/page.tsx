@@ -67,6 +67,43 @@ export default async function Detail({ params }: Props) {
           <article>
             <section className="desk-panel">
               <h2>주택형별 공급조건</h2>
+              {p.rentTable && p.pdf && (
+                <div className="rent-file">
+                  <h3>임대조건 원문 표</h3>
+                  {p.rentTable.low && (
+                    <>
+                      <p>
+                        공고문에서 총보증금이 계약금과 잔금의 합과 일치하는
+                        기본조건 {p.rentTable.verifiedPairs}쌍을 확인했습니다.
+                        아래는 그중 실제로 짝을 이루는 금액입니다.
+                      </p>
+                      <ul>
+                        {[p.rentTable.low, p.rentTable.high]
+                          .filter((v) => v != null)
+                          .map((v) => (
+                            <li key={v.deposit + "-" + v.rent}>
+                              <strong>
+                                보증금 {v.deposit.toLocaleString("ko-KR")}원
+                              </strong>{" "}
+                              · 월 {v.rent.toLocaleString("ko-KR")}원{" "}
+                              <a href={p.pdf + "#page=" + v.page}>
+                                원문 {v.page}쪽 ↗
+                              </a>
+                            </li>
+                          ))}
+                      </ul>
+                    </>
+                  )}
+                  <p className="desk-note">
+                    주택형·소득구간과 보증금 전환 선택에 따라 달라집니다.{" "}
+                    {p.rentTable.pages.map((n) => (
+                      <a key={n} href={p.pdf + "#page=" + n}>
+                        조건표 {n}쪽 ↗{" "}
+                      </a>
+                    ))}
+                  </p>
+                </div>
+              )}
               {p.sites.map((s, i) => (
                 <div className="site-block" key={s.address + i}>
                   <h3>{s.name || "공급 단지"}</h3>
