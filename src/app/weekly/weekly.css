@@ -163,6 +163,11 @@
   }
 }
 @media print {
+  body {background: #fff}
+  .skip-link {display:none !important}
+  .week-paper p {line-height:1.5}
+  .week-paper .week-lines li,.week-paper .week-story {padding:7px 0}
+  .week-paper .week-label {break-after:avoid}
   .week-mast > a:not(.brand),
   .week-contents,
   .week-paper footer > a {

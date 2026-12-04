@@ -24,3 +24,9 @@
 | 가격·전세지수, 분양가 | [한국부동산원 R-ONE](https://www.reb.or.kr/r-one/portal/openapi/openApiDevPage.do), [HUG 분양가격지수](https://www.data.go.kr/data/15058820/openapi.do) | 조사 완료. 표본지수·분양가격과 실제 계약 중앙값을 구분 |
 | 미분양·착공·준공·인구 | [국토교통 통계누리](https://stat.molit.go.kr/portal/cate/statMetaView.do?hRsId=32), [KOSIS API](https://kosis.kr/openapi/introduce/introduce_01List.do) | 조사 완료. 기준월과 발표일을 분리해 확장 가능 |
 | 건물·토지·공시가격 | [건축물대장](https://www.data.go.kr/data/15134735/openapi.do), [개별공시지가](https://www.data.go.kr/data/15124014/openapi.do) | 조사 완료. 지번·지역코드 매칭이 필요한 단지 단위 자료 |
+
+## 운영 확인 · 2026-12-04
+
+- 첫 호의 원본 독립 계산 결과는 서울 일반 매매 290건, 전용 84㎡대 66건, 해당 중앙값 93,750만원이다. 청약 공고 12개에서 단계별 일정 16개를 확인했다.
+- 운영 홈페이지에서 320px와 1280px로 첫 호, 12주·25개 구 표, 금리, 정부 발표 5개, 접수 일정 및 보관함을 확인했다. 같은 입력으로 로컬 편집 워커를 처음부터 다시 실행하는 검사도 통과했다.
+- 운영 호수 조회 뒤 LaunchAgent가 정상 종료했으며 다음 실행 대상은 2026-12-07 08:00 KST로 확인했다. 미래 회차의 실제 발행 시각은 해당 실행 뒤 확인할 수 있다.
