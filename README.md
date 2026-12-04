@@ -4,6 +4,8 @@
 
 집노트는 관심 단지의 공개 거래, 정책·공고와 변화 이력을 정리하는 부동산 리서치 서비스다. 현재 저장소는 사업 기획을 바탕으로 만든 **Next.js + Supabase 초기 앱**이다.
 
+**서비스 주소:** [zipnote-alpha.vercel.app](https://zipnote-alpha.vercel.app) · [샘플 둘러보기](https://zipnote-alpha.vercel.app/demo)
+
 ![집노트 샘플 대시보드 — 모든 단지·거래 정보는 가상 예시](docs/screenshots/dashboard.png)
 
 [첫 화면](docs/screenshots/home.png) · [모바일 화면](docs/screenshots/mobile.png)
@@ -101,6 +103,7 @@ Playwright는 기본적으로 브라우저를 설치해서 사용한다. 기존 
 - [제품 및 기술 결정](docs/PRODUCT-DECISIONS.md)
 - [실제 구현 상태와 후속 작업](docs/IMPLEMENTATION.md)
 - [프로젝트 연결·배포 가이드](docs/SETUP.md)
+- [Vercel 배포 대상과 환경변수](docs/DEPLOYMENT.md)
 - [데이터 구조·접근 권한](docs/DATABASE.md)
 
 기획서의 가격·고객 목표·수익 모델은 검증 가정이다. 초기 앱에서 실제 결제를 받거나 최신 시장 데이터를 자동 수집하고 있다는 의미가 아니다.

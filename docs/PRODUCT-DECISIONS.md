@@ -53,3 +53,9 @@
 ## D010. 원본 기획 보존
 
 `PRODUCT-PLAN.md`는 최초 사업 검토 내용을 집노트 명칭으로 정리한 문서다. 해당 문서에 있는 목표 고객 수, 수익 예측, 기능 계획을 구현 완료로 바꾸지 않는다. 실제 변경은 이 결정 기록과 `IMPLEMENTATION.md`에 추가한다.
+
+## D011. Vercel 프로덕션 배포
+
+사용자가 Vercel에 셋업하고 실제로 띄워 달라고 요청했다. 연결 계정 `official.sanda.kr@gmail.com`의 SANDA 팀 `sanda-krs-projects`에 집노트 전용 프로젝트를 생성한다. GitHub `main`을 연결하고 Node.js 24와 서울 함수 리전을 사용한다.
+
+서비스 주소는 Vercel이 할당한 `https://zipnote-alpha.vercel.app`이다. 프로덕션 `APP_URL`도 같은 HTTPS origin으로 맞춘다. Supabase 조직 연결을 기다리는 동안에는 랜딩과 명시적인 샘플 경험을 제공하고 로그인 화면에서 계정 연결 준비 상태를 안내한다. 이 배포 요청을 실제 자료 수집이나 유료 결제 개시로 해석하지 않는다. 상세 구성은 [배포 문서](DEPLOYMENT.md)에 기록한다.
