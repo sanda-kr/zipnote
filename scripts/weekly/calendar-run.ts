@@ -1,3 +1,4 @@
+import { enrichRents } from "./rent-terms";
 import { readFile, writeFile } from "node:fs/promises";
 import { outlook } from "./outlook";
 import { enrichPlaces } from "./amenities";
@@ -11,6 +12,7 @@ async function run() {
   await Promise.all([
     enrichContracts(data.entries, book, checked),
     enrichPlaces(data.entries),
+    enrichRents(data.entries),
   ]);
   await writeFile(target, JSON.stringify(data, null, 2) + "\n");
   console.log(data.checked, data.entries.length + "개 공고");

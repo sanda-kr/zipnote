@@ -31,6 +31,13 @@ test("calendar filters relevant stages, distinguishes public rents and opens a v
   await page.getByRole("searchbox").fill("원주무실5");
   await page.getByRole("link", { name: /공공임대.*원주무실5/ }).click();
   await expect(page.getByText(/30,831,000원 \/ 250,850원/)).toBeVisible();
+  await expect(
+    page.getByText("임대조건 원문 표", { exact: true }),
+  ).toBeVisible();
+  await expect(page.getByRole("link", { name: /조건표 4쪽/ })).toHaveAttribute(
+    "href",
+    /#page=4$/,
+  );
 });
 test("regions compare two areas and weekly report links to relevant detail", async ({
   page,

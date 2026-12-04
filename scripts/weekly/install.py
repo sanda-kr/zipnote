@@ -29,7 +29,7 @@ with tempfile.TemporaryDirectory(dir=root) as folder:
 label="kr.sanda.zipnote.weekly"
 agent=home/"Library/LaunchAgents"/(label+".plist")
 spec=dict(Label=label,ProgramArguments=["/usr/bin/python3",str(root/"publish.py")],WorkingDirectory=str(root),
-          StartCalendarInterval={"Weekday":1,"Hour":8,"Minute":0},StartInterval=3600,RunAtLoad=True,ProcessType="Background",
+          StartCalendarInterval={"Hour":8,"Minute":0},StartInterval=3600,RunAtLoad=True,ProcessType="Background",
           EnvironmentVariables={"PATH":"/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin","ZIPNOTE_PDFTOTEXT":str(poppler),"SSL_CERT_FILE":"/etc/ssl/cert.pem","TZ":"Asia/Seoul"},
           StandardOutPath=str(root/"publish.log"),StandardErrorPath=str(root/"error.log"))
 target="gui/"+str(os.getuid())

@@ -856,3 +856,34 @@ body:has(.desk-mast) {
 .demo-examples li a {
   font-size: 13px;
 }
+
+.rent-file {
+  padding: 15px 17px;
+  border-left: 3px solid #308371;
+  background: #eef5f0;
+  margin-bottom: 15px;
+}
+.rent-file h3 {
+  margin: 0 0 5px;
+}
+.rent-file p,
+.rent-file li {
+  font-size: 13px;
+}
+.rent-file ul {
+  margin: 8px 0;
+  list-style: none;
+  padding: 0;
+}
+.rent-file li a {
+  color: #116557;
+  text-decoration: underline;
+}
+.rent-file li + li {
+  margin-top: 4px;
+}
+@media print {
+  body:has(.desk-mast) {
+    background: #fff !important;
+  }
+}

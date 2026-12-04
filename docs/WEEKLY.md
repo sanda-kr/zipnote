@@ -9,7 +9,7 @@
 - 한국은행 기준금리와 개인의 주담대 약정금리를 구분한다. 정부 발표는 정책브리핑 주택 검색에서 해당 주 원문과 PDF를 열어 확인한다. Ollama가 보도자료의 읽는 순서와 핵심 근거 구절을 고른다. 모델이 고른 근거가 원문에 존재하는지 검사하고, 그 구절과 숫자가 일치하는 요약만 두 번째 사실 검증을 거친다. 검증에서 탈락한 요약은 생략하며 원문 링크를 유지한다. 거래·금리·날짜는 코드로 산출한다. 첫 호의 별도 편집 요약은 기관 원본과 대조했다.
 - 개발 환경에서 `npm run report:weekly -- 2026-11-30 /tmp/edition.json`으로 새 자료를 점검한다. Node 24, pdftotext, localhost Ollama의 qwen3:14b가 필요하다. pdftotext 경로는 ZIPNOTE_PDFTOTEXT로 지정한다. 결측 응답이나 모델 오류는 실패로 종료하고 다음 점검에서 재시도한다.
 - 기본 편집기는 `ZIPNOTE_EDITOR=ollama`다. 추후 운영자가 `ZIPNOTE_EDITOR=anthropic`, `ZIPNOTE_CLAUDE_MODEL`, `ANTHROPIC_API_KEY`를 함께 설정하면 Claude Messages 도구 출력으로 전환한다. 운영 중 클라우드 자동 대체는 없다. 후속 설정 파일은 사용자 Library의 SANDA/Zipnote Weekly/editor.env(권한 600)다. 이 파일에 청약홈 승인키도 설정할 수 있다.
-- Mac 사용자 LaunchAgent `kr.sanda.zipnote.weekly`는 월요일 08:00, 로그인 직후와 시간 단위로 확인한다. 백그라운드 실행 파일은 사용자 Library의 별도 경로에 설치한다. 발행을 놓치면 마지막 호의 다음 월요일부터 차례로 보충한다. GitHub contents API로 새 호 하나만 생성하고 기존 호에는 덮어쓰지 않는다. Git 연동 Vercel이 사이트에 반영한다. 이메일 발송은 꺼져 있다.
+- Mac 사용자 LaunchAgent `kr.sanda.zipnote.weekly`는 매일 한국시간 08:00, 로그인 직후와 시간 단위로 확인한다. 청약 달력은 일별로 갱신하고 주간지는 월요일 08:00 이후 지난주 자료를 발행한다. 백그라운드 실행 파일은 사용자 Library의 별도 경로에 설치한다. 발행을 놓치면 마지막 호의 다음 월요일부터 차례로 보충한다. GitHub contents API로 새 호 하나만 생성하고 기존 호에는 덮어쓰지 않는다. Git 연동 Vercel이 사이트에 반영한다. 이메일 발송은 꺼져 있다.
 - 설치/업데이트는 저장소에서 `python3 scripts/weekly/install.py`로 실행한다. 모델은 루프백으로만 호출하며 원본에 있는 공개 자료만 편집기에 제공한다.
 
 ## 조사한 공공 자료원

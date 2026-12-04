@@ -21,7 +21,9 @@
               {
                 "name": "59",
                 "area": 59.88,
-                "count": 20
+                "count": 20,
+                "deposit": "29,382,000",
+                "rent": "244,830"
               }
             ],
             "places": [
@@ -82,7 +84,19 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69440759",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 29382000,
+            "rent": 244830,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -211,16 +225,6 @@
             ]
           }
         ],
-        "extraDates": [
-          {
-            "name": "당첨자 발표일",
-            "value": "2026-12-08"
-          },
-          {
-            "name": "계약일",
-            "value": "2027-02-15 ~ 2027-02-17"
-          }
-        ],
         "notes": [
           "계약금 10%, 중도금 60%, 잔금 30%입니다. 분양가상한제 적용 단지로 발코니 확장비와 유상옵션은 별도입니다."
         ],
@@ -247,6 +251,16 @@
                 "price": "2억 7,000만 원"
               }
             ]
+          }
+        ],
+        "extraDates": [
+          {
+            "name": "당첨자 발표일",
+            "value": "2026-12-08"
+          },
+          {
+            "name": "계약일",
+            "value": "2027-02-15 ~ 2027-02-17"
           }
         ]
       },
@@ -295,7 +309,9 @@
               {
                 "name": "39",
                 "area": 39.965,
-                "count": 150
+                "count": 150,
+                "deposit": "6,604,000",
+                "rent": "56,560"
               }
             ],
             "places": [
@@ -687,7 +703,9 @@
               {
                 "name": "47",
                 "area": 47.36,
-                "count": 4
+                "count": 4,
+                "deposit": "17,751,000",
+                "rent": "99,340"
               },
               {
                 "name": "55",
@@ -717,7 +735,24 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69491964",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 17,
+          "low": {
+            "deposit": 5602000,
+            "rent": 63030,
+            "page": 5
+          },
+          "high": {
+            "deposit": 20690000,
+            "rent": 113530,
+            "page": 5
+          }
+        }
       },
       "stages": [
         {
@@ -748,12 +783,16 @@
               {
                 "name": "36A",
                 "area": 36.56,
-                "count": 22
+                "count": 22,
+                "deposit": "8,300,000",
+                "rent": "188,000"
               },
               {
                 "name": "44A",
                 "area": 44.28,
-                "count": 12
+                "count": 12,
+                "deposit": "15,400,000",
+                "rent": "199,000"
               }
             ],
             "places": [
@@ -788,7 +827,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69338139",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 8300000,
+            "rent": 188000,
+            "page": 2
+          },
+          "high": {
+            "deposit": 15400000,
+            "rent": 199000,
+            "page": 2
+          }
+        }
       },
       "stages": [
         {
@@ -854,7 +909,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69335775",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 3106000,
+            "rent": 61760,
+            "page": 2
+          },
+          "high": {
+            "deposit": 13859000,
+            "rent": 137830,
+            "page": 2
+          }
+        }
       },
       "stages": [
         {
@@ -895,7 +966,9 @@
               {
                 "name": "46",
                 "area": 46.78,
-                "count": 15
+                "count": 15,
+                "deposit": "16,215,000",
+                "rent": "205,500"
               }
             ],
             "places": [
@@ -957,7 +1030,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69378375",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 7068000,
+            "rent": 136720,
+            "page": 4
+          },
+          "high": {
+            "deposit": 16215000,
+            "rent": 205500,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -993,7 +1082,9 @@
               {
                 "name": "29B",
                 "area": 29.75,
-                "count": 5
+                "count": 5,
+                "deposit": "5,801,000",
+                "rent": "118,290"
               },
               {
                 "name": "36A",
@@ -1250,7 +1341,9 @@
               {
                 "name": "36",
                 "area": 36.63,
-                "count": 20
+                "count": 20,
+                "deposit": "12,897,000",
+                "rent": "84,030"
               }
             ],
             "places": [
@@ -1267,7 +1360,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429948",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 14,
+          "low": {
+            "deposit": 5801000,
+            "rent": 118290,
+            "page": 5
+          },
+          "high": {
+            "deposit": 27237000,
+            "rent": 168600,
+            "page": 5
+          }
+        }
       },
       "stages": [
         {
@@ -1443,7 +1552,24 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69363450",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 4,
+          "low": {
+            "deposit": 8748000,
+            "rent": 171210,
+            "page": 4
+          },
+          "high": {
+            "deposit": 26438000,
+            "rent": 267990,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -1474,7 +1600,9 @@
               {
                 "name": "29",
                 "area": 29.95,
-                "count": 30
+                "count": 30,
+                "deposit": "9,348,000",
+                "rent": "135,930"
               }
             ],
             "places": [
@@ -1536,7 +1664,18 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69443171",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 9348000,
+            "rent": 135930,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -1715,7 +1854,18 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334954",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 11566000,
+            "rent": 164760,
+            "page": 5
+          }
+        }
       },
       "stages": [
         {
@@ -2191,7 +2341,14 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69613723",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            6
+          ],
+          "verifiedPairs": 0
+        }
       },
       "stages": [
         {
@@ -2285,7 +2442,6 @@
             ]
           }
         ],
-        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69374125",
         "notes": [
           "기본 임대조건은 공고일 기준입니다. 예비자로 선정된 후 공가가 생기면 계약하며, 계약 시점에 임대조건이 달라질 수 있습니다."
         ],
@@ -2305,7 +2461,19 @@
               }
             ]
           }
-        ]
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69374125",
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 30831000,
+            "rent": 250850,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -2521,7 +2689,9 @@
               {
                 "name": "39",
                 "area": 39.25,
-                "count": 70
+                "count": 70,
+                "deposit": "21,373,000",
+                "rent": "124,220"
               }
             ],
             "places": [
@@ -2590,7 +2760,9 @@
               {
                 "name": "35㎡",
                 "area": 35.28,
-                "count": 30
+                "count": 30,
+                "deposit": "13,878,000",
+                "rent": "76,310"
               }
             ],
             "places": [
@@ -2733,7 +2905,9 @@
               {
                 "name": "36",
                 "area": 36.67,
-                "count": 14
+                "count": 14,
+                "deposit": "19,980,000",
+                "rent": "117,000"
               }
             ],
             "places": [
@@ -2777,7 +2951,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386607",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            6
+          ],
+          "verifiedPairs": 8,
+          "low": {
+            "deposit": 10561000,
+            "rent": 133410,
+            "page": 6
+          },
+          "high": {
+            "deposit": 32013000,
+            "rent": 276690,
+            "page": 6
+          }
+        }
       },
       "stages": [
         {
@@ -2808,7 +2998,9 @@
               {
                 "name": "29",
                 "area": 29.39,
-                "count": 50
+                "count": 50,
+                "deposit": "9,091,000",
+                "rent": "182,490"
               },
               {
                 "name": "29(주거약자)",
@@ -2818,7 +3010,9 @@
               {
                 "name": "37",
                 "area": 37.28,
-                "count": 50
+                "count": 50,
+                "deposit": "15,597,000",
+                "rent": "236,680"
               },
               {
                 "name": "46",
@@ -2889,7 +3083,24 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69473620",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 9091000,
+            "rent": 182490,
+            "page": 5
+          },
+          "high": {
+            "deposit": 15597000,
+            "rent": 236680,
+            "page": 5
+          }
+        }
       },
       "stages": [
         {
@@ -2925,7 +3136,9 @@
               {
                 "name": "36형",
                 "area": 36.84,
-                "count": 80
+                "count": 80,
+                "deposit": "10,608,000",
+                "rent": "179,630"
               },
               {
                 "name": "46형",
@@ -3004,7 +3217,9 @@
               {
                 "name": "39",
                 "area": 39.57,
-                "count": 30
+                "count": 30,
+                "deposit": "12,821,000",
+                "rent": "113,540"
               },
               {
                 "name": "46",
@@ -3083,7 +3298,9 @@
               {
                 "name": "39㎡형",
                 "area": 39.8,
-                "count": 50
+                "count": 50,
+                "deposit": "12,253,000",
+                "rent": "110,280"
               },
               {
                 "name": "46㎡형",
@@ -3162,7 +3379,9 @@
               {
                 "name": "51",
                 "area": 51.93,
-                "count": 50
+                "count": 50,
+                "deposit": "18,128,000",
+                "rent": "158,190"
               },
               {
                 "name": "59",
@@ -3228,7 +3447,24 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69452944",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 11,
+          "low": {
+            "deposit": 8679000,
+            "rent": 135030,
+            "page": 5
+          },
+          "high": {
+            "deposit": 22908000,
+            "rent": 238710,
+            "page": 5
+          }
+        }
       },
       "stages": [
         {
@@ -3259,7 +3495,9 @@
               {
                 "name": "38",
                 "area": 38.64,
-                "count": 25
+                "count": 25,
+                "deposit": "11,100,000",
+                "rent": "69,370"
               }
             ],
             "places": [
@@ -3303,7 +3541,18 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69388506",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 11100000,
+            "rent": 69370,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -3400,7 +3649,24 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69346127",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 16890000,
+            "rent": 159040,
+            "page": 3
+          },
+          "high": {
+            "deposit": 28849000,
+            "rent": 212040,
+            "page": 3
+          }
+        }
       },
       "stages": [
         {
@@ -3436,7 +3702,9 @@
               {
                 "name": "51",
                 "area": 51.93,
-                "count": 8
+                "count": 8,
+                "deposit": "34,045,000",
+                "rent": "232,850"
               }
             ],
             "places": [
@@ -3480,7 +3748,18 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69567782",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 34045000,
+            "rent": 232850,
+            "page": 5
+          }
+        }
       },
       "stages": [
         {
@@ -3516,7 +3795,9 @@
               {
                 "name": "33형",
                 "area": 33.92,
-                "count": 39
+                "count": 39,
+                "deposit": "13,894,000",
+                "rent": "201,740"
               },
               {
                 "name": "46형",
@@ -3582,7 +3863,19 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69473645",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 13894000,
+            "rent": 201740,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -3613,7 +3906,9 @@
               {
                 "name": "46",
                 "area": 46.53,
-                "count": 20
+                "count": 20,
+                "deposit": "17,700,000",
+                "rent": "125,260"
               }
             ],
             "places": [
@@ -3648,7 +3943,18 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69439761",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 17700000,
+            "rent": 125260,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -3679,7 +3985,9 @@
               {
                 "name": "39㎡형",
                 "area": 39.57,
-                "count": 50
+                "count": 50,
+                "deposit": "12,243,000",
+                "rent": "108,820"
               }
             ],
             "places": [
@@ -4066,7 +4374,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69432918",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 10,
+          "low": {
+            "deposit": 7114000,
+            "rent": 133430,
+            "page": 4
+          },
+          "high": {
+            "deposit": 26385000,
+            "rent": 200670,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -4374,7 +4698,9 @@
               {
                 "name": "39형",
                 "area": 39.9,
-                "count": 10
+                "count": 10,
+                "deposit": "18,607,000",
+                "rent": "123,160"
               },
               {
                 "name": "46형",
@@ -4590,7 +4916,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69314063",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 10,
+          "low": {
+            "deposit": 8651000,
+            "rent": 154250,
+            "page": 2
+          },
+          "high": {
+            "deposit": 29413000,
+            "rent": 204260,
+            "page": 2
+          }
+        }
       },
       "stages": [
         {
@@ -4748,7 +5090,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69617287",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 4,
+          "low": {
+            "deposit": 62220000,
+            "rent": 305910,
+            "page": 4
+          },
+          "high": {
+            "deposit": 73200000,
+            "rent": 359900,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -4861,7 +5219,24 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69565488",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3,
+            14
+          ],
+          "verifiedPairs": 18,
+          "low": {
+            "deposit": 5955000,
+            "rent": 62660,
+            "page": 3
+          },
+          "high": {
+            "deposit": 26575000,
+            "rent": 279670,
+            "page": 3
+          }
+        }
       },
       "stages": [
         {
@@ -4892,7 +5267,9 @@
               {
                 "name": "59㎡",
                 "area": 59.29,
-                "count": 30
+                "count": 30,
+                "deposit": "28,722,000",
+                "rent": "183,320"
               }
             ],
             "places": [
@@ -5028,7 +5405,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69406084",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 3,
+          "low": {
+            "deposit": 19445000,
+            "rent": 147210,
+            "page": 4
+          },
+          "high": {
+            "deposit": 31947000,
+            "rent": 218030,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -5166,7 +5559,23 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69558849",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 5,
+          "low": {
+            "deposit": 130000000,
+            "rent": 562250,
+            "page": 3
+          },
+          "high": {
+            "deposit": 132400000,
+            "rent": 572630,
+            "page": 3
+          }
+        }
       },
       "stages": [
         {
@@ -5259,7 +5668,18 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69522946",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 14171000,
+            "rent": 205310,
+            "page": 3
+          }
+        }
       },
       "stages": [
         {
@@ -5509,7 +5929,24 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69590528",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 7,
+          "low": {
+            "deposit": 12598000,
+            "rent": 181690,
+            "page": 4
+          },
+          "high": {
+            "deposit": 47663000,
+            "rent": 287330,
+            "page": 4
+          }
+        }
       },
       "stages": [
         {
@@ -5708,6 +6145,7 @@
             ]
           }
         ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69619489",
         "compare": [
           {
             "locality": "서울가좌역 행복주택 · 성산동 / 전용면적 차이 3㎡ 이내",
@@ -5774,20 +6212,36 @@
                 "area": 14.144,
                 "day": "2026-11-21",
                 "floor": "6층",
-                "kind": "전세",
-                "price": "1억 6,000만 원"
+                "kind": "월세",
+                "price": "보증금 1억 5,400만 원 / 월 8만 원"
               },
               {
                 "name": "이문휘경지웰에스테이트",
                 "area": 14.144,
                 "day": "2026-11-21",
                 "floor": "6층",
-                "kind": "월세",
-                "price": "보증금 1억 5,400만 원 / 월 8만 원"
+                "kind": "전세",
+                "price": "1억 6,000만 원"
               }
             ]
           }
-        ]
+        ],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 7,
+          "low": {
+            "deposit": 36040000,
+            "rent": 150160,
+            "page": 2
+          },
+          "high": {
+            "deposit": 94800000,
+            "rent": 395000,
+            "page": 2
+          }
+        }
       },
       "stages": [
         {
@@ -5880,7 +6334,13 @@
           }
         ],
         "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763955",
-        "compare": []
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 0
+        }
       },
       "stages": [
         {
@@ -5937,8 +6397,24 @@
             ]
           }
         ],
-        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740110",
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740100",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            6
+          ],
+          "verifiedPairs": 11,
+          "low": {
+            "deposit": 6876000,
+            "rent": 95770,
+            "page": 6
+          },
+          "high": {
+            "deposit": 22970000,
+            "rent": 319930,
+            "page": 6
+          }
+        }
       },
       "stages": [
         {
@@ -6021,7 +6497,19 @@
             ]
           }
         ],
-        "compare": []
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69731860",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 14198000,
+            "rent": 136080,
+            "page": 2
+          }
+        }
       },
       "stages": [
         {

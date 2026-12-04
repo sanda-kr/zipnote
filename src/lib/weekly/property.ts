@@ -48,7 +48,14 @@ export type Evidence = {
   checked: string;
   contracts: Contract[];
 };
+export type RentTable = {
+  pages: number[];
+  verifiedPairs: number;
+  low?: { deposit: number; rent: number; page: number };
+  high?: { deposit: number; rent: number; page: number };
+};
 export type Profile = {
+  rentTable?: RentTable;
   pdf?: string;
   sites: Site[];
   notes?: string[];

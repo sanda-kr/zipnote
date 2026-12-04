@@ -68,13 +68,18 @@ export function lhProfile($: CheerioAPI): Profile {
       units,
     });
   });
-  const pdfLink = $("a")
+  const pdfLinks = $("a")
     .toArray()
-    .find(
+    .filter(
       (a) =>
-        /공고문.*[.]pdf/i.test($(a).text()) &&
+        /모집|공고/.test($(a).text()) &&
+        /[.]pdf\s*$/i.test($(a).text()) &&
+        !/평면|신청서|안내책자|계약서|개인정보|제출양식/.test($(a).text()) &&
         /fileDownLoad\('\d+'\)/.test($(a).attr("href") ?? ""),
     );
+  const pdfLink =
+    pdfLinks.find((a) => !/요약|축약|공급안내/.test($(a).text())) ??
+    pdfLinks[0];
   const fileId = pdfLink
     ? $(pdfLink)
         .attr("href")
@@ -144,10 +149,33 @@ export function entries(stages: DetailedStage[]): Entry[] {
   for (const s of stages) {
     const { profile: raw, ...stage } = s;
     const note = (overrides as Record<string, Profile>)[s.url];
+    const sites = raw?.sites?.length
+      ? raw.sites.map((site) => {
+          const earlier = note?.sites.find((v) => v.address === site.address);
+          if (!earlier) return site;
+          return {
+            ...site,
+            name: site.name === "공급 단지" ? earlier.name : site.name,
+            point: earlier.point,
+            units: site.units.map((unit) => {
+              const known = earlier.units.find(
+                (u) => u.name === unit.name && u.area === unit.area,
+              );
+              if (!known || unit.maxPrice !== known.maxPrice) return unit;
+              return {
+                ...unit,
+                minPrice: known.minPrice,
+                count: unit.count ?? known.count,
+              };
+            }),
+          };
+        })
+      : structuredClone(note?.sites ?? []);
     const profile: Profile = {
-      ...raw,
       ...note,
-      sites: note?.sites.length ? note.sites : (raw?.sites ?? []),
+      ...raw,
+      sites,
+      compare: note?.compare ? structuredClone(note.compare) : undefined,
     };
     let e = map.get(s.url);
     if (!e) {

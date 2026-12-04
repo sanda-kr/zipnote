@@ -190,7 +190,7 @@ export default async function HomePage() {
             ))}
           </ul>
         </section>
-        <section className="desk-demo">
+        <section className="desk-demo" id="subscription">
           <h2>집노트 이용 안내</h2>
           <div>
             <Link href="/market/sample">샘플 리포트 읽어보기</Link>
