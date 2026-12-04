@@ -374,7 +374,8 @@ export function Workspace({
                   className="zn-market-entry"
                   aria-labelledby="public-market-title"
                 >
-                  <h2 id="public-market-title">서울 아파트 실거래 리포트</h2>
+                  <h2 id="public-market-title">집노트 발행 리포트</h2>
+                  <Link href="/weekly" className="text-link">월요일판 읽기 →</Link>
                   <p>서울시 공개 원본의 거래를 계약월 기준으로 확인합니다.</p>
                   <div className="zn-market-entry-links">
                     {[

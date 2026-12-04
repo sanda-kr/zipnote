@@ -15,11 +15,13 @@
     "test": "node --import tsx --test tests/*.test.ts",
     "test:db": "node --import tsx scripts/verify-database.ts",
     "test:e2e": "playwright test",
-    "report:public": "node --import tsx scripts/public-report.ts"
+    "report:public": "node --import tsx scripts/public-report.ts",
+    "report:weekly": "node --import tsx scripts/weekly/build.ts"
   },
   "dependencies": {
     "@supabase/ssr": "0.12.7",
     "@supabase/supabase-js": "2.120.0",
+    "cheerio": "1.2.0",
     "clsx": "2.1.1",
     "lucide-react": "1.87.0",
     "next": "16.5.0",
