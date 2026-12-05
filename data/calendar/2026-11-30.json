@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "start": "2026-11-30",
   "end": "2026-12-27",
   "entries": [
@@ -6149,7 +6149,7 @@
         "compare": [
           {
             "locality": "서울가좌역 행복주택 · 성산동 / 전용면적 차이 3㎡ 이내",
-            "checked": "2026-12-05",
+            "checked": "2026-12-06",
             "url": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
             "contracts": [
               {
@@ -6188,9 +6188,17 @@
           },
           {
             "locality": "서울휘경 행복주택 · 휘경동 / 전용면적 차이 3㎡ 이내",
-            "checked": "2026-12-05",
+            "checked": "2026-12-06",
             "url": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
             "contracts": [
+              {
+                "name": "이문휘경지웰에스테이트",
+                "area": 14.144,
+                "day": "2026-12-04",
+                "floor": "10층",
+                "kind": "월세",
+                "price": "보증금 1,000만 원 / 월 77만 원"
+              },
               {
                 "name": "이문휘경지웰에스테이트",
                 "area": 14.144,
@@ -6203,14 +6211,6 @@
                 "name": "이문휘경지웰에스테이트",
                 "area": 14.144,
                 "day": "2026-11-26",
-                "floor": "6층",
-                "kind": "월세",
-                "price": "보증금 1억 5,400만 원 / 월 8만 원"
-              },
-              {
-                "name": "이문휘경지웰에스테이트",
-                "area": 14.144,
-                "day": "2026-11-21",
                 "floor": "6층",
                 "kind": "월세",
                 "price": "보증금 1억 5,400만 원 / 월 8만 원"
