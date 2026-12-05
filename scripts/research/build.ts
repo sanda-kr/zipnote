@@ -6,6 +6,24 @@ import { aggregate } from "../../src/lib/market/seoul";
 import { assertMonday, shift } from "../../src/lib/weekly/dates";
 import { monthRange } from "../../src/lib/weekly/property";
 import type { ResearchBook, Series } from "../../src/lib/research/model";
+async function researchMonth(period: string) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await fetchRawMonth(period, "OA-21275", 75000);
+    } catch (error) {
+      const retryable =
+        error instanceof TypeError ||
+        (error instanceof Error &&
+          (error.name === "TimeoutError" ||
+            error.name === "AbortError" ||
+            /서울시 자료 응답 (408|429|5\d\d)$/.test(error.message)));
+      if (!retryable || attempt === 2)
+        throw new Error(period + " 서울시 월 자료 조회 실패", { cause: error });
+      console.warn(period + " 서울시 응답 지연, 재조회합니다.");
+      await new Promise((resolve) => setTimeout(resolve, 1800));
+    }
+  }
+}
 async function run() {
   const [issue, target] = process.argv.slice(2);
   assertMonday(issue);
@@ -15,7 +33,7 @@ async function run() {
   const sources: ResearchBook["sources"] = [];
   for (const ym of monthRange(start, end)) {
     const period = ym.replace("-", "");
-    const r = await fetchRawMonth(period);
+    const r = await researchMonth(period);
     aggregate(r.document, period, r.checkedAt, r.hash);
     sources.push({ period, checkedAt: r.checkedAt, sha256: r.hash });
     for (const a of r.document.DATA) {
