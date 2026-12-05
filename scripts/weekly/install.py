@@ -20,11 +20,13 @@ with tempfile.TemporaryDirectory(dir=root) as folder:
     tmp=Path(folder)
     subprocess.run([str(repo/"node_modules/.bin/esbuild"),"scripts/weekly/build.ts","--bundle","--platform=node","--target=node24","--format=cjs","--outfile="+str(tmp/"worker.cjs")],cwd=repo,check=True)
     subprocess.run([str(repo/"node_modules/.bin/esbuild"),"scripts/weekly/calendar-run.ts","--bundle","--platform=node","--target=node24","--format=cjs","--outfile="+str(tmp/"calendar.cjs")],cwd=repo,check=True)
-    for script in ["refresh.py","regional.py"]:
+    subprocess.run([str(repo/"node_modules/.bin/esbuild"),"scripts/research/build.ts","--bundle","--platform=node","--target=node24","--format=cjs","--outfile="+str(tmp/"research.cjs")],cwd=repo,check=True)
+    for script in ["refresh.py","regional.py","research.py"]:
         shutil.copy2(repo/"scripts/weekly"/script,tmp/script)
+    shutil.copy2(repo/"scripts/research/pilot-stats.mjs",tmp/"pilot-stats.mjs")
     shutil.copy2(node,tmp/"node")
     shutil.copy2(repo/"scripts/weekly/publish.py",tmp/"publish.py")
-    for name in ["worker.cjs","calendar.cjs","node","publish.py","refresh.py","regional.py"]:
+    for name in ["worker.cjs","calendar.cjs","node","publish.py","refresh.py","regional.py","research.py","research.cjs","pilot-stats.mjs"]:
         os.replace(tmp/name,root/name)
 label="kr.sanda.zipnote.weekly"
 agent=home/"Library/LaunchAgents"/(label+".plist")

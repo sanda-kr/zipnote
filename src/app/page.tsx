@@ -1,4 +1,5 @@
 import Link from "next/link";
+import "./research/research.css";
 import { demoWorkspace } from "@/lib/demo-data";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { issues, readIssue } from "@/lib/weekly/archive";
@@ -35,16 +36,19 @@ export default async function HomePage() {
               {w.end.slice(5).replace("-", ".")}
             </p>
             <h1>
-              한 주의 <br />
-              주택시장
+              내 예산으로 <br />
+              비교하는 집값
             </h1>
             <p>
-              서울 아파트 계약 <b>{week.n.toLocaleString()}건</b>.<br />
-              우리 동네 거래와 이번 주 청약을 함께 읽습니다.
+              관심 단지의 <b>최근 12주 실제 계약</b>을 비교하세요.<br />
+              내 현금으로 얼마가 더 필요한지 바로 계산합니다.
             </p>
-            <Link className="desk-btn" href={"/weekly/" + id}>
-              이번 호 읽기 <ArrowRight size={17} />
-            </Link>
+            <div className="hero-actions">
+              <Link className="desk-btn" href="/research">
+                내 후보 분석하기 <ArrowRight size={17} />
+              </Link>
+              <Link href={"/weekly/" + id}>이번 호 읽기</Link>
+            </div>
           </section>
           <section className="hero-chart">
             <div>
@@ -195,11 +199,12 @@ export default async function HomePage() {
           <div>
             <Link href="/market/sample">샘플 리포트 읽어보기</Link>
             <Link href="/demo">샘플 브리핑 읽기</Link>
-            <Link href="/login">회원 로그인</Link>
+            <Link href="/pro#access">내 이용권 확인</Link>
           </div>
           <p>
-            주간 리포트와 청약 캘린더는 웹에서 읽을 수 있습니다. 집노트 Pro는 월
-            19,900원(예정)으로 준비 중이며 현재 유료 결제는 열려 있지 않습니다.
+            서울 아파트 단지 한 곳은 무료로 분석할 수 있습니다. Pro는 세 후보의
+            자금과 지난 확인 이후 변화를 비교합니다. 7일 체험 후 자동 청구는
+            없습니다. <Link href="/pro">Pro 체험과 이용 안내 →</Link>
           </p>
           <details className="demo-examples" open>
             <summary>회원 브리핑 예시</summary>

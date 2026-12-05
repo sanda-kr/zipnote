@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  outputFileTracingIncludes: {"/api/research": ["./data/research/*.json.gz","./data/calendar/*.json"], "/research":["./data/research/*.json.gz","./data/calendar/*.json"]},
   async headers() {
     return [{ source: "/:path*", headers: [
       { key: "X-Content-Type-Options", value: "nosniff" },

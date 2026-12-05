@@ -62,6 +62,11 @@ export default async function Detail({ params }: Props) {
           <small>
             공고일 {e.published} · 자료 확인 {checked}
           </small>
+          <div>
+            <Link className="detail-personal" href={"/research?notice=" + e.id}>
+              이 공고를 내 자금 비교표에 열기 →
+            </Link>
+          </div>
         </header>
         <div className="detail-layout">
           <article>

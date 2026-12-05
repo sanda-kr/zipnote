@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { Check } from "lucide-react";
 import type {
@@ -206,7 +207,7 @@ export function SettingsView({
             </li>
           </ul>
           <p className="zn-billing-notice">
-            유료 구독은 아직 시작되지 않았어요.
+            유료 구독은 아직 시작되지 않았어요. <Link href="/pro">개인 리포트 Pro 7일 무료 체험 →</Link>
           </p>
           <p className="settings-note">
             예정 가격은 부가세 포함입니다. 제공 기능과 출시 일정은 확정 후

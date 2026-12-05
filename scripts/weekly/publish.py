@@ -71,10 +71,11 @@ if __name__=="__main__":
         except BlockingIOError:
             sys.exit(0)
         from refresh import refresh
+        from research import research, pilot_metrics
         token=credentials()
         now=dt.datetime.now(KST)
         failed=False
-        for task in (publish,refresh):
+        for task in (publish,refresh,research,pilot_metrics):
             try:
                 task(now,token)
             except Exception as exc:

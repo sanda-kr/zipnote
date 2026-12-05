@@ -51,7 +51,7 @@ export default async function LoginPage({
           <p className="login-context-note">
             회원별 자료 연결과 정기 발송을 준비하고 있습니다.
             <br />
-            가입 전 샘플에서 화면과 기능을 확인할 수 있습니다.
+            서울 실거래 개인 리포트는 바로 열 수 있습니다. <Link href="/research">내 후보 분석 →</Link> · <Link href="/pro#access">체험 이용권 열기 →</Link>
           </p>
         </section>
         <section className="login-card" aria-labelledby="login-title">

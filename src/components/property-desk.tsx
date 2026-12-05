@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {getSupabaseConfig} from "@/lib/supabase/config";
 import { Brand } from "./brand";
 import {
   ArrowUpRight,
@@ -11,6 +12,7 @@ import { regionLabel } from "@/lib/weekly/regional";
 import { money } from "@/lib/market/seoul";
 import "@/app/desk.css";
 const nav = [
+  { url: "/research", name: "내 후보 비교", icon: ChartNoAxesCombined },
   { url: "/calendar", name: "청약 캘린더", icon: CalendarDays },
   { url: "/regions", name: "지역 시세", icon: ChartNoAxesCombined },
   { url: "/weekly", name: "월요일 리포트", icon: BookOpen },
@@ -32,8 +34,8 @@ export function DeskHeader({ active }: { active?: string }) {
             </Link>
           ))}
         </nav>
-        <Link className="desk-login" href="/login">
-          로그인
+        <Link className="desk-login" href={getSupabaseConfig()?"/login":"/pro#access"}>
+          {getSupabaseConfig()?"로그인":"내 이용권"}
         </Link>
       </div>
     </header>
@@ -46,6 +48,7 @@ export function DeskFoot() {
       <div>
         <Link href="/calendar">청약 캘린더</Link>
         <Link href="/market">서울 실거래</Link>
+        <Link href="/pro">Pro 이용 안내</Link>
         <Link href="/weekly">리포트 보관함</Link>
       </div>
       <span>산다 · 부동산 리서치</span>

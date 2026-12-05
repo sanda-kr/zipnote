@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function anon() { return request.auth != null && request.auth.token.firebase.sign_in_provider == 'anonymous'; }
+    function key(id) { return id.matches('[0-9a-f]{64}'); }
+    match /owners/{uid} {
+      allow create: if anon() && uid == request.auth.uid && request.resource.data.keys().hasOnly(['ticket','signal'])
+        && key(request.resource.data.ticket) && key(request.resource.data.signal)
+        && getAfter(/databases/$(database)/documents/trials/$(request.resource.data.ticket)).data.owner == uid
+        && getAfter(/databases/$(database)/documents/signals/$(request.resource.data.signal)).data.trial == request.resource.data.ticket;
+    }
+    match /trials/{id} {
+      allow get: if key(id);
+      allow create: if anon() && key(id) && request.resource.data.keys().hasOnly(['owner','started','plan'])
+        && request.resource.data.owner == request.auth.uid && request.resource.data.started == request.time
+        && request.resource.data.plan == 'trial'
+        && getAfter(/databases/$(database)/documents/owners/$(request.auth.uid)).data.ticket == id;
+    }
+    match /signals/{id} {
+      allow get: if key(id);
+      allow create: if anon() && key(id) && request.resource.data.keys().hasOnly(['trial','at','enabled'])
+        && request.resource.data.enabled == false && request.resource.data.at == request.time
+        && getAfter(/databases/$(database)/documents/owners/$(request.auth.uid)).data.ticket == request.resource.data.trial
+        && getAfter(/databases/$(database)/documents/owners/$(request.auth.uid)).data.signal == id;
+      // The unlisted 256-bit signal path is a separate write capability held by this reader.
+      allow update: if key(id) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['at','enabled'])
+        && request.resource.data.enabled is bool && request.resource.data.at == request.time;
+    }
+  }
+}
