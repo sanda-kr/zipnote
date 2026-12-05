@@ -87,6 +87,9 @@ export default async function Page({
             집계 {d.start} ~ {d.end} · 실제 발행 {pub} KST
             {pub !== issue ? " · 소급 작성" : ""}
           </p>
+          <Link className="wk-personal" href="/research">
+            내 관심 단지의 최신 실거래와 자금 차이 비교 →
+          </Link>
           <nav className="week-contents" aria-label="이 호의 목차">
             {[
               ["market", "실거래"],

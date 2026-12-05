@@ -6,6 +6,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [ids, editions] = await Promise.all([propertyIds(), issues()]);
   return [
     "/",
+    "/research",
+    "/pro",
     "/calendar",
     "/regions",
     "/market",
