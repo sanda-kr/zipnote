@@ -4,6 +4,7 @@ import { aggregate, sourceUrl } from "./seoul";
 export async function fetchRawMonth(
   period: string,
   dataset: "OA-21275" | "OA-21276" = "OA-21275",
+  timeoutMs = 25000,
 ) {
   if (!/^20\d{2}(0[1-9]|1[0-2])$/.test(period)) throw Error("잘못된 계약월");
   const response = await fetch(
@@ -12,7 +13,7 @@ export async function fetchRawMonth(
       method: "POST",
       cache: "no-store",
       redirect: "error",
-      signal: AbortSignal.timeout(25000),
+      signal: AbortSignal.timeout(timeoutMs),
       headers: { Referer: sourceUrl.replace("OA-21275", dataset) },
       body: new URLSearchParams({
         srvType: "S",

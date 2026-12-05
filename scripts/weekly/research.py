@@ -13,7 +13,7 @@ def research(now,token):
         return
     with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
         target=Path(tmp)/"research.json.gz"
-        subprocess.run([str(ROOT/"node"),str(ROOT/"research.cjs"),issue,str(target)],check=True,timeout=270)
+        subprocess.run([str(ROOT/"node"),str(ROOT/"research.cjs"),issue,str(target)],check=True,timeout=690)
         save(filename,target.read_bytes(),None,token,"Publish Seoul comparison data "+issue)
         print("개인 리포트 거래 발행",issue,flush=True)
 
