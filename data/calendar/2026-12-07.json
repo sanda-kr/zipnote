@@ -1,0 +1,1410 @@
+{
+  "checked": "2026-12-07",
+  "start": "2026-12-07",
+  "end": "2027-01-03",
+  "entries": [
+    {
+      "id": "9174618d0560f2b3",
+      "name": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "공공임대",
+      "region": "충북",
+      "published": "2026-11-25",
+      "profile": {
+        "sites": [
+          {
+            "name": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
+            "address": "충청북도 음성군 맹동면 대하로 347",
+            "homes": "300",
+            "move": "2027.12",
+            "units": [
+              {
+                "name": "26A",
+                "area": 26.94,
+                "count": 125
+              },
+              {
+                "name": "26B(주거약자)",
+                "area": 26.85,
+                "count": 15
+              },
+              {
+                "name": "36",
+                "area": 36.93,
+                "count": 80
+              },
+              {
+                "name": "44A",
+                "area": 44.99,
+                "count": 47
+              },
+              {
+                "name": "44B",
+                "area": 44.63,
+                "count": 33
+              }
+            ],
+            "places": [
+              {
+                "name": "동성고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "충청북도 음성군 맹동면 동성리 232",
+                "lat": 36.91468315,
+                "lon": 127.5459919,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "동성중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "충청북도 음성군 맹동면 동성리 449",
+                "lat": 36.91228989,
+                "lon": 127.5428781,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "동성초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 음성군 맹동면 동성리 452",
+                "lat": 36.9130216,
+                "lon": 127.5441132,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "가온들공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "충청북도 음성군 맹동면 동성리 335",
+                "lat": 36.91572968,
+                "lon": 127.5377897,
+                "date": "2026-10-13"
+              },
+              {
+                "name": "꽃보라공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "충청북도 음성군 맹동면 동성리 272",
+                "lat": 36.91492253,
+                "lon": 127.5393984,
+                "date": "2026-10-13"
+              },
+              {
+                "name": "남천공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "충청북도 음성군 맹동면 두성리 1501",
+                "lat": 36.90430338,
+                "lon": 127.5454888,
+                "date": "2026-10-13"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69565488",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3,
+            14
+          ],
+          "verifiedPairs": 18,
+          "low": {
+            "deposit": 5955000,
+            "rent": 62660,
+            "page": 3
+          },
+          "high": {
+            "deposit": 26575000,
+            "rent": 279670,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+          "published": "2026-11-25",
+          "start": "2026-12-07",
+          "end": "2026-12-11",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "577d3364bc9fdcce",
+      "name": "충주시 지역 국민임대주택 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021066&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "kind": "공공임대",
+      "region": "충북",
+      "published": "2026-11-16",
+      "profile": {
+        "sites": [
+          {
+            "name": "충주연수 6단지",
+            "address": "충청북도 충주시 금곡서1길 5(연수동,연수주공6단지아파트)",
+            "homes": "538",
+            "move": "",
+            "units": [
+              {
+                "name": "59㎡",
+                "area": 59.29,
+                "count": 30,
+                "deposit": "28,722,000",
+                "rent": "183,320"
+              }
+            ],
+            "places": [
+              {
+                "name": "국원초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 충주시 연수동 1661",
+                "lat": 36.98134436,
+                "lon": 127.9444742,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "연수초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 충주시 연수동 1232",
+                "lat": 36.98800986,
+                "lon": 127.9385008,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "충주중앙초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 충주시 연수동 1003",
+                "lat": 36.98420403,
+                "lon": 127.9303592,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "근린공원/15(남양공원)",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "충청북도 충주시 연수동 929",
+                "lat": 36.98472019,
+                "lon": 127.9314688,
+                "date": "2026-05-31"
+              },
+              {
+                "name": "근린공원/26(동수공원)",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "충청북도 충주시 연수동 산60-1",
+                "lat": 36.98568589,
+                "lon": 127.9487682,
+                "date": "2026-05-31"
+              },
+              {
+                "name": "어린이공원/10",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "충청북도 충주시 연수동 1450",
+                "lat": 36.9852151,
+                "lon": 127.9386453,
+                "date": "2026-05-31"
+              }
+            ]
+          },
+          {
+            "name": "충주연수 휴먼시아 7단지 국민임대",
+            "address": "충청북도 충주시 갱고개로 230(연수동)",
+            "homes": "498",
+            "move": "3909.12",
+            "units": [
+              {
+                "name": "45㎡",
+                "area": 45.79,
+                "count": 30
+              },
+              {
+                "name": "59㎡",
+                "area": 59.86,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "국원초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 충주시 연수동 1661",
+                "lat": 36.98134436,
+                "lon": 127.9444742,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "연수초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 충주시 연수동 1232",
+                "lat": 36.98800986,
+                "lon": 127.9385008,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "충주중앙초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "충청북도 충주시 연수동 1003",
+                "lat": 36.98420403,
+                "lon": 127.9303592,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "근린공원/15(남양공원)",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "충청북도 충주시 연수동 929",
+                "lat": 36.98472019,
+                "lon": 127.9314688,
+                "date": "2026-05-31"
+              },
+              {
+                "name": "근린공원/26(동수공원)",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "충청북도 충주시 연수동 산60-1",
+                "lat": 36.98568589,
+                "lon": 127.9487682,
+                "date": "2026-05-31"
+              },
+              {
+                "name": "어린이공원/10",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "충청북도 충주시 연수동 1450",
+                "lat": 36.9852151,
+                "lon": 127.9386453,
+                "date": "2026-05-31"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69406084",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 3,
+          "low": {
+            "deposit": 19445000,
+            "rent": 147210,
+            "page": 4
+          },
+          "high": {
+            "deposit": 31947000,
+            "rent": 218030,
+            "page": 4
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "충주시 지역 국민임대주택 예비입주자 모집[2026.11.16]",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021066&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+          "published": "2026-11-16",
+          "start": "2026-12-07",
+          "end": "2026-12-07",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "98b57049c850c813",
+      "name": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+      "kind": "공공임대",
+      "region": "경기",
+      "published": "2026-11-25",
+      "profile": {
+        "sites": [
+          {
+            "name": "의왕월암 A-1블록 신혼희망타운 행복주택",
+            "address": "경기도 의왕시 월암동 57",
+            "homes": "228",
+            "move": "2027.11",
+            "units": [
+              {
+                "name": "55A",
+                "area": 55.52,
+                "count": 120
+              },
+              {
+                "name": "55AS(주거약자용)",
+                "area": 55.52,
+                "count": 19
+              },
+              {
+                "name": "55B",
+                "area": 55.96,
+                "count": 87
+              }
+            ],
+            "places": [
+              {
+                "name": "의왕부곡중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 의왕시 월암동 431",
+                "lat": 37.31483225,
+                "lon": 126.9570769,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "부곡체육공원",
+                "category": "공원",
+                "sub": "체육공원",
+                "address": "경기도 의왕시 월암동 421",
+                "lat": 37.31463423,
+                "lon": 126.9587538,
+                "date": "2025-11-28"
+              },
+              {
+                "name": "자연학습공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경기도 의왕시 월암동 543-3",
+                "lat": 37.30710897,
+                "lon": 126.9531542,
+                "date": "2025-11-28"
+              }
+            ]
+          },
+          {
+            "name": "의왕월암 A-3블록 신혼희망타운 행복주택",
+            "address": "경기도 의왕시 월암동 113",
+            "homes": "218",
+            "move": "2028.04",
+            "units": [
+              {
+                "name": "55A-H(주거약자용)",
+                "area": 55.57,
+                "count": 18
+              },
+              {
+                "name": "55A1",
+                "area": 55.57,
+                "count": 112
+              },
+              {
+                "name": "55A2",
+                "area": 55.56,
+                "count": 44
+              },
+              {
+                "name": "55B1",
+                "area": 55.97,
+                "count": 19
+              },
+              {
+                "name": "55B2",
+                "area": 55.76,
+                "count": 23
+              }
+            ],
+            "places": [
+              {
+                "name": "의왕부곡중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 의왕시 월암동 431",
+                "lat": 37.31483225,
+                "lon": 126.9570769,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "부곡체육공원",
+                "category": "공원",
+                "sub": "체육공원",
+                "address": "경기도 의왕시 월암동 421",
+                "lat": 37.31463423,
+                "lon": 126.9587538,
+                "date": "2025-11-28"
+              },
+              {
+                "name": "자연학습공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경기도 의왕시 월암동 543-3",
+                "lat": 37.30710897,
+                "lon": 126.9531542,
+                "date": "2025-11-28"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69558849",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 5,
+          "low": {
+            "deposit": 130000000,
+            "rent": 562250,
+            "page": 3
+          },
+          "high": {
+            "deposit": 132400000,
+            "rent": 572630,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "의왕월암 A-1, A-3블록 신혼희망타운 행복주택 입주자 모집공고",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+          "published": "2026-11-25",
+          "start": "2026-12-08",
+          "end": "2026-12-10",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "ab22788a398ad2a7",
+      "name": "익산어양4단지 50년 공공임대주택 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021129&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "공공임대",
+      "region": "전북",
+      "published": "2026-11-25",
+      "profile": {
+        "sites": [
+          {
+            "name": "익산어양4",
+            "address": "전북특별자치도 익산시 부송1로 17(어양동,주공4차아파트)",
+            "homes": "427",
+            "move": "2018.03",
+            "units": [
+              {
+                "name": "000055",
+                "area": 39.74,
+                "count": 35
+              }
+            ],
+            "places": [
+              {
+                "name": "이리영등중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "전북특별자치도 익산시 어양동 622-1",
+                "lat": 35.96463999,
+                "lon": 126.9814661,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "익산부천중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "전북특별자치도 익산시 어양동 7-1",
+                "lat": 35.95342256,
+                "lon": 126.9901284,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "익산어양중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "전북특별자치도 익산시 어양동 191",
+                "lat": 35.96523133,
+                "lon": 126.9849326,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "신흥공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "전북특별자치도 익산시 어양동 52",
+                "lat": 35.94973086,
+                "lon": 126.9861275,
+                "date": "2025-07-23"
+              },
+              {
+                "name": "어양3차1호공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전북특별자치도 익산시 어양동 695",
+                "lat": 35.95925989,
+                "lon": 126.9842196,
+                "date": "2025-07-23"
+              },
+              {
+                "name": "어양공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "전북특별자치도 익산시 어양동 481-1",
+                "lat": 35.95627579,
+                "lon": 126.9835102,
+                "date": "2025-07-23"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69522946",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 14171000,
+            "rent": 205310,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "익산어양4단지 50년 공공임대주택 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021129&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+          "published": "2026-11-25",
+          "start": "2026-12-09",
+          "end": "2026-12-09",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "aeb333c03b34ba5e",
+      "name": "대전광역시 유성구 국민임대 예비",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "kind": "공공임대",
+      "region": "대전",
+      "published": "2026-11-16",
+      "profile": {
+        "sites": [
+          {
+            "name": "대전도안 10단지 국민임대",
+            "address": "대전광역시 유성구 원신흥로 37(원신흥동,도안휴먼시아10단지)",
+            "homes": "1,647",
+            "move": "2010.10",
+            "units": [
+              {
+                "name": "33",
+                "area": 33.82,
+                "count": 50
+              },
+              {
+                "name": "39",
+                "area": 39.52,
+                "count": 30
+              },
+              {
+                "name": "51",
+                "area": 51.76,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "대전도안고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "대전광역시 유성구 원신흥동 561",
+                "lat": 36.33692213,
+                "lon": 127.3373195,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "대전원신흥중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "대전광역시 유성구 원신흥동 526",
+                "lat": 36.33301958,
+                "lon": 127.3453452,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "대전원신흥초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "대전광역시 유성구 원신흥동 496",
+                "lat": 36.34100823,
+                "lon": 127.342524,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "덜레기",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "대전광역시 유성구 원신흥동 523",
+                "lat": 36.33374562,
+                "lon": 127.3461432,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "작은내",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "대전광역시 유성구 원신흥동 492-1",
+                "lat": 36.33878217,
+                "lon": 127.3378371,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "흥도",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "대전광역시 유성구 원신흥동 554",
+                "lat": 36.33389114,
+                "lon": 127.3396595,
+                "date": "2026-05-12"
+              }
+            ]
+          },
+          {
+            "name": "대전도안 11단지 국민임대",
+            "address": "대전광역시 유성구 봉명로 16(원신흥동)",
+            "homes": "1,460",
+            "move": "2016.11",
+            "units": [
+              {
+                "name": "26",
+                "area": 26.86,
+                "count": 50
+              }
+            ],
+            "places": [
+              {
+                "name": "대전도안고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "대전광역시 유성구 원신흥동 561",
+                "lat": 36.33692213,
+                "lon": 127.3373195,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "대전원신흥중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "대전광역시 유성구 원신흥동 526",
+                "lat": 36.33301958,
+                "lon": 127.3453452,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "대전원신흥초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "대전광역시 유성구 원신흥동 496",
+                "lat": 36.34100823,
+                "lon": 127.342524,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "덜레기",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "대전광역시 유성구 원신흥동 523",
+                "lat": 36.33374562,
+                "lon": 127.3461432,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "작은내",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "대전광역시 유성구 원신흥동 492-1",
+                "lat": 36.33878217,
+                "lon": 127.3378371,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "흥도",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "대전광역시 유성구 원신흥동 554",
+                "lat": 36.33389114,
+                "lon": 127.3396595,
+                "date": "2026-05-12"
+              }
+            ]
+          },
+          {
+            "name": "대전도안 1단지 국민임대",
+            "address": "대전광역시 유성구 도안대로 560(봉명동,도안마을1단지)",
+            "homes": "1,668",
+            "move": "2010.09",
+            "units": [
+              {
+                "name": "33",
+                "area": 33.82,
+                "count": 60
+              },
+              {
+                "name": "39",
+                "area": 39.52,
+                "count": 30
+              },
+              {
+                "name": "51",
+                "area": 51.76,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "대전봉명중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "대전광역시 유성구 봉명동 1022",
+                "lat": 36.34964791,
+                "lon": 127.344931,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "대전봉명초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "대전광역시 유성구 봉명동 1023",
+                "lat": 36.34960625,
+                "lon": 127.343466,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "갑천",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "대전광역시 유성구 봉명동 698",
+                "lat": 36.35725765,
+                "lon": 127.3543806,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "구암",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "대전광역시 유성구 봉명동 557-5",
+                "lat": 36.35114484,
+                "lon": 127.3388675,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "구천봉",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "대전광역시 유성구 봉명동 1045-1",
+                "lat": 36.34520223,
+                "lon": 127.3423481,
+                "date": "2026-05-12"
+              },
+              {
+                "name": "유성온천",
+                "category": "전철역",
+                "sub": "대전도시철도 1호선",
+                "address": "대전광역시 유성구 계룡로 지하 97(봉명동)",
+                "lat": 36.353689,
+                "lon": 127.341524,
+                "date": "2021-09-01"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69590528",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 7,
+          "low": {
+            "deposit": 12598000,
+            "rent": 181690,
+            "page": 4
+          },
+          "high": {
+            "deposit": 47663000,
+            "rent": 287330,
+            "page": 4
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021135&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+          "published": "2026-11-16",
+          "start": "2026-12-10",
+          "end": "2026-12-14",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "d652b939241283d8",
+      "name": "서울가좌,휘경 행복주택 예비입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "kind": "공공임대",
+      "region": "서울",
+      "published": "2026-11-30",
+      "profile": {
+        "sites": [
+          {
+            "name": "서울가좌역 행복주택",
+            "address": "서울특별시 마포구 성암로 28(성산동,가좌행복주택) 일원 서울가좌 행복주택",
+            "homes": "362",
+            "move": "2020.12",
+            "units": [
+              {
+                "name": "16형(대학생)",
+                "area": 16.19,
+                "count": 100
+              },
+              {
+                "name": "16형(청년)",
+                "area": 16.19,
+                "count": 30
+              },
+              {
+                "name": "29형(주거급여)",
+                "area": 29.66,
+                "count": 20
+              },
+              {
+                "name": "36형(신혼부부)",
+                "area": 36.39,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "서울성서초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "서울특별시 마포구 성산동 31-1",
+                "lat": 37.56059575,
+                "lon": 126.9109242,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "서울성원초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "서울특별시 마포구 성산동 175-1",
+                "lat": 37.56698252,
+                "lon": 126.9050853,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "서울중동초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "서울특별시 마포구 성산동 94-1",
+                "lat": 37.56641061,
+                "lon": 126.9117752,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "다솜어린이공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "서울특별시 마포구 성산동 113-2",
+                "lat": 37.562273,
+                "lon": 126.915497,
+                "date": "2025-12-03"
+              },
+              {
+                "name": "뒤뜰어린이공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "서울특별시 마포구 성산동 588-8",
+                "lat": 37.563171,
+                "lon": 126.909337,
+                "date": "2025-12-03"
+              },
+              {
+                "name": "샛터공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "서울특별시 마포구 성산동 200-326 등 19필지",
+                "lat": 37.566196,
+                "lon": 126.906188,
+                "date": "2025-12-03"
+              },
+              {
+                "name": "마포구청",
+                "category": "전철역",
+                "sub": "서울 도시철도 6호선",
+                "address": "서울특별시 마포구 월드컵로 지하190 (성산동)",
+                "lat": 37.56350657,
+                "lon": 126.9031935,
+                "date": "2021-04-09"
+              },
+              {
+                "name": "월드컵경기장",
+                "category": "전철역",
+                "sub": "서울 도시철도 6호선",
+                "address": "서울특별시 마포구 월드컵로 지하240 (성산동)",
+                "lat": 37.56938269,
+                "lon": 126.8990612,
+                "date": "2021-04-09"
+              }
+            ]
+          },
+          {
+            "name": "서울휘경 행복주택",
+            "address": "서울특별시 동대문구 장안벚꽃로 317(휘경동,서울휘경 행복 아파트)",
+            "homes": "200",
+            "move": "2021.07",
+            "units": [
+              {
+                "name": "14A(대학생)",
+                "area": 14.97,
+                "count": 100
+              },
+              {
+                "name": "14B(대학생)",
+                "area": 14.97,
+                "count": 20
+              }
+            ],
+            "places": [
+              {
+                "name": "서울반도체고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "서울특별시 동대문구 휘경동 49-327",
+                "lat": 37.58521558,
+                "lon": 127.0697283,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "서울휘경초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "서울특별시 동대문구 휘경동 302-2",
+                "lat": 37.58573583,
+                "lon": 127.0582142,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "서울휘봉초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "서울특별시 동대문구 휘경동 49-27",
+                "lat": 37.58567641,
+                "lon": 127.0700416,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "내길",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "서울특별시 동대문구 휘경동 368-4",
+                "lat": 37.59029026,
+                "lon": 127.0650995,
+                "date": "2026-06-18"
+              },
+              {
+                "name": "아름",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "서울특별시 동대문구 휘경동 43-275",
+                "lat": 37.5868279,
+                "lon": 127.0693157,
+                "date": "2026-06-18"
+              },
+              {
+                "name": "진달래",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "서울특별시 동대문구 휘경동 49-384",
+                "lat": 37.58449851,
+                "lon": 127.0686626,
+                "date": "2026-06-18"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69619489",
+        "compare": [
+          {
+            "locality": "서울가좌역 행복주택 · 성산동 / 전용면적 차이 3㎡ 이내",
+            "checked": "2026-12-07",
+            "url": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
+            "contracts": [
+              {
+                "name": "가좌행복주택",
+                "area": 16.19,
+                "day": "2026-12-02",
+                "floor": "5층",
+                "kind": "월세",
+                "price": "보증금 5,240만 원 / 월 7만 원"
+              },
+              {
+                "name": "가좌행복주택",
+                "area": 16.19,
+                "day": "2026-12-02",
+                "floor": "9층",
+                "kind": "월세",
+                "price": "보증금 3,960만 원 / 월 17만 원"
+              },
+              {
+                "name": "가좌행복주택",
+                "area": 36.39,
+                "day": "2026-12-02",
+                "floor": "9층",
+                "kind": "월세",
+                "price": "보증금 1억 695만 원 / 월 20만 원"
+              },
+              {
+                "name": "블룸에비뉴",
+                "area": 30.922,
+                "day": "2026-11-27",
+                "floor": "6층",
+                "kind": "월세",
+                "price": "보증금 1억 8,800만 원 / 월 59만 원"
+              }
+            ]
+          },
+          {
+            "locality": "서울휘경 행복주택 · 휘경동 / 전용면적 차이 3㎡ 이내",
+            "checked": "2026-12-07",
+            "url": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
+            "contracts": [
+              {
+                "name": "이문휘경지웰에스테이트",
+                "area": 14.144,
+                "day": "2026-12-04",
+                "floor": "10층",
+                "kind": "월세",
+                "price": "보증금 1,000만 원 / 월 77만 원"
+              },
+              {
+                "name": "이문휘경지웰에스테이트",
+                "area": 14.144,
+                "day": "2026-11-27",
+                "floor": "17층",
+                "kind": "월세",
+                "price": "보증금 1억 3,000만 원 / 월 20만 원"
+              },
+              {
+                "name": "이문휘경지웰에스테이트",
+                "area": 14.144,
+                "day": "2026-11-26",
+                "floor": "6층",
+                "kind": "월세",
+                "price": "보증금 1억 5,400만 원 / 월 8만 원"
+              },
+              {
+                "name": "이문휘경지웰에스테이트",
+                "area": 14.144,
+                "day": "2026-11-21",
+                "floor": "6층",
+                "kind": "전세",
+                "price": "1억 6,000만 원"
+              }
+            ]
+          }
+        ],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 7,
+          "low": {
+            "deposit": 36040000,
+            "rent": 150160,
+            "page": 2
+          },
+          "high": {
+            "deposit": 94800000,
+            "rent": 395000,
+            "page": 2
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "서울가좌,휘경 행복주택 예비입주자 모집공고(2026.11.30)",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+          "published": "2026-11-30",
+          "start": "2026-12-14",
+          "end": "2026-12-15",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "caae487292a7f91f",
+      "name": "하남풍산3단지 국민임대 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "kind": "공공임대",
+      "region": "경기",
+      "published": "2026-12-04",
+      "profile": {
+        "sites": [
+          {
+            "name": "하남풍산3 (A-3블럭) 국민임대주택",
+            "address": "경기도 하남시 덕풍동로 90(덕풍동,휴먼시아 새뜰마을)",
+            "homes": "401",
+            "move": "2008.10",
+            "units": [
+              {
+                "name": "39.48",
+                "area": 39.48,
+                "count": 20
+              }
+            ],
+            "places": [
+              {
+                "name": "나룰초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 덕풍동 803",
+                "lat": 37.54855826,
+                "lon": 127.209193,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "남한고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "경기도 하남시 덕풍동 450",
+                "lat": 37.5360184,
+                "lon": 127.2030129,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "덕풍중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 하남시 덕풍동 760",
+                "lat": 37.55369803,
+                "lon": 127.1992248,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "교회터소공원(소공원214)",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경기도 하남시 덕풍동 947-2",
+                "lat": 37.53947815,
+                "lon": 127.1974141,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "나룰 공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경기도 하남시 덕풍동 903",
+                "lat": 37.5563328,
+                "lon": 127.2050914,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "나룰 공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경기도 하남시 덕풍동 903",
+                "lat": 37.5563328,
+                "lon": 127.2050914,
+                "date": "2025-12-18"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763955",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4
+          ],
+          "verifiedPairs": 0
+        }
+      },
+      "stages": [
+        {
+          "name": "하남풍산3단지 국민임대 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+          "published": "2026-12-04",
+          "start": "2026-12-15",
+          "end": "2026-12-16",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "6a1bf7e8b38380f9",
+      "name": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "공공임대",
+      "region": "전남광주",
+      "published": "2026-12-03",
+      "profile": {
+        "sites": [
+          {
+            "name": "고흥도양 통합공공임대",
+            "address": "전남광주통합특별시 고흥군 도양읍 용정리 1164-1",
+            "homes": "150",
+            "move": "2027.12",
+            "units": [
+              {
+                "name": "31AS",
+                "area": 31.74,
+                "count": 56
+              },
+              {
+                "name": "31BS",
+                "area": 31.74,
+                "count": 14
+              },
+              {
+                "name": "41AS",
+                "area": 41.62,
+                "count": 80
+              }
+            ],
+            "places": [
+              {
+                "name": "녹동고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "전남광주통합특별시 고흥군 도양읍 용정리 1318",
+                "lat": 34.53818012,
+                "lon": 127.1422082,
+                "date": "2026-10-01"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740100",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            6
+          ],
+          "verifiedPairs": 11,
+          "low": {
+            "deposit": 6876000,
+            "rent": 95770,
+            "page": 6
+          },
+          "high": {
+            "deposit": 22970000,
+            "rent": 319930,
+            "page": 6
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "고흥도양 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.03.공고)",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+          "published": "2026-12-03",
+          "start": "2026-12-18",
+          "end": "2026-12-23",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "46797fa703b7b14c",
+      "name": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "공공임대",
+      "region": "경북",
+      "published": "2026-12-04",
+      "profile": {
+        "sites": [
+          {
+            "name": "구미인의",
+            "address": "경상북도 구미시 인동16길 48-1(진평동,구미인의주공아파트)",
+            "homes": "",
+            "move": "",
+            "units": [
+              {
+                "name": "39",
+                "area": 39.64,
+                "count": 50
+              }
+            ],
+            "places": [
+              {
+                "name": "진평중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 구미시 진평동 178",
+                "lat": 36.09501035,
+                "lon": 128.4218139,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "진평초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경상북도 구미시 진평동 1057",
+                "lat": 36.09135257,
+                "lon": 128.4274392,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "공단 소공원(장앤정)",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경상북도 구미시 진평동 644-1",
+                "lat": 36.10169005,
+                "lon": 128.4107912,
+                "date": "2026-04-02"
+              },
+              {
+                "name": "나들이공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 구미시 진평동 1062",
+                "lat": 36.09109291,
+                "lon": 128.4258905,
+                "date": "2026-04-02"
+              },
+              {
+                "name": "동락공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경상북도 구미시 진평동 766",
+                "lat": 36.09945258,
+                "lon": 128.4017511,
+                "date": "2026-04-02"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69731860",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 14198000,
+            "rent": 136080,
+            "page": 2
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+          "published": "2026-12-04",
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "type": "LH 주거 모집"
+        }
+      ]
+    }
+  ]
+}
