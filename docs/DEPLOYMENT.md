@@ -12,11 +12,20 @@
 - 월간 PDF 25개(각 5쪽), 기존 시장 보고서와 주간 보고서의 한글·표·페이지 구분 확인.
 - Firebase 이메일 링크 공급자와 `zipnote-alpha.vercel.app` 승인 도메인 설정 완료. 실제 인증메일 왕복, AI 모델 실행, PG 승인/취소, 월간 발송은 미검증이다.
 
-현재 팀의 Hobby 상태에서 정식 상업 운영·유료 판매를 열지 않는다. 상업 운영은 [현행 Vercel 약관 §4](https://vercel.com/legal/terms)에 맞는 요금제로 전환해야 한다. Firebase Spark 이메일 링크 로그인 발송은 [하루 5통](https://firebase.google.com/docs/auth/limits)이며 공개 모집 전에 인증 처리량을 확보한다.
+이전 설정 확인 기록의 Vercel 플랜은 Hobby이며, 이번 재인수 조회에서는 현재 요금제까지 재확인하지 않았다. 상업 운영 전에 [현행 Vercel 약관 §4](https://vercel.com/legal/terms)에 맞는 플랜인지 확인한다. Firebase Spark 이메일 링크 로그인 발송은 [하루 5통](https://firebase.google.com/docs/auth/limits)이며 공개 모집 전에 실제 프로젝트의 인증 처리량을 확보한다.
 
 프로덕션에 `APP_URL`과 별도로 유지관리 인증키·수신해지 서명키를 설정했다. 이 설정만으로 AI·월간 메일·결제가 활성화되지는 않는다. 비밀값은 이 저장소에 보관하지 않는다. 전용 Firebase Admin, 실제 AI 사용 가능 모델/예산, PG, 발신 도메인·키 연결은 아직 필요하다. [출시 검토](LAUNCH-REVIEW.md), [이메일](MONTHLY-EMAIL.md), [결제](BILLING.md), [재로그인](RETURNING-LOGIN.md)을 따른다.
 
-이하 기존 운영 주소·프로젝트 설정은 12월 4일 배포 기반의 기록이다. 새로운 검토 배포의 SHA와 URL은 실제 READY 확인 뒤 아래 기록에 추가한다. 코드 push나 검토 배포를 실제 판매 개시로 간주하지 않는다.
+이하 기존 운영 주소·프로젝트 설정은 12월 4일 배포 기반의 기록이다. 코드 push나 검토 배포를 실제 판매 개시로 간주하지 않는다.
+
+### 재인수 후 원격 보존과 검토 배포
+
+- [개편 PR #8](https://github.com/sanda-kr/zipnote/pull/8)에 구현·27개 PDF·폰트·이미지 전체를 보존했다. 첫 원격 커밋은 `56833c1568f5a98bd0b312539f96ae9684881bea`다.
+- 첫 Vercel 검토 배포 `dpl_HjrPAaB4Yu1bV9oRnmjgXDXoXhKQ`는 READY였고 홈·요금·월간 목록·지역 보고서·가이드 예시와 PDF를 확인했다. 390px 모바일 보고서의 가로 넘침도 없었다.
+- 이 배포의 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login`에서 Firebase Admin → jwks-rsa → jose의 CommonJS/ESM 로딩 오류로 500 응답을 발견했다. 빌드 성공만으로 서버 API 검증을 대체하지 않는다.
+- `transpilePackages: ["firebase-admin"]`로 해당 의존성 체인을 번들링하고, production 빌드 후 `npm run test:runtime`에서 `require(ESM)`을 비활성화한 Node로 5개 인증·권한 API 모듈을 로드한다. CI에도 같은 회귀 검사를 추가했다. 실제 배포 API 응답까지 확인한 최종 SHA·URL·CI 결과는 PR #8과 [OPS-24](https://github.com/sanda-kr/sanda-ops/blob/main/docs/tasks/OPS-24-zipnote-monthly-release.md)에 기록한다.
+- 최초 원격 CI는 lint·typecheck·90개 단위 테스트·DB/RLS·build를 통과했고 E2E 38개 중 1개가 재시도 후 통과했다. 앱의 상태 메시지와 Next 개발 표시가 같은 role을 써서 생긴 선택자 충돌을 main 영역으로 한정해 수정했다.
+- 운영 main은 `cbc05d9b292b118021889f722daafecd880bbea0`이며, 이 개편 검토 배포를 운영 도메인 전환으로 표현하지 않는다. 실제 AI 생성·PG·고객 메일 발송은 여전히 비활성이다.
 
 ## 배포 대상
 

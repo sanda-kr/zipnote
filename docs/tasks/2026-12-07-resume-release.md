@@ -60,3 +60,14 @@
 - Git 읽기는 가능하나 일반 Git push는 인증 미설정으로 실패. GitHub 연결의 Git blob/tree API로 보존을 이어간다.
 - PDF 업로드 A: 공개 월간 PDF 목록의 앞 절반. PDF 업로드 B: 나머지 공개 PDF. 두 담당 모두 생성한 blob SHA와 경로만 기록하고 브랜치·트리는 root가 단독 갱신.
 - 글꼴/메인 이미지 blob은 root가 보존. 기존 원본 PDF를 변경하지 않는다.
+
+## Preview 500 런타임 결함 수정 (2026-12-07 KST)
+
+- 발견: root가 `dpl_HjrPAaB4Yu1bV9oRnmjgXDXoXhKQ`의 실제 `/api/pro/pass`, `/api/pro/guide` 요청에서 500을 확인했다. CI/build 성공과 분리된 실행 시 모듈 로딩 결함이다. 로그의 `firebase-admin/.../auth → jwks-rsa/src/utils.js → jose/dist/webapi/index.js`에서 `ERR_REQUIRE_ESM`이 발생했다. 앞의 정적 코드 검토 결과만으로 실제 배포 성공을 판단하지 않는다.
+- 원인 확인: Next 16.5의 기본 외부 패키지 목록에는 `firebase-admin`이 있다. 설치된 `firebase-admin 14.5.1`은 `jwks-rsa 4.1.0`을 사용하고, 이 패키지는 CommonJS `require('jose')`로 ESM-only `jose 6.2.19`를 로드한다. 로컬 Node 24.22.3에서 `--no-experimental-require-module`로 동일 오류를 재현했다. 해당 플래그는 로컬 재현 조건이며 Vercel의 실제 프로세스 플래그를 조회한 것은 아니다.
+- 수정: `next.config.ts`의 `transpilePackages: ["firebase-admin"]`로 SDK와 CJS/ESM 의존 경로를 Next 서버 번들 안에서 처리한다. 예외를 삼키거나 기능을 더 비활성화하지 않았으며 SDK·보안 패키지 버전, lockfile, 운영 환경변수는 바꾸지 않았다.
+- 근거: 설치본 `node_modules/next/dist/docs/app/api-reference/config/next-config-js/transpilePackages.md`와 `serverExternalPackages.md`, 공식 [번들 설정](https://nextjs.org/docs/app/api-reference/config/next-config-js/transpilePackages), [기본 외부 패키지](https://nextjs.org/docs/app/api-reference/config/next-config-js/serverExternalPackages), [Node 버전 설정과 build/runtime 차이](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions), 실제 설치 패키지의 package.json과 `jwks-rsa/src/utils.js`를 확인했다.
+- 회귀 검사: `scripts/verify-server-runtime.mjs`, `npm run test:runtime` 추가. 실제 빌드 산출물의 pass/guide/email-link/verify/login 다섯 API 모듈을 `require(ESM)` 비활성 Node로 로드한다. 원격 Auth·DB·AI·메일 요청은 실행하지 않는다. root가 CI build 직후 해당 명령을 연결한다.
+- 검증: 원래 외부 SDK 로딩은 재현 조건에서 `ERR_REQUIRE_ESM`; 수정 후 production build와 TypeScript, 83개 정적 경로 생성 통과. 회귀 검사 다섯 모듈 통과, 수정 config/script ESLint 통과. 동일 플래그의 로컬 production server에서 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login` 모두 HTTP 200; free/비인증/AI 비활성/재로그인 비활성 응답 확인. 실제 인증·AI·메일·결제는 실행하지 않았다.
+- 로컬 환경: 기존 바깥 경로 node_modules symlink 때문에 첫 Turbo 빌드가 패키지 경로를 찾지 못했다. 이미 설치된 동일 의존성을 현재 디렉터리에 복사해 해결했다. 이 변경은 Git에 포함되지 않는다. 검증용 서버는 종료했다.
+- 다음 한 가지: root가 수정 SHA를 원격에 보존하고 새 Vercel Preview에서 동일 API HTTP 200과 UI 상태를 다시 확인한다. 로컬 검증을 새 Vercel 완료로 표현하지 않는다.

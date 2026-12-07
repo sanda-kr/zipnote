@@ -38,7 +38,7 @@ test("이메일 인증 후 생성 실패를 재시도할 때 같은 요청을 �
   const generate = page.getByRole("button", { name: "AI 가이드 만들기 1크레딧" });
   await expect(generate).toBeEnabled();
   await generate.click();
-  await expect(page.getByRole("status")).toContainText("사용권은 차감되지 않았습니다");
+  await expect(page.getByRole("main").getByRole("status")).toContainText("사용권은 차감되지 않았습니다");
   await expect(generate).toBeEnabled();
   await generate.click();
   await expect.poll(() => sent.length).toBe(2);
