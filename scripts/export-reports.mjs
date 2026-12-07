@@ -15,6 +15,7 @@ const targets = only
     { route: "/market/sample", file: `mapo-${sample.months[0].period.slice(0, 4)}-${sample.months[0].period.slice(4)}.pdf`, selector: ".market-sheet" },
     { route: "/weekly/2026-12-07", file: "weekly-2026-12-07.pdf", selector: ".week-paper article" },
     ...regions.map((region) => ({ route: `/monthly/${month}/${region}`, file: `monthly-${month}-${region}.pdf`, selector: ".monthly-report article" })),
+    { route: "/guide/sample", file: "guide-mapo-seongdong-2026-12.pdf", selector: "article.guide-document" },
   ];
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ headless: true, ...(process.env.ZIPNOTE_CHROMIUM_EXECUTABLE ? { executablePath: process.env.ZIPNOTE_CHROMIUM_EXECUTABLE } : {}) });

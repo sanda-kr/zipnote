@@ -70,6 +70,8 @@
 .creditTerms p { font-size: 12px; color: var(--guide-muted); line-height: 1.9; margin-top: 9px; }
 .creditTerms a { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 45px; padding: 10px 16px; background: var(--guide-green); color: #fffef8; font-size: 12px; flex-shrink: 0; }
 .page a:focus-visible, .page button:focus-visible, .page select:focus-visible, .page input:focus-visible, .reportTableWrap:focus-visible { outline: 3px solid #9b7c43; outline-offset: 4px; }
+.sampleDocumentPage { --guide-green: #153f38; padding: 1px 0 45px; background: #f3f4ef; }
+.sampleDocumentPage > .reportCta { width: min(1080px, calc(100% - 48px)); margin: 0 auto 25px; }
 .reportShell { width: min(1050px, calc(100% - 56px)); margin: auto; padding: 28px 0 60px; }
 .reportTools { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; gap: 20px; font-size: 12px; }
 .reportTools button { padding: 9px 13px; border: 1px solid var(--guide-green); background: #fffef8; font-size: 12px; }
@@ -273,6 +275,7 @@
   .reportCta a { margin-top: 20px; justify-content: space-between; font-size: 11px; }
 }
 @media print {
+  .sampleDocumentPage { padding: 0; background: white; }
   .sampleFrame :global(.desk-mast), .sampleFrame :global(.desk-foot), .reportTools, .reportCta { display: none !important; }
   .samplePage { background: white; color: #152b21; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .reportShell { width: 100%; padding: 0; }

@@ -1,0 +1,369 @@
+/* Customer research edition: a clear reading order on screen and a real A4 layout. */
+.monthly-dossier {
+  --mr-ink: #172c29;
+  --mr-green: #194b40;
+  --mr-copper: #96603f;
+  --mr-muted: #586862;
+  --mr-line: #d7dfd9;
+  --mr-wash: #f2f5f1;
+  width: min(1060px, 100%);
+  padding: 28px 28px 70px;
+  color: var(--mr-ink);
+  font-size: 17px;
+  line-height: 1.78;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.monthly-dossier .monthly-report-tools { font-size: 14px; margin-bottom: 24px; color: var(--mr-green); }
+.monthly-dossier .monthly-report-tools a, .monthly-dossier .monthly-report-tools button { min-height: 38px; display: inline-flex; align-items: center; }
+.monthly-dossier .mr-sheet { background: #fff; padding: 48px 54px; margin-bottom: 28px; border: 1px solid var(--mr-line); box-shadow: 0 10px 40px #173c2d06; scroll-margin-top: 28px; }
+.monthly-dossier .mr-sheet p { max-width: 74ch; }
+.monthly-dossier h1, .monthly-dossier h2, .monthly-dossier h3, .monthly-dossier h4 { color: var(--mr-ink); font-weight: 700; }
+.monthly-dossier h1 { font-family: var(--serif); font-size: clamp(34px, 4.5vw, 49px); letter-spacing: -.055em; line-height: 1.35; margin: 0 0 20px; }
+.monthly-dossier .mr-brand-line { display: flex; justify-content: space-between; gap: 24px; align-items: start; padding-bottom: 23px; margin-bottom: 40px; border-bottom: 2px solid var(--mr-green); }
+.monthly-dossier .mr-brand-line b { color: var(--mr-green); font-family: var(--serif); font-size: 27px; line-height: 1.25; }
+.monthly-dossier .mr-brand-line b span { display: block; font-family: Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: .16em; margin-top: 9px; }
+.monthly-dossier .mr-brand-line > p { text-align: right; font-size: 12px; color: var(--mr-muted); margin: 0; }
+.monthly-dossier .mr-brand-line p strong { display: block; font-family: Georgia, serif; font-size: 30px; letter-spacing: -.025em; line-height: 1.35; color: var(--mr-green); }
+.monthly-dossier .mr-kicker { color: var(--mr-copper); font-size: 11px; line-height: 1.5; font-weight: 650; letter-spacing: .12em; margin: 0 0 12px; }
+.monthly-dossier .mr-front-deck { font-size: 18px; line-height: 1.8; color: #415650; margin: 0 0 20px; }
+.monthly-dossier .mr-edition-meta { font-size: 13px; line-height: 1.8; color: var(--mr-muted); margin: 0; }
+.monthly-dossier .mr-key-numbers { display: grid; grid-template-columns: .85fr 1.4fr .85fr; gap: 0; padding: 22px 0; margin: 30px 0 34px; border-block: 1px solid var(--mr-line); }
+.monthly-dossier .mr-key-numbers > div { padding: 0 22px; border-left: 1px solid var(--mr-line); }
+.monthly-dossier .mr-key-numbers > div:first-child { padding-left: 0; border-left: none; }
+.monthly-dossier .mr-key-numbers dt { color: var(--mr-muted); font-size: 13px; margin-bottom: 7px; }
+.monthly-dossier .mr-key-numbers dd { color: var(--mr-green); font-size: 26px; line-height: 1.4; font-weight: 700; margin: 0 0 4px; letter-spacing: -.04em; }
+.monthly-dossier .mr-key-numbers dd small { font-size: 14px; margin-left: 4px; }
+.monthly-dossier .mr-key-numbers > div > span { color: var(--mr-muted); font-size: 12px; display: block; }
+.monthly-dossier .mr-summary-heading { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+.monthly-dossier .mr-summary-heading > span { color: var(--mr-copper); font-size: 12px; font-weight: 700; }
+.monthly-dossier .mr-summary-heading h2 { font-size: 24px; line-height: 1.4; margin: 0; }
+.monthly-dossier .mr-key-findings { list-style: none; padding: 0; margin: 0; }
+.monthly-dossier .mr-key-findings li { display: grid; grid-template-columns: 30px 1fr; column-gap: 15px; padding: 20px 0; border-top: 1px solid var(--mr-line); }
+.monthly-dossier .mr-finding-number { font-family: Georgia, serif; color: var(--mr-copper); font-size: 23px; line-height: 1.4; }
+.monthly-dossier .mr-key-findings h3 { font-size: 18px; line-height: 1.6; margin: 0 0 7px; letter-spacing: -.025em; }
+.monthly-dossier .mr-key-findings p { font-size: 15px; line-height: 1.8; margin: 0 0 8px; color: #465b54; }
+.monthly-dossier .mr-key-findings .mr-finding-action { margin: 0; font-size: 14px; color: var(--mr-ink); }
+.monthly-dossier .mr-finding-action b { color: var(--mr-copper); margin-right: 10px; font-size: 12px; }
+.monthly-dossier .mr-front-note { background: var(--mr-wash); font-size: 13px; line-height: 1.85; color: var(--mr-muted); padding: 14px 18px; margin: 16px 0 0; max-width: none; }
+.monthly-dossier .mr-contents { display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 19px 24px; margin: 0 0 28px; border: 1px solid var(--mr-line); background: var(--mr-wash); font-size: 13px; color: var(--mr-green); }
+.monthly-dossier .mr-contents strong { flex-basis: 100%; font-size: 14px; }
+.monthly-dossier .mr-contents a { text-decoration: underline; text-underline-offset: 5px; }
+.monthly-dossier .mr-chapter-head { margin: 0 0 24px; padding-bottom: 24px; border-bottom: 1px solid var(--mr-line); }
+.monthly-dossier .mr-chapter-top { display: flex; gap: 16px; align-items: baseline; margin-bottom: 16px; }
+.monthly-dossier .mr-chapter-top > span { color: var(--mr-copper); font-family: Georgia, serif; font-size: 31px; line-height: 1; }
+.monthly-dossier .mr-chapter-top > p { margin: 0; font-size: 13px; font-weight: 600; color: var(--mr-muted); }
+.monthly-dossier .mr-chapter-head h2 { font-family: var(--serif); font-size: 31px; line-height: 1.45; letter-spacing: -.04em; margin: 0; }
+.monthly-dossier .mr-lead { font-size: 17px; line-height: 1.9; margin: 0 0 25px; }
+.monthly-dossier .mr-lead strong { color: var(--mr-green); }
+.monthly-dossier .mr-figure { border-block: 1px solid var(--mr-line); padding: 22px 0 17px; margin: 26px 0; }
+.monthly-dossier .mr-figure figcaption { display: flex; align-items: baseline; gap: 9px; flex-wrap: wrap; margin-bottom: 22px; line-height: 1.6; }
+.monthly-dossier .mr-figure figcaption > span { color: var(--mr-copper); font-size: 12px; font-weight: 600; }
+.monthly-dossier .mr-figure figcaption > strong { font-size: 16px; }
+.monthly-dossier .mr-figure figcaption > small { flex-basis: 100%; color: var(--mr-muted); font-size: 12px; }
+.monthly-dossier .mr-distribution { padding: 0 0 23px; margin-bottom: 22px; border-bottom: 1px solid #e5eae6; }
+.monthly-dossier .mr-distribution:last-child { padding-bottom: 0; margin-bottom: 0; border: 0; }
+.monthly-dossier .mr-distribution-heading { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 14px; font-size: 14px; }
+.monthly-dossier .mr-distribution-heading strong { color: var(--mr-green); font-size: 16px; }
+.monthly-dossier .mr-distribution-heading strong span { font-size: 13px; margin-left: 6px; font-weight: 500; color: var(--mr-muted); }
+.monthly-dossier .mr-distribution-heading > span { font-size: 12px; color: var(--mr-muted); }
+.monthly-dossier .mr-range-track { position: relative; height: 36px; border-bottom: 1px solid #b8c6be; margin: 0 2px; }
+.monthly-dossier .mr-range-grid { position: absolute; top: 0; bottom: 0; border-left: 1px solid #e7ece7; }
+.monthly-dossier .mr-range-box { position: absolute; height: 21px; top: 6px; background: #bfd4c6; border: 1px solid #739d85; }
+.monthly-dossier .mr-range-median { position: absolute; width: 3px; height: 33px; top: 0; background: var(--mr-green); transform: translateX(-1px); }
+.monthly-dossier .mr-distribution-reference .mr-range-box { background: #e0e5e0; border-color: #a0ada4; }
+.monthly-dossier .mr-distribution-reference .mr-range-median { background: #5c7165; }
+.monthly-dossier .mr-range-axis { display: flex; justify-content: space-between; color: var(--mr-muted); font-size: 10px; padding-top: 2px; }
+.monthly-dossier .mr-range-values { display: grid; grid-template-columns: 1fr 1fr 1fr; margin-top: 10px; gap: 12px; }
+.monthly-dossier .mr-range-values > div:nth-child(2) { text-align: center; }
+.monthly-dossier .mr-range-values > div:last-child { text-align: right; }
+.monthly-dossier .mr-range-values dt { font-size: 11px; color: var(--mr-muted); }
+.monthly-dossier .mr-range-values dd { font-size: 16px; line-height: 1.6; font-weight: 600; margin: 3px 0 0; }
+.monthly-dossier .mr-range-values > div:nth-child(2) dd { color: var(--mr-green); }
+.monthly-dossier .mr-source, .monthly-dossier .mr-footnote, .monthly-dossier .mr-chart-note { color: var(--mr-muted); font-size: 12px; line-height: 1.85; margin: 15px 0 0; }
+.monthly-dossier .mr-reading { background: var(--mr-wash); padding: 22px 24px; border-left: 3px solid var(--mr-green); margin: 26px 0 18px; }
+.monthly-dossier .mr-reading h3 { font-size: 17px; line-height: 1.65; margin: 0 0 10px; }
+.monthly-dossier .mr-reading p { font-size: 15px; line-height: 1.85; margin: 8px 0; }
+.monthly-dossier .mr-legend { display: flex; gap: 20px; font-size: 12px; color: var(--mr-muted); margin: 0 0 20px; }
+.monthly-dossier .mr-legend > span { display: inline-flex; align-items: center; gap: 7px; }
+.monthly-dossier .mr-legend i { width: 15px; height: 10px; background: var(--mr-green); }
+.monthly-dossier .mr-legend .mr-previous-swatch { background: #bac6bd; }
+.monthly-dossier .mr-price-band { margin-bottom: 22px; }
+.monthly-dossier .mr-price-band:last-child { margin: 0; }
+.monthly-dossier .mr-band-heading { display: flex; justify-content: space-between; gap: 15px; margin-bottom: 7px; }
+.monthly-dossier .mr-band-heading > strong { font-size: 15px; }
+.monthly-dossier .mr-band-heading > span { font-size: 11px; color: var(--mr-muted); }
+.monthly-dossier .mr-band-line { display: grid; grid-template-columns: 38px minmax(0, 1fr) 100px; align-items: center; gap: 10px; min-height: 26px; }
+.monthly-dossier .mr-band-period { color: var(--mr-muted); font-size: 11px; }
+.monthly-dossier .mr-band-track { height: 12px; background: #f1f4f0; position: relative; }
+.monthly-dossier .mr-band-track > span { display: block; height: 100%; background: var(--mr-green); }
+.monthly-dossier .mr-band-line-previous .mr-band-track > span { background: #bac6bd; }
+.monthly-dossier .mr-band-value { display: flex; justify-content: flex-end; align-items: baseline; gap: 7px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.monthly-dossier .mr-band-value small { font-size: 11px; color: var(--mr-muted); font-weight: 400; }
+.monthly-dossier .mr-volume-group { margin-bottom: 30px; }
+.monthly-dossier .mr-volume-group h3 { font-size: 15px; line-height: 1.6; margin-bottom: 12px; }
+.monthly-dossier .mr-volume-line { display: grid; grid-template-columns: 65px minmax(0, 1fr) 68px; align-items: center; gap: 12px; margin: 13px 0; }
+.monthly-dossier .mr-volume-line > span { font-size: 12px; color: var(--mr-muted); }
+.monthly-dossier .mr-volume-track { height: 20px; background: #f1f4f0; }
+.monthly-dossier .mr-volume-track > span { display: block; height: 100%; background: var(--mr-green); }
+.monthly-dossier .mr-volume-line-previous .mr-volume-track > span { background: #bac6bd; }
+.monthly-dossier .mr-volume-line strong { text-align: right; font-size: 18px; }
+.monthly-dossier .mr-volume-line strong small { margin-left: 3px; font-size: 12px; font-weight: 400; }
+.monthly-dossier .mr-chart-takeaway { font-size: 14px; background: var(--mr-wash); padding: 13px 17px; margin: 0; }
+.monthly-dossier .mr-table-wrap { max-width: 100%; overflow-x: auto; margin: 24px 0 0; }
+.monthly-dossier .mr-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.7; }
+.monthly-dossier .mr-table caption { text-align: left; font-size: 12px; color: var(--mr-muted); padding-bottom: 12px; }
+.monthly-dossier .mr-table th, .monthly-dossier .mr-table td { padding: 13px 12px; border-bottom: 1px solid var(--mr-line); text-align: right; }
+.monthly-dossier .mr-table tr > :first-child { text-align: left; padding-left: 0; }
+.monthly-dossier .mr-table tr > :last-child { padding-right: 0; }
+.monthly-dossier .mr-table thead th { color: var(--mr-muted); font-size: 12px; font-weight: 500; border-bottom: 2px solid #526c5d; }
+.monthly-dossier .mr-table tbody th { font-weight: 600; max-width: 240px; }
+.monthly-dossier .mr-table small { display: block; font-size: 11px; color: var(--mr-muted); font-weight: 400; margin-top: 4px; }
+.monthly-dossier .mr-range-separator { color: var(--mr-muted); margin: 0 5px; }
+.monthly-dossier .mr-candidate-table td { font-weight: 650; color: var(--mr-green); }
+.monthly-dossier .mr-sample-badge { display: inline-block; margin-left: 7px; padding: 1px 6px; border: 1px solid #c9b195; color: #79512f; font-size: .75em; font-weight: 500; vertical-align: middle; white-space: nowrap; }
+.monthly-dossier .mr-bottom-line { padding-top: 18px; border-top: 2px solid var(--mr-green); font-size: 15px; line-height: 1.85; margin: 25px 0 0; }
+.monthly-dossier .mr-bottom-line strong { display: block; font-size: 12px; color: var(--mr-copper); margin-bottom: 7px; }
+.monthly-dossier .mr-empty { background: var(--mr-wash); padding: 32px; margin: 28px 0; border: 1px solid var(--mr-line); }
+.monthly-dossier .mr-empty > span { font-size: 12px; font-weight: 650; color: var(--mr-copper); }
+.monthly-dossier .mr-empty h3 { font-size: 22px; margin: 12px 0; }
+.monthly-dossier .mr-empty p { font-size: 15px; line-height: 1.9; }
+.monthly-dossier .mr-research-route { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 25px 0; font-size: 14px; font-weight: 650; color: var(--mr-green); }
+.monthly-dossier .mr-research-route b { color: #aab8ad; font-weight: 400; }
+.monthly-dossier .mr-action-link { font-size: 14px; margin: 0 0 25px; }
+.monthly-dossier .mr-action-link a { text-decoration: underline; text-underline-offset: 5px; color: var(--mr-green); }
+.monthly-dossier .mr-watchlist { list-style: none; margin: 0; padding: 0; }
+.monthly-dossier .mr-watchlist li { display: grid; grid-template-columns: 31px 1fr; gap: 15px; padding: 21px 0; border-bottom: 1px solid var(--mr-line); }
+.monthly-dossier .mr-watchlist li > span { font-family: Georgia, serif; font-size: 24px; color: var(--mr-copper); line-height: 1.4; }
+.monthly-dossier .mr-watchlist h3 { font-size: 18px; margin: 0 0 8px; line-height: 1.65; }
+.monthly-dossier .mr-watchlist p { font-size: 15px; margin: 0 0 8px; line-height: 1.85; }
+.monthly-dossier .mr-watch-check b { color: var(--mr-copper); font-size: 12px; margin-right: 10px; }
+.monthly-dossier .mr-calendar-panel { border: 1px solid var(--mr-line); background: #fbfcfa; padding: 25px; margin: 30px 0; }
+.monthly-dossier .mr-calendar-panel > div > h3 { font-size: 20px; }
+.monthly-dossier .mr-calendar-panel article { border-top: 1px solid var(--mr-line); margin-top: 18px; padding-top: 17px; }
+.monthly-dossier .mr-calendar-panel article > span { font-size: 12px; color: var(--mr-muted); }
+.monthly-dossier .mr-calendar-panel h4 { font-size: 17px; line-height: 1.7; margin: 7px 0; }
+.monthly-dossier .mr-calendar-panel p { font-size: 14px; line-height: 1.85; margin: 9px 0; }
+.monthly-dossier .mr-calendar-panel a { font-size: 14px; color: var(--mr-green); text-decoration: underline; text-underline-offset: 4px; }
+.monthly-dossier .mr-calendar-panel h4 a { font-size: inherit; text-decoration: none; }
+.monthly-dossier .mr-calendar-panel .mr-footnote { font-size: 11px; }
+.monthly-dossier .mr-next-edition { font-size: 14px; line-height: 1.9; margin: 0; }
+.monthly-dossier .mr-next-edition strong { display: block; color: var(--mr-copper); font-size: 12px; margin-bottom: 8px; }
+.monthly-dossier .mr-method-list { margin: 25px 0; }
+.monthly-dossier .mr-method-list > div { display: grid; grid-template-columns: 145px 1fr; gap: 18px; padding: 19px 0; border-bottom: 1px solid var(--mr-line); font-size: 14px; line-height: 1.85; }
+.monthly-dossier .mr-method-list dt { font-weight: 700; color: var(--mr-green); }
+.monthly-dossier .mr-method-list dd { margin: 0; }
+.monthly-dossier .mr-source-register { margin-top: 30px; }
+.monthly-dossier .mr-source-register h3 { font-size: 18px; margin-bottom: 13px; }
+.monthly-dossier .mr-source-register ol { padding-left: 22px; font-size: 13px; }
+.monthly-dossier .mr-source-register li { margin-bottom: 16px; }
+.monthly-dossier .mr-source-register a { color: var(--mr-green); text-decoration: underline; text-underline-offset: 4px; }
+.monthly-dossier .mr-source-register p { color: var(--mr-muted); font-size: 12px; margin: 5px 0; }
+.monthly-dossier .mr-method-limit { font-size: 12px; line-height: 1.9; background: var(--mr-wash); padding: 15px 19px; margin: 27px 0; color: var(--mr-muted); }
+.monthly-dossier .mr-endmark { display: flex; justify-content: space-between; align-items: end; border-top: 2px solid var(--mr-green); padding-top: 22px; margin-top: 40px; }
+.monthly-dossier .mr-endmark b { color: var(--mr-green); font-family: var(--serif); font-size: 32px; }
+.monthly-dossier .mr-endmark > span { text-align: right; font-size: 11px; color: var(--mr-muted); line-height: 1.8; }
+.monthly-dossier .mr-no-data { font-size: 14px; color: var(--mr-muted); padding: 15px 0; }
+
+@media (max-width: 700px) {
+  .monthly-dossier { padding: 16px 12px 40px; font-size: 16px; }
+  .monthly-dossier .monthly-report-tools { padding-inline: 8px; font-size: 13px; gap: 9px; }
+  .monthly-dossier .mr-sheet { padding: 28px 23px; margin-bottom: 18px; }
+  .monthly-dossier .mr-brand-line { margin-bottom: 28px; padding-bottom: 18px; }
+  .monthly-dossier .mr-brand-line > p { font-size: 10px; }
+  .monthly-dossier .mr-brand-line b { font-size: 24px; }
+  .monthly-dossier .mr-brand-line b span { font-size: 8px; letter-spacing: .1em; }
+  .monthly-dossier .mr-brand-line p strong { font-size: 25px; }
+  .monthly-dossier h1 { font-size: 34px; line-height: 1.45; }
+  .monthly-dossier .mr-front-deck { font-size: 16px; }
+  .monthly-dossier .mr-edition-meta { font-size: 12px; }
+  .monthly-dossier .mr-key-numbers { grid-template-columns: 1fr; gap: 15px; padding: 18px 0; margin: 23px 0 28px; }
+  .monthly-dossier .mr-key-numbers > div { border: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; align-items: baseline; }
+  .monthly-dossier .mr-key-numbers dt { font-size: 12px; }
+  .monthly-dossier .mr-key-numbers dd { font-size: 21px; text-align: right; margin: 0; }
+  .monthly-dossier .mr-key-numbers > div > span { grid-column: 1 / -1; font-size: 11px; }
+  .monthly-dossier .mr-summary-heading { gap: 10px; }
+  .monthly-dossier .mr-summary-heading h2 { font-size: 21px; }
+  .monthly-dossier .mr-key-findings li { grid-template-columns: 23px 1fr; gap: 10px; }
+  .monthly-dossier .mr-key-findings h3 { font-size: 17px; }
+  .monthly-dossier .mr-key-findings p { font-size: 15px; }
+  .monthly-dossier .mr-key-findings .mr-finding-action { font-size: 14px; }
+  .monthly-dossier .mr-front-note { font-size: 12px; padding: 13px 15px; }
+  .monthly-dossier .mr-contents { padding: 20px; gap: 15px 20px; }
+  .monthly-dossier .mr-chapter-head { margin-bottom: 21px; padding-bottom: 20px; }
+  .monthly-dossier .mr-chapter-top { gap: 12px; }
+  .monthly-dossier .mr-chapter-top > p { font-size: 12px; }
+  .monthly-dossier .mr-chapter-head h2 { font-size: 27px; }
+  .monthly-dossier .mr-lead { font-size: 16px; }
+  .monthly-dossier .mr-figure { margin: 22px 0; }
+  .monthly-dossier .mr-figure figcaption > strong { font-size: 15px; }
+  .monthly-dossier .mr-figure figcaption > small { font-size: 11px; }
+  .monthly-dossier .mr-range-values { gap: 7px; }
+  .monthly-dossier .mr-range-values dd { font-size: 13px; }
+  .monthly-dossier .mr-range-values dt { font-size: 10px; }
+  .monthly-dossier .mr-reading { padding: 18px; }
+  .monthly-dossier .mr-reading h3 { font-size: 16px; }
+  .monthly-dossier .mr-reading p { font-size: 15px; }
+  .monthly-dossier .mr-band-heading { align-items: baseline; gap: 7px; }
+  .monthly-dossier .mr-band-heading > strong { font-size: 14px; }
+  .monthly-dossier .mr-band-heading > span { font-size: 10px; }
+  .monthly-dossier .mr-band-line { grid-template-columns: 29px minmax(0, 1fr) 80px; gap: 6px; }
+  .monthly-dossier .mr-band-value { font-size: 12px; gap: 5px; }
+  .monthly-dossier .mr-band-value small { font-size: 10px; }
+  .monthly-dossier .mr-volume-line { grid-template-columns: 52px minmax(0, 1fr) 50px; gap: 7px; }
+  .monthly-dossier .mr-volume-line > span { font-size: 11px; }
+  .monthly-dossier .mr-volume-line strong { font-size: 16px; }
+  .monthly-dossier .mr-table { font-size: 12px; }
+  .monthly-dossier .mr-table th, .monthly-dossier .mr-table td { padding: 12px 5px; }
+  .monthly-dossier .mr-table thead th { font-size: 11px; }
+  .monthly-dossier .mr-table small { font-size: 10px; }
+  .monthly-dossier .mr-table tr > :first-child { width: 40%; }
+  .monthly-dossier .mr-range-separator { display: block; margin: 0; line-height: 1.1; }
+  .monthly-dossier .mr-candidate-table { min-width: 0; font-size: 12px; }
+  .monthly-dossier .mr-empty { padding: 24px 20px; }
+  .monthly-dossier .mr-empty h3 { font-size: 20px; }
+  .monthly-dossier .mr-research-route { flex-wrap: wrap; justify-content: flex-start; gap: 10px; font-size: 12px; }
+  .monthly-dossier .mr-watchlist li { grid-template-columns: 25px 1fr; gap: 10px; }
+  .monthly-dossier .mr-watchlist h3 { font-size: 17px; }
+  .monthly-dossier .mr-calendar-panel { padding: 20px; }
+  .monthly-dossier .mr-calendar-panel > div > h3 { font-size: 18px; }
+  .monthly-dossier .mr-method-list > div { grid-template-columns: 1fr; gap: 8px; font-size: 14px; }
+  .monthly-dossier .mr-method-list dt { font-size: 13px; }
+}
+
+@page zipnote-monthly {
+  size: A4;
+  margin: 15mm 17mm 17mm;
+  @bottom-left { content: "집노트  /  ZIPNOTE RESEARCH"; font-family: sans-serif; font-size: 8pt; color: #586862; }
+  @bottom-right { content: counter(page); font-family: Georgia, serif; font-size: 10pt; color: #96603f; }
+}
+@media print {
+  .monthly-dossier { page: zipnote-monthly; width: 100%; padding: 0; margin: 0; font-size: 10.5pt; color: #172c29; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .monthly-dossier .monthly-report-tools, .monthly-dossier .mr-contents, .desk-mast, .desk-foot, .skip-link { display: none !important; }
+  .monthly-dossier .mr-sheet { padding: 0; margin: 0; border: 0; box-shadow: none; break-before: page; }
+  .monthly-dossier .mr-sheet p { max-width: none; }
+  .monthly-dossier .mr-front { break-before: auto; }
+  .monthly-dossier .mr-brand-line { margin-bottom: 5mm; padding-bottom: 4mm; }
+  .monthly-dossier .mr-brand-line b { font-size: 20pt; }
+  .monthly-dossier .mr-brand-line b span { font-size: 7pt; margin-top: 2mm; }
+  .monthly-dossier .mr-brand-line > p { font-size: 8pt; }
+  .monthly-dossier .mr-brand-line p strong { font-size: 22pt; }
+  .monthly-dossier .mr-kicker { font-size: 8pt; margin-bottom: 3mm; }
+  .monthly-dossier h1 { font-size: 28pt; margin-bottom: 4mm; }
+  .monthly-dossier .mr-front-deck { font-size: 11pt; line-height: 1.75; margin-bottom: 3mm; }
+  .monthly-dossier .mr-edition-meta { font-size: 8.5pt; line-height: 1.7; }
+  .monthly-dossier .mr-key-numbers { grid-template-columns: .85fr 1.4fr .85fr; padding: 4mm 0; margin: 5mm 0; gap: 0; }
+  .monthly-dossier .mr-key-numbers > div { display: block; padding: 0 4mm; border-left: 1px solid #d7dfd9; }
+  .monthly-dossier .mr-key-numbers > div:first-child { border: none; }
+  .monthly-dossier .mr-key-numbers dt { font-size: 8.5pt; margin-bottom: 2mm; }
+  .monthly-dossier .mr-key-numbers dd { font-size: 17pt; text-align: left; line-height: 1.4; margin-bottom: 1mm; }
+  .monthly-dossier .mr-key-numbers dd small { font-size: 9pt; }
+  .monthly-dossier .mr-key-numbers > div > span { font-size: 8pt; }
+  .monthly-dossier .mr-summary-heading { margin-bottom: 3mm; }
+  .monthly-dossier .mr-summary-heading > span { font-size: 8pt; }
+  .monthly-dossier .mr-summary-heading h2 { font-size: 16pt; }
+  .monthly-dossier .mr-key-findings li { grid-template-columns: 7mm 1fr; gap: 3mm; padding: 3mm 0; break-inside: avoid; }
+  .monthly-dossier .mr-finding-number { font-size: 17pt; }
+  .monthly-dossier .mr-key-findings h3 { font-size: 11.5pt; line-height: 1.55; margin-bottom: 2mm; }
+  .monthly-dossier .mr-key-findings p { font-size: 10pt; line-height: 1.75; margin-bottom: 1.5mm; }
+  .monthly-dossier .mr-key-findings .mr-finding-action { font-size: 9pt; line-height: 1.7; }
+  .monthly-dossier .mr-finding-action b { font-size: 8pt; }
+  .monthly-dossier .mr-front-note { padding: 3mm 4mm; margin-top: 3mm; font-size: 8.5pt; line-height: 1.75; }
+  .monthly-dossier .mr-chapter-head { margin: 0 0 5mm; padding-bottom: 5mm; break-after: avoid; }
+  .monthly-dossier .mr-chapter-top { margin-bottom: 3mm; gap: 4mm; }
+  .monthly-dossier .mr-chapter-top > span { font-size: 23pt; }
+  .monthly-dossier .mr-chapter-top > p { font-size: 8.5pt; }
+  .monthly-dossier .mr-chapter-head h2 { font-size: 20pt; line-height: 1.5; }
+  .monthly-dossier .mr-lead { font-size: 10.5pt; line-height: 1.85; margin-bottom: 5mm; }
+  .monthly-dossier .mr-figure { margin: 4mm 0; padding: 3mm 0; break-inside: avoid; }
+  .monthly-dossier .mr-figure figcaption { gap: 2mm; margin-bottom: 4mm; }
+  .monthly-dossier .mr-figure figcaption > span { font-size: 8pt; }
+  .monthly-dossier .mr-figure figcaption > strong { font-size: 10.5pt; }
+  .monthly-dossier .mr-figure figcaption > small { font-size: 8pt; }
+  .monthly-dossier .mr-distribution { padding-bottom: 3.5mm; margin-bottom: 3.5mm; }
+  .monthly-dossier .mr-distribution-heading { margin-bottom: 2mm; }
+  .monthly-dossier .mr-distribution-heading strong { font-size: 10.5pt; }
+  .monthly-dossier .mr-distribution-heading strong span { font-size: 8pt; }
+  .monthly-dossier .mr-distribution-heading > span { font-size: 8pt; }
+  .monthly-dossier .mr-range-track { height: 7mm; }
+  .monthly-dossier .mr-range-box { top: 1.2mm; height: 4mm; }
+  .monthly-dossier .mr-range-median { height: 6.3mm; }
+  .monthly-dossier .mr-range-axis { font-size: 7pt; }
+  .monthly-dossier .mr-range-values { margin-top: 2mm; gap: 3mm; }
+  .monthly-dossier .mr-range-values dt { font-size: 7.5pt; }
+  .monthly-dossier .mr-range-values dd { font-size: 10pt; }
+  .monthly-dossier .mr-source, .monthly-dossier .mr-footnote, .monthly-dossier .mr-chart-note { font-size: 8pt; line-height: 1.75; margin-top: 3mm; }
+  .monthly-dossier .mr-reading { padding: 3mm 5mm; margin: 4mm 0 3mm; break-inside: avoid; }
+  .monthly-dossier .mr-reading h3 { font-size: 10.5pt; margin-bottom: 2mm; }
+  .monthly-dossier .mr-reading p { font-size: 9.5pt; line-height: 1.8; margin: 2mm 0; }
+  .monthly-dossier .mr-legend { display: block; font-size: 8pt; margin-bottom: 3mm; }
+  .monthly-dossier .mr-legend > span { display: inline-block; white-space: nowrap; margin-right: 5mm; }
+  .monthly-dossier .mr-legend i { display: inline-block; vertical-align: middle; margin-right: 2mm; }
+  .monthly-dossier .mr-price-band { margin-bottom: 4mm; }
+  .monthly-dossier .mr-band-heading { margin-bottom: 1mm; }
+  .monthly-dossier .mr-band-heading > strong { font-size: 10pt; }
+  .monthly-dossier .mr-band-heading > span { font-size: 7.5pt; }
+  .monthly-dossier .mr-band-line { grid-template-columns: 10mm minmax(0, 1fr) 26mm; gap: 2.5mm; min-height: 6mm; }
+  .monthly-dossier .mr-band-period { font-size: 8pt; }
+  .monthly-dossier .mr-band-track { height: 3mm; }
+  .monthly-dossier .mr-band-value { font-size: 9pt; }
+  .monthly-dossier .mr-band-value small { font-size: 7.5pt; }
+  .monthly-dossier .mr-volume-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+  .monthly-dossier .mr-volume-group { margin-bottom: 1mm; }
+  .monthly-dossier .mr-volume-group h3 { font-size: 10pt; margin-bottom: 2mm; }
+  .monthly-dossier .mr-volume-line { grid-template-columns: 15mm minmax(0, 1fr) 13mm; margin: 3mm 0; gap: 2mm; }
+  .monthly-dossier .mr-volume-line > span { font-size: 8pt; }
+  .monthly-dossier .mr-volume-line strong { font-size: 12pt; }
+  .monthly-dossier .mr-volume-line strong small { font-size: 8pt; }
+  .monthly-dossier .mr-volume-track { height: 5mm; }
+  .monthly-dossier .mr-chart-takeaway { font-size: 9pt; padding: 3mm 4mm; }
+  .monthly-dossier .mr-table-wrap { overflow: visible; margin-top: 5mm; }
+  .monthly-dossier .mr-table { font-size: 9.5pt; }
+  .monthly-dossier .mr-table caption { font-size: 8pt; padding-bottom: 3mm; }
+  .monthly-dossier .mr-table th, .monthly-dossier .mr-table td { padding: 2.5mm; }
+  .monthly-dossier .mr-table thead th { font-size: 8pt; }
+  .monthly-dossier .mr-table small { font-size: 8pt; margin-top: 1mm; }
+  .monthly-dossier .mr-table tr > :first-child { width: auto; }
+  .monthly-dossier .mr-range-separator { display: inline; margin: 0 1mm; }
+  .monthly-dossier .mr-candidate-table { font-size: 10pt; }
+  .monthly-dossier .mr-bottom-line { font-size: 9.5pt; line-height: 1.8; margin-top: 5mm; padding-top: 4mm; }
+  .monthly-dossier .mr-bottom-line strong { font-size: 8pt; margin-bottom: 2mm; }
+  .monthly-dossier .mr-empty { padding: 7mm; margin: 7mm 0; }
+  .monthly-dossier .mr-empty > span { font-size: 8.5pt; }
+  .monthly-dossier .mr-empty h3 { font-size: 14pt; margin: 3mm 0; }
+  .monthly-dossier .mr-empty p { font-size: 10pt; }
+  .monthly-dossier .mr-research-route { font-size: 9pt; padding: 6mm 0; }
+  .monthly-dossier .mr-action-link { font-size: 9pt; margin-bottom: 5mm; }
+  .monthly-dossier .mr-watchlist li { padding: 4mm 0; grid-template-columns: 7mm 1fr; gap: 3mm; break-inside: avoid; }
+  .monthly-dossier .mr-watchlist li > span { font-size: 18pt; }
+  .monthly-dossier .mr-watchlist h3 { font-size: 11pt; margin-bottom: 2mm; }
+  .monthly-dossier .mr-watchlist p { font-size: 9.5pt; line-height: 1.8; margin-bottom: 2mm; }
+  .monthly-dossier .mr-watch-check b { font-size: 8pt; }
+  .monthly-dossier .mr-calendar-panel { padding: 4mm 5mm; margin: 5mm 0; }
+  .monthly-dossier .mr-calendar-panel > div > h3 { font-size: 12pt; }
+  .monthly-dossier .mr-calendar-panel article { padding-top: 3mm; margin-top: 3mm; break-inside: avoid; }
+  .monthly-dossier .mr-calendar-panel article > span { font-size: 8pt; }
+  .monthly-dossier .mr-calendar-panel h4 { font-size: 10.5pt; }
+  .monthly-dossier .mr-calendar-panel p, .monthly-dossier .mr-calendar-panel a { font-size: 9pt; line-height: 1.8; }
+  .monthly-dossier .mr-calendar-panel .mr-footnote { font-size: 8pt; }
+  .monthly-dossier .mr-next-edition { font-size: 9pt; line-height: 1.8; }
+  .monthly-dossier .mr-next-edition strong { font-size: 8pt; margin-bottom: 2mm; }
+  .monthly-dossier .mr-method-list { margin: 5mm 0; }
+  .monthly-dossier .mr-method-list > div { grid-template-columns: 34mm 1fr; gap: 4mm; padding: 4mm 0; font-size: 9.5pt; line-height: 1.85; break-inside: avoid; }
+  .monthly-dossier .mr-method-list dt { font-size: 9pt; }
+  .monthly-dossier .mr-source-register { margin-top: 5mm; }
+  .monthly-dossier .mr-source-register h3 { font-size: 12pt; margin-bottom: 3mm; }
+  .monthly-dossier .mr-source-register ol { font-size: 9pt; }
+  .monthly-dossier .mr-source-register li { margin-bottom: 3mm; }
+  .monthly-dossier .mr-source-register p { font-size: 8pt; margin-top: 1mm; }
+  .monthly-dossier .mr-method-limit { font-size: 8pt; padding: 3mm 4mm; margin: 5mm 0; }
+  .monthly-dossier .mr-endmark { padding-top: 4mm; margin-top: 6mm; }
+  .monthly-dossier .mr-endmark b { font-size: 24pt; }
+  .monthly-dossier .mr-endmark > span { font-size: 8pt; }
+  .monthly-dossier .mr-no-data { font-size: 9pt; }
+  .monthly-dossier h2, .monthly-dossier h3, .monthly-dossier h4 { break-after: avoid; }
+  .monthly-dossier p { orphans: 3; widows: 3; }
+  .monthly-dossier thead { display: table-header-group; }
+  .monthly-dossier tr { break-inside: avoid; }
+}

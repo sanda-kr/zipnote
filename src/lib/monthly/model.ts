@@ -1,5 +1,6 @@
 import { districts } from "../market/seoul";
 import { median, type Deal, type ResearchBook } from "../research/model";
+import { buildMonthlyInsights } from "./insights";
 
 export type MonthlyDeal = Deal & { name: string; dong: string; lot: string };
 export type MonthlyCalendar = {
@@ -77,6 +78,7 @@ export function buildMonthlyReport(book: ResearchBook, calendar: MonthlyCalendar
   return {
     month, region, name: districts[region], sourceIssue: book.issue, checked: book.checked,
     current, previous, calendarChecked: calendar.checked, notices,
+    analysis: buildMonthlyInsights(book, region, current, previous),
     volumeChange: previous.source && previous.coverage.completePeriod && current.coverage.completePeriod ? current.count - previous.count : null,
     medianChange: previous.source && previous.coverage.completePeriod && current.coverage.completePeriod && previous.bandMedian !== null && current.bandMedian !== null
       ? current.bandMedian - previous.bandMedian : null,

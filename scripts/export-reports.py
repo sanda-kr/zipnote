@@ -1,7 +1,8 @@
 """Render the live report HTML with WeasyPrint 68.1 when Chromium is unavailable.
 
 Dependencies: weasyprint==68.1, PyMuPDF for verification; Korean Noto CJK fonts.
-Run: python scripts/export-reports.py [--region 11440] [--output public/reports]
+Run: python scripts/export-reports.py [--region 11440 | --monthly-only | --guide-only]
+     [--output public/reports]
 The temporary Next server and renderer share one process namespace. No email is sent.
 """
 import argparse
@@ -24,7 +25,10 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--region")
 parser.add_argument("--output", default="public/reports")
 parser.add_argument("--month", default="2026-12")
-parser.add_argument("--legacy-only", action="store_true")
+scope = parser.add_mutually_exclusive_group()
+scope.add_argument("--legacy-only", action="store_true")
+scope.add_argument("--monthly-only", action="store_true")
+scope.add_argument("--guide-only", action="store_true")
 args = parser.parse_args()
 regions = json.loads(subprocess.check_output([
     "node", "--import", "tsx", "--input-type=module", "-e",
@@ -34,10 +38,14 @@ if args.region and args.region not in [region["code"] for region in regions]:
     raise SystemExit("Unknown supported region")
 targets = [(f"/monthly/{args.month}/{region['code']}", f"monthly-{args.month}-{region['code']}.pdf")
            for region in regions if not args.region or args.region == region["code"]]
-if args.legacy_only:
+if args.region and (args.legacy_only or args.guide_only):
+    parser.error("--region cannot be combined with --legacy-only or --guide-only")
+if args.legacy_only or args.guide_only:
     targets = []
-if not args.region:
+if not args.region and not args.monthly_only and not args.guide_only:
     targets += [("/market/sample", "mapo-2026-11.pdf"), ("/weekly/2026-12-07", "weekly-2026-12-07.pdf")]
+if not args.region and not args.monthly_only and not args.legacy_only:
+    targets += [("/guide/sample", "guide-mapo-seongdong-2026-12.pdf")]
 output = Path(args.output).resolve()
 output.mkdir(parents=True, exist_ok=True)
 base = "http://127.0.0.1:3064"
@@ -61,7 +69,7 @@ with tempfile.TemporaryFile(mode="w+") as log:
         for route, filename in targets:
             with urlopen(base + route, timeout=60) as response:
                 markup = response.read().decode("utf-8")
-            if 'class="report-chapter-head"' not in markup:
+            if not re.search(r'class="[^"]*\b(?:report-chapter-head|guide-document)\b', markup):
                 raise RuntimeError(f"Missing report content: {route}")
             # Keep asset URLs local for rendering; PDF annotations lead to the public service.
             markup = re.sub(r'(<a\b[^>]*\bhref=)([\"\'])(/[^\"\']*)\2',
