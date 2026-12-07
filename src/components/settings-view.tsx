@@ -188,26 +188,26 @@ export function SettingsView({
           </div>
           <p className="zn-plan-price">
             <strong>
-              19,900<span>원</span>
+              19,800<span>원</span>
             </strong>
             <span>/ 월 · 예정 요금</span>
           </p>
           <ul className="zn-plan-features">
             <li>
               <Check size={15} aria-hidden="true" />
-              관심 지역·단지 지속 추적
+              관심 지역 최대 3곳의 월간 보고서
             </li>
             <li>
               <Check size={15} aria-hidden="true" />
-              개인화 브리핑과 주간 리포트
+              AI 이사·매수 비교 가이드 월 1크레딧
             </li>
             <li>
               <Check size={15} aria-hidden="true" />
-              중요한 변화와 정정 알림
+              월 1회 이메일 · 수신 신청 시
             </li>
           </ul>
           <p className="zn-billing-notice">
-            유료 구독은 아직 시작되지 않았어요. <Link href="/pro">개인 리포트 Pro 7일 무료 체험 →</Link>
+            유료 구독은 아직 시작되지 않았어요. <Link href="/pro">지역 리포트 Pro 1개월 무료 체험 →</Link>
           </p>
           <p className="settings-note">
             예정 가격은 부가세 포함입니다. 제공 기능과 출시 일정은 확정 후

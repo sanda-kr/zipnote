@@ -4,5 +4,5 @@ import { updateSession } from "@/lib/supabase/proxy";
 export async function proxy(request: NextRequest) { return updateSession(request); }
 
 export const config = {
-  matcher: ["/dashboard/:path*", "/watchlist/:path*", "/reports/:path*", "/settings/:path*", "/login", "/auth/:path*"],
+  matcher: ["/dashboard/:path*", "/watchlist/:path*", "/reports/:path*", "/settings/:path*", "/login", "/auth/callback"],
 };

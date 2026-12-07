@@ -19,10 +19,13 @@
     "report:weekly": "node --import tsx scripts/weekly/build.ts"
   },
   "dependencies": {
+    "@portone/server-sdk": "0.20.4",
     "@supabase/ssr": "0.12.7",
     "@supabase/supabase-js": "2.120.0",
+    "ai": "7.1.1",
     "cheerio": "1.2.0",
     "clsx": "2.1.1",
+    "firebase-admin": "14.5.1",
     "lucide-react": "1.87.0",
     "next": "16.5.0",
     "react": "19.3.1",

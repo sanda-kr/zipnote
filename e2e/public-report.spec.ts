@@ -5,12 +5,15 @@ test("lands on the dated public-data report and downloads the same edition", asy
   request,
 }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: "샘플 리포트 읽어보기" }).click();
+  await page.getByRole("link", { name: "이번 달 보고서 읽기" }).click();
+  await expect(page).toHaveURL(/\/monthly\/2026-12\/11440$/);
   await expect(
-    page.getByRole("heading", { name: "마포구 거래 노트" }),
+    page.getByRole("heading", { name: "마포구 주택시장 리포트", level: 1 }),
   ).toBeVisible();
-  await expect(page.getByText(/2026년 11월 계약분/)).toContainText("잠정");
-  const pdf = page.getByRole("link", { name: /리포트 PDF/ });
+  await expect(page.getByText(/2026년 11월/).first()).toBeVisible();
+  await expect(page.getByText(/신고 시차/).first()).toBeVisible();
+  const pdf = page.getByRole("link", { name: "PDF 내려받기 ↓" });
+  await expect(pdf).toHaveAttribute("href", "/reports/monthly-2026-12-11440.pdf");
   const response = await request.get((await pdf.getAttribute("href"))!);
   expect(response.ok()).toBeTruthy();
   expect((await response.body()).subarray(0, 5).toString()).toBe("%PDF-");

@@ -1,15 +1,23 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Zipnote Serif";
+  src: url("/fonts/zipnote-serif-kr.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
-  --paper: #fafaf8;
+  --paper: #f6f4ee;
   --surface: #fff;
-  --ink: #161616;
+  --ink: #1c332d;
   --muted: #62625e;
   --line: #d5d5cf;
-  --accent: #c44c2d;
-  --accent-soft: #faeee9;
-  --green: #25624b;
-  --serif: "Noto Serif CJK KR", "Batang", serif;
+  --accent: #9a784c;
+  --accent-soft: #f3ecdf;
+  --green: #163e34;
+  --serif: "Zipnote Serif", "Noto Serif CJK KR", "AppleMyungjo", "Batang", serif;
 }
 * {
   box-sizing: border-box;
@@ -92,7 +100,7 @@ svg {
   flex-shrink: 0;
 }
 ::selection {
-  background: #f2c4b4;
+  background: #dce5d9;
   color: var(--ink);
 }
 .text-unit {

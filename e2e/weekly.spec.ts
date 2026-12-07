@@ -3,7 +3,7 @@ test("front page leads to the sourced weekly edition and issue archive", async (
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: "이번 호 읽기" }).click();
+  await page.getByRole("link", { name: "이번 주 시장 브리핑 읽기 ↗" }).click();
   await expect(
     page.getByRole("heading", { name: "한 주의 주택시장" }),
   ).toBeVisible();

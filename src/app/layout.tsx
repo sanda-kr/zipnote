@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "집노트 — 청약 캘린더·지역 시세·주택시장 리포트",
+    default: "집노트 — 관심 지역의 변화를 읽는 월간 부동산 리포트",
     template: "%s | 집노트",
   },
   description: siteDescription,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#161616",
+  themeColor: "#163e34",
 };
 
 export default function RootLayout({

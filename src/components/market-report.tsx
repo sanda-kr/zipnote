@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Brand } from "./brand";
+import { PrintWeekly } from "./print-weekly";
+import { ReportChapterHeading, ReportVolumeChart } from "./report-graphics";
 import {
   defaultDistrict,
   districts,
@@ -10,6 +12,7 @@ import {
   type Report,
 } from "@/lib/market/seoul";
 import "@/app/market/report.css";
+import "./report-editorial.css";
 
 export function MarketHeader({
   sample = false,
@@ -59,50 +62,59 @@ export function MarketReport({
   const { stats } = current;
   const mm = (m: string) => Number(m.slice(4)) + "월";
   return (
-    <article className="market-sheet">
-      <header className="market-report-heading">
+    <article className="market-sheet report-edition">
+      <header className="market-report-heading report-cover">
+        <div className="report-cover-top">
+          <b>집노트 <span>ZIPNOTE</span></b>
+          <span>MONTHLY HOUSING REPORT</span>
+        </div>
         <p className="market-kicker">
-          <span>집노트 월간 리포트 · 서울 아파트 매매</span>
+          <span>서울 아파트 매매 · 월간 리서치</span>
           {sample && <span className="market-edition">고정 발행본</span>}
         </p>
-        <h1>{data.name} 거래 노트</h1>
-        <p className="market-period">
-          {monthLabel(current.period)} 계약분 · 잠정{" "}
-          <span>
-            원본 확인{" "}
-            <time dateTime={current.checkedAt}>
-              {kstDate(current.checkedAt)}
-            </time>{" "}
-            (한국시간)
-          </span>
+        <h1>{data.name}<br />주택시장 리포트</h1>
+        <p className="report-cover-subtitle">
+          거래가 남긴 숫자로 지역을 읽습니다.<br />
+          {monthLabel(current.period)} 계약과 전용 84㎡대 가격, 최근 실제 거래를 같은 기준으로 정리했습니다.
         </p>
-      </header>
-      {sample && (
-        <p className="market-archive-note">
-          서울시 실제 공개자료로 작성한 보관본입니다. 표시된 확인일 이후의
-          신고·취소는 이 발행본에 반영되지 않습니다.
+        <p className="report-cover-date">
+          계약월 {monthLabel(current.period)} · 잠정 집계<br />
+          원본 확인 <time dateTime={current.checkedAt}>{kstDate(current.checkedAt)}</time> (한국시간)
         </p>
-      )}
-      <p className="market-lede">
-        {mm(current.period)}에 계약한 {data.name} 아파트 중 서울시 공개 자료에서
-        일반 매매 <strong>{stats.count}건</strong>을 확인했습니다.
-        {stats.bandCount ? (
-          <>
-            {" "}
-            <span className="market-unit">전용 84㎡대</span>는 {stats.bandCount}
-            건으로, 거래금액의 중앙값은{" "}
-            <strong className="market-unit">{money(stats.bandMedian!)}</strong>
-            입니다.
-          </>
-        ) : (
-          <> 전용 84㎡대 거래는 이 자료에서 확인되지 않았습니다.</>
+        <dl className="report-cover-stats">
+          <div><dt>일반 매매 계약</dt><dd>{stats.count.toLocaleString("ko-KR")}<small>건</small></dd><span>{mm(current.period)} 계약분 · 취소·권리 제외</span></div>
+          <div><dt>전용 84㎡대 계약</dt><dd>{stats.bandCount.toLocaleString("ko-KR")}<small>건</small></dd><span>전용 84㎡ 이상 85㎡ 미만</span></div>
+          <div><dt>84㎡대 거래 중앙값</dt><dd className="market-cover-price">{stats.bandMedian === null ? "거래 없음" : money(stats.bandMedian)}</dd><span>해당 면적대의 확인된 계약 기준</span></div>
+        </dl>
+        <div className="market-cover-reading">
+          <p className="report-eyebrow">IN THIS REPORT</p>
+          <p><b>01</b> 같은 기준으로 본 두 달 <span>거래 건수와 중앙값</span></p>
+          <p><b>02</b> 최근 실제 계약 <span>단지·면적·층·거래금액</span></p>
+        </div>
+        {sample && (
+          <p className="market-archive-note">
+            실제 공개자료로 작성한 보관본입니다. 확인일 이후의 신고·취소는 이 발행본에 반영되지 않습니다.
+          </p>
         )}
+        <div className="report-cover-bottom"><span>PUBLIC DATA · SEOUL</span><span>{current.period.slice(0, 4)}.{current.period.slice(4)} / {data.code}</span></div>
+      </header>
+      <div className="market-print-action"><PrintWeekly /></div>
+      <p className="market-lede">
+        {mm(current.period)}에 계약한 {data.name} 아파트 중 일반 매매 <strong>{stats.count}건</strong>을 확인했습니다.
+        {stats.bandCount ? <> 전용 84㎡대는 {stats.bandCount}건이며, 중앙값은 <strong>{money(stats.bandMedian!)}</strong>입니다.</> : <> 전용 84㎡대 거래는 이 자료에서 확인되지 않았습니다.</>}
+        <span>최근 계약은 신고가 추가될 수 있습니다. 월별 건수와 중앙값을 함께 확인하세요.</span>
       </p>
       <section
         className="market-section"
         aria-labelledby="market-comparison-title"
       >
-        <h2 id="market-comparison-title">같은 기준으로 본 두 달</h2>
+        <ReportChapterHeading number="01" eyebrow="MARKET OVERVIEW" id="market-comparison-title" title="같은 기준으로 본 두 달" />
+        <ReportVolumeChart
+          id="monthly-trades"
+          title="그림 1. 계약월별 일반 매매 건수"
+          points={[previous, current].map((m) => ({ label: `${m.period.slice(0, 4)}.${m.period.slice(4)}`, value: m.stats.count }))}
+          source={`자료: 서울 열린데이터광장 OA-21275 · ${kstDate(current.checkedAt)} 확인. 취소·권리 거래 제외. 최근 계약은 신고가 추가될 수 있습니다.`}
+        />
         <p className="market-scroll-hint">
           가로로 밀어 월별 거래금액을 비교할 수 있습니다.
         </p>
@@ -146,9 +158,7 @@ export function MarketReport({
         </p>
       </section>
       <section className="market-section" aria-labelledby="market-latest-title">
-        <h2 id="market-latest-title">
-          {mm(current.period)} 계약일이 최근인 거래
-        </h2>
+        <ReportChapterHeading number="02" eyebrow="TRANSACTION NOTES" id="market-latest-title" title={`${mm(current.period)} 계약일이 최근인 거래`} />
         {stats.latest.length ? (
           <ol className="market-trades">
             {stats.latest.map((t, i) => (
@@ -182,14 +192,13 @@ export function MarketReport({
           <p>공개된 일반 매매 거래가 없습니다.</p>
         )}
       </section>
-      <footer className="market-source">
-        <h2>자료를 읽을 때</h2>
-        <p>
-          {mm(current.period)} 아파트 항목 {stats.total}건에서 취소 표시{" "}
-          {stats.canceled}건, 나머지 중 분양권·입주권 등 권리 거래{" "}
-          {stats.rights}건을 제외했습니다. 신고·취소가 뒤늦게 반영되면 건수와
-          중앙값이 달라집니다. 거래일은 계약일 기준입니다.
-        </p>
+      <footer className="market-source report-method">
+        <h2>자료와 집계 방법</h2>
+        <dl>
+          <dt>집계 대상</dt><dd>{data.name} 아파트 일반 매매. 계약일 기준이며, {mm(current.period)} 아파트 항목 {stats.total}건에서 취소 표시 {stats.canceled}건과 나머지 권리 거래 {stats.rights}건을 제외했습니다.</dd>
+          <dt>가격 기준</dt><dd>전용 84㎡ 이상 85㎡ 미만 계약금액의 중앙값입니다. 단지·층·거래 구성 차이로 중앙값이 달라질 수 있으며 개별 주택의 가격 변동률을 뜻하지 않습니다.</dd>
+          <dt>확인 시점</dt><dd>{data.months.map((m) => `${monthLabel(m.period)} 계약분: ${kstDate(m.checkedAt)}`).join(" / ")} (한국시간). 이후 신고·취소가 반영되면 건수와 중앙값이 달라집니다.</dd>
+        </dl>
         <p>
           출처{" "}
           <a href={sourceUrl}>

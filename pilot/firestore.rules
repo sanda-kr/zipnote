@@ -4,6 +4,7 @@ service cloud.firestore {
     function anon() { return request.auth != null && request.auth.token.firebase.sign_in_provider == 'anonymous'; }
     function key(id) { return id.matches('[0-9a-f]{64}'); }
     match /owners/{uid} {
+      allow get: if request.auth != null && uid == request.auth.uid;
       allow create: if anon() && uid == request.auth.uid && request.resource.data.keys().hasOnly(['ticket','signal'])
         && key(request.resource.data.ticket) && key(request.resource.data.signal)
         && getAfter(/databases/$(database)/documents/trials/$(request.resource.data.ticket)).data.owner == uid
@@ -25,6 +26,96 @@ service cloud.firestore {
       // The unlisted 256-bit signal path is a separate write capability held by this reader.
       allow update: if key(id) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['at','enabled'])
         && request.resource.data.enabled is bool && request.resource.data.at == request.time;
+    }
+    // Customer data is separate from the public, random trial capabilities.
+    // Counts only verification-link attempts, without copying email addresses.
+    match /emailLinkRequests/{uid} {
+      function own() { return request.auth != null && uid == request.auth.uid; }
+      function validAttempt() {
+        return request.resource.data.keys().hasOnly(['requestedAt', 'windowStartedAt', 'attempts'])
+          && request.resource.data.keys().hasAll(['requestedAt', 'windowStartedAt', 'attempts'])
+          && request.resource.data.requestedAt == request.time
+          && request.resource.data.windowStartedAt is timestamp
+          && request.resource.data.attempts is int
+          && request.resource.data.attempts >= 1 && request.resource.data.attempts <= 5
+          && exists(/databases/$(database)/documents/subscribers/$(uid));
+      }
+      allow get: if own();
+      allow create: if own() && validAttempt()
+        && request.resource.data.attempts == 1
+        && request.resource.data.windowStartedAt == request.time;
+      allow update: if own() && validAttempt()
+        && request.time >= resource.data.requestedAt + duration.value(60, 's')
+        && (
+          (request.time < resource.data.windowStartedAt + duration.value(86400, 's')
+            && request.resource.data.windowStartedAt == resource.data.windowStartedAt
+            && request.resource.data.attempts == resource.data.attempts + 1)
+          || (request.time >= resource.data.windowStartedAt + duration.value(86400, 's')
+            && request.resource.data.windowStartedAt == request.time
+            && request.resource.data.attempts == 1)
+        );
+    }
+    // No list permission, public reads, or client-controlled paid entitlements.
+    match /subscribers/{uid} {
+      function own() { return request.auth != null && uid == request.auth.uid; }
+      function verifiedEmail() {
+        return request.auth != null
+          && request.auth.token.keys().hasAll(['email', 'email_verified'])
+          && request.auth.token.email_verified == true
+          && request.auth.token.email == request.resource.data.email;
+      }
+      function validCustomer() {
+        return request.resource.data.keys().hasAll(['email', 'emailVerified', 'privacyVersion', 'privacyAcceptedAt', 'interestRegions', 'monthlyReportOptIn', 'monthlyUpdatedAt', 'reportCadence', 'marketingOptIn', 'marketingUpdatedAt', 'createdAt'])
+          && request.resource.data.keys().hasOnly(['email', 'emailVerified', 'privacyVersion', 'privacyAcceptedAt', 'interestRegions', 'monthlyReportOptIn', 'monthlyUpdatedAt', 'reportCadence', 'marketingOptIn', 'marketingUpdatedAt', 'createdAt'])
+          && request.resource.data.email is string
+          && request.resource.data.email.size() <= 254
+          && request.resource.data.email.matches('^[^\\s@]+@[^\\s@]+[.][^\\s@]+$')
+          && (request.resource.data.emailVerified == false || (request.resource.data.emailVerified == true && verifiedEmail()))
+          && request.resource.data.privacyVersion == '2026-12-07'
+          && request.resource.data.privacyAcceptedAt is timestamp
+          && request.resource.data.interestRegions is list
+          && request.resource.data.interestRegions.size() >= 1
+          && request.resource.data.interestRegions.size() <= 3
+          && request.resource.data.interestRegions.toSet().size() == request.resource.data.interestRegions.size()
+          && request.resource.data.interestRegions.hasOnly(['11110', '11140', '11170', '11200', '11215', '11230', '11260', '11290', '11305', '11320', '11350', '11380', '11410', '11440', '11470', '11500', '11530', '11545', '11560', '11590', '11620', '11650', '11680', '11710', '11740'])
+          && request.resource.data.monthlyReportOptIn is bool
+          && request.resource.data.monthlyUpdatedAt is timestamp
+          && request.resource.data.reportCadence == 'monthly'
+          && request.resource.data.marketingOptIn is bool
+          && request.resource.data.marketingUpdatedAt is timestamp
+          && request.resource.data.createdAt is timestamp;
+      }
+      allow get, delete: if own();
+      allow create: if own() && (anon() || verifiedEmail()) && validCustomer()
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.privacyAcceptedAt == request.time
+        && request.resource.data.monthlyUpdatedAt == request.time
+        && request.resource.data.marketingUpdatedAt == request.time;
+      allow update: if own() && validCustomer()
+        && request.resource.data.createdAt == resource.data.createdAt
+        && (
+          request.resource.data.monthlyUpdatedAt == request.time
+          || (
+            request.resource.data.interestRegions == resource.data.interestRegions
+            && request.resource.data.monthlyReportOptIn == resource.data.monthlyReportOptIn
+            && request.resource.data.monthlyUpdatedAt == resource.data.monthlyUpdatedAt
+          )
+        )
+        && (
+          request.resource.data.marketingUpdatedAt == request.time
+          || (
+            request.resource.data.marketingOptIn == resource.data.marketingOptIn
+            && request.resource.data.marketingUpdatedAt == resource.data.marketingUpdatedAt
+          )
+        )
+        && (
+          request.resource.data.privacyAcceptedAt == request.time
+          || (
+            request.resource.data.email == resource.data.email
+            && request.resource.data.privacyVersion == resource.data.privacyVersion
+            && request.resource.data.privacyAcceptedAt == resource.data.privacyAcceptedAt
+          )
+        );
     }
   }
 }

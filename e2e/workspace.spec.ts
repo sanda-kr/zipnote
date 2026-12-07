@@ -1,19 +1,11 @@
 import { expect, test } from "@playwright/test";
 
-test("public preview opens a clearly labelled sample and filters its evidence", async ({
+test("the legacy demo stays clearly labelled and filters its illustrative evidence", async ({
   page,
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.goto("/");
-  await expect(
-    page.getByText("샘플 브리핑의 단지·가격·사건은 가상 예시입니다.", {
-      exact: false,
-    }),
-  ).toBeVisible();
-  await page
-    .getByRole("link", { name: "샘플 브리핑 읽기", exact: true })
-    .click();
+  await page.goto("/demo");
   await expect(page).toHaveURL(/\/demo$/);
   await expect(
     page.getByRole("heading", { name: "오늘의 집노트", exact: true }),
@@ -70,7 +62,7 @@ test("public preview opens a clearly labelled sample and filters its evidence", 
   expect(errors).toEqual([]);
 });
 
-test("public article links open the matching briefing anchor", async ({
+test("legacy demo anchors open the matching illustrative briefing", async ({
   page,
 }) => {
   for (const story of [
@@ -80,10 +72,7 @@ test("public article links open the matching briefing anchor", async ({
       id: "demo-event-4",
     },
   ]) {
-    await page.goto("/");
-    const link = page.getByRole("link", { name: story.title, exact: true });
-    await expect(link).toHaveAttribute("href", `/demo#briefing-${story.id}`);
-    await link.click();
+    await page.goto(`/demo#briefing-${story.id}`);
     await expect(page).toHaveURL(new RegExp(`/demo#briefing-${story.id}$`));
     const article = page.locator(`#briefing-${story.id}`);
     await expect(
@@ -316,8 +305,15 @@ test("private workspace requires configured authentication", async ({
   await expect(
     page.getByText("집노트의 계정 연결을 준비하고 있어요.", { exact: false }),
   ).toBeVisible();
-  await page.goto("/auth/callback?next=https://example.com");
-  await expect(page).toHaveURL(/127\.0\.0\.1:3000\/login/);
+  const callback = await page.goto("/auth/callback?next=https://example.com");
+  if (process.env.PLAYWRIGHT_USE_PRODUCTION === "true") {
+    // The local runner uses HTTP. Production callbacks require an explicit HTTPS
+    // APP_URL and must refuse configuration errors instead of following `next`.
+    expect(callback?.status()).toBe(503);
+    await expect(page.getByText("로그인 설정을 확인하고 다시 시도해 주세요.")).toBeVisible();
+  } else {
+    await expect(page).toHaveURL(/127\.0\.0\.1:3000\/login/);
+  }
 });
 
 test("main pages fit the viewport and keep navigation accessible", async ({

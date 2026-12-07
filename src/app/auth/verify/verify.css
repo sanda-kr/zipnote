@@ -1,0 +1,19 @@
+.email-verify-page { max-width: 590px; margin: 0 auto; padding: 50px 22px 70px; color: #244735; }
+.email-verify-page > .brand { margin-bottom: 34px; }
+.email-verify-card { background: #fffef9; border: 1px solid #ccd7c2; border-top: 4px solid #2d583d; padding: 35px; }
+.email-verify-eyebrow { font: 600 10px Arial, sans-serif; color: #8b6d49; letter-spacing: .16em; margin-bottom: 18px; }
+.email-verify-card h1 { font-family: var(--serif); font-size: 35px; margin-bottom: 16px; }
+.email-verify-card > p:not(.email-verify-eyebrow) { font-size: 14px; color: #6b7a60; line-height: 1.85; }
+.email-verify-card form { margin-top: 30px; }
+.email-verify-card label { display: block; font-size: 12px; margin-bottom: 8px; font-weight: 650; }
+.email-verify-card input { display: block; width: 100%; border: 1px solid #aabf9a; background: #fff; padding: 12px; font-size: 16px; }
+.email-verify-card button, .email-verify-success > a { display: block; width: 100%; padding: 13px 16px; margin-top: 20px; background: #28543b; color: #fff; font-size: 14px; text-align: center; }
+.email-verify-card .email-verify-hint { font-size: 11px; color: #748569; line-height: 1.9; margin-top: 12px; }
+.email-verify-hint a, .email-verify-back { text-decoration: underline; text-underline-offset: 3px; }
+.email-verify-error { font-size: 13px; color: #934b35; line-height: 1.8; margin-top: 18px; }
+.email-verify-message { margin-top: 25px; font-size: 13px; }
+.email-verify-success { padding: 22px 0 0; }
+.email-verify-success strong { font-family: var(--serif); font-size: 23px; }
+.email-verify-success p { font-size: 13px; margin-top: 12px; line-height: 1.9; }
+.email-verify-back { display: inline-block; margin-top: 24px; font-size: 12px; color: #647c57; }
+@media(max-width: 500px) { .email-verify-page { padding-top: 30px; } .email-verify-card { padding: 26px 22px; } }

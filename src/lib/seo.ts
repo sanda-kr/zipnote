@@ -27,7 +27,7 @@ export const isPreview =
   process.env.VERCEL_ENV === "preview" ||
   process.env.VERCEL_ENV === "development";
 export const siteDescription =
-  "서울 아파트 실거래가와 내 자금 계획을 비교하고, 청약 접수 일정·지역별 매매와 전세 시세·주택시장 리포트를 공식 자료와 함께 확인하세요.";
+  "관심 지역의 실거래, 가격대, 거래량과 청약 일정을 한 권에 담는 월간 부동산 리포트. 서울 25개 구를 살펴보고 이메일과 관심 지역을 등록해 1개월 무료 체험을 시작하세요.";
 
 export function absoluteUrl(path: string): string {
   const url = new URL(path, siteUrl);

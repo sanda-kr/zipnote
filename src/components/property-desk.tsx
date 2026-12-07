@@ -12,10 +12,10 @@ import { regionLabel } from "@/lib/weekly/regional";
 import { money } from "@/lib/market/seoul";
 import "@/app/desk.css";
 const nav = [
+  { url: "/monthly", name: "월간 지역 리포트", icon: BookOpen },
   { url: "/research", name: "내 후보 비교", icon: ChartNoAxesCombined },
   { url: "/calendar", name: "청약 캘린더", icon: CalendarDays },
-  { url: "/regions", name: "지역 시세", icon: ChartNoAxesCombined },
-  { url: "/weekly", name: "월요일 리포트", icon: BookOpen },
+  { url: "/pricing", name: "요금제", icon: BookOpen },
 ];
 export function DeskHeader({ active }: { active?: string }) {
   return (
@@ -29,14 +29,16 @@ export function DeskHeader({ active }: { active?: string }) {
               href={x.url}
               aria-current={active === x.url ? "page" : undefined}
             >
-              <x.icon size={15} aria-hidden />
               {x.name}
             </Link>
           ))}
         </nav>
-        <Link className="desk-login" href={getSupabaseConfig()?"/login":"/pro#access"}>
-          {getSupabaseConfig()?"로그인":"내 이용권"}
-        </Link>
+        <div className="desk-account">
+          <Link className="desk-login" href={getSupabaseConfig()?"/login":"/pro#access"}>
+            {getSupabaseConfig()?"로그인":"내 구독"}
+          </Link>
+          <Link className="desk-trial" href="/pro#access">1개월 무료 체험 <ArrowUpRight size={14} aria-hidden /></Link>
+        </div>
       </div>
     </header>
   );
@@ -44,15 +46,18 @@ export function DeskHeader({ active }: { active?: string }) {
 export function DeskFoot() {
   return (
     <footer className="desk-foot">
-      <Brand />
-      <div>
-        <Link href="/calendar">청약 캘린더</Link>
-        <Link href="/regions">지역별 매매·전세 시세</Link>
-        <Link href="/market">서울 실거래</Link>
-        <Link href="/pro">Pro 이용 안내</Link>
-        <Link href="/weekly">리포트 보관함</Link>
+      <div className="desk-foot-top">
+        <div className="desk-foot-brand"><Brand /><p>내가 궁금한 동네를, 더 깊이 이해하는 시간.</p></div>
+        <nav aria-label="하단 메뉴">
+          <Link href="/monthly">월간 지역 리포트</Link>
+          <Link href="/weekly">주간 리포트</Link>
+          <Link href="/regions">지역 시세</Link>
+          <Link href="/pricing">요금제</Link>
+          <Link href="/pro#access">내 구독 관리</Link>
+          <Link href="/privacy">개인정보 처리방침</Link>
+        </nav>
       </div>
-      <span>산다 · 부동산 리서치</span>
+      <div className="desk-foot-bottom"><span>© {new Date().getFullYear()} SANDA. ZIPNOTE RESEARCH.</span><span>공식 자료를 바탕으로 작성하는 독립 부동산 리서치</span></div>
     </footer>
   );
 }

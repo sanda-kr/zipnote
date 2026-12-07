@@ -1,0 +1,102 @@
+.monthly-library, .monthly-report { width: min(1100px, 100%); margin: auto; padding: 32px 32px 70px; color: #284432; word-break: keep-all; }
+.monthly-library-head { padding: 45px 0 55px; border-bottom: 1px solid #b7c4ad; background: linear-gradient(90deg, #f9f7f1ee, #f9f7f188), url('/images/zipnote-city-editorial.png') right center / cover; }
+.monthly-overline { color: #8a6842; font: 600 10px/1.5 Arial, sans-serif; letter-spacing: .18em; margin: 0 0 17px; }
+.monthly-library-head h1 { font-family: var(--serif); font-size: clamp(35px, 5.2vw, 62px); letter-spacing: -.05em; line-height: 1.3; font-weight: 700; }
+.monthly-library-head > p:not(.monthly-overline) { color: #64705a; font-size: 16px; line-height: 1.9; margin: 23px 0; }
+.monthly-library-head > div { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; font-size: 13px; }
+.monthly-cta { display: inline-flex; padding: 12px 20px; background: #254e37; color: #fffef6; font-weight: 650; }
+.monthly-library-edition { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin: 40px 0 23px; }
+.monthly-library-edition h2 { font-family: var(--serif); font-size: 28px; }
+.monthly-library-edition .monthly-overline { margin-bottom: 7px; }
+.monthly-library-edition > p { color: #718066; font-size: 12px; line-height: 1.9; }
+.monthly-region-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.monthly-region-card { border: 1px solid #cdd5c2; background: #fffef9; padding: 25px; transition: border-color .15s, transform .15s; }
+.monthly-region-card:hover { border-color: #4a714c; transform: translateY(-3px); }
+.monthly-region-card > span { color: #89927b; font: 10px Arial, sans-serif; letter-spacing: .1em; }
+.monthly-region-card h3 { font-family: var(--serif); font-size: 27px; margin: 12px 0 20px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; }
+.monthly-region-card h3 b { color: #8a6842; font: 20px sans-serif; }
+.monthly-region-card p { font-size: 13px; margin-bottom: 6px; }
+.monthly-region-card strong { color: #254e37; margin-left: 9px; font-size: 18px; }
+.monthly-region-card small { color: #748169; font-size: 11px; }
+.monthly-region-card footer { border-top: 1px solid #dfe4d6; padding-top: 13px; margin-top: 20px; color: #718365; font-size: 10px; }
+.monthly-library-note { padding: 26px; border-top: 2px solid #5c7754; margin-top: 36px; background: #eef2e6; }
+.monthly-library-note h2 { font-family: var(--serif); font-size: 23px; margin-bottom: 14px; }
+.monthly-library-note p { color: #617257; font-size: 13px; line-height: 1.9; margin: 9px 0; }
+.monthly-mobile-break { display: none; }
+.monthly-report-tools { display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 12px; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #c4d0ba; }
+.monthly-report-tools > div { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.monthly-report-tools button { border: 1px solid #b6c7aa; padding: 7px 12px; }
+.monthly-report .monthly-cover-price { font-size: clamp(20px, 2.5vw, 29px); }
+.monthly-cover-image { height: 200px; background: url('/images/zipnote-city-editorial.png') center 60% / cover; border-top: 1px solid #d6dcca; margin-top: 30px; opacity: .85; }
+.monthly-chapter { margin-top: 48px; }
+.monthly-chapter > p { color: #63745a; font-size: 14px; line-height: 1.85; }
+.monthly-findings { background: #eef2e7; border-left: 3px solid #365f3d; padding: 8px 25px; margin: 26px 0; }
+.monthly-findings p { padding: 15px 0; border-top: 1px solid #d1dcc5; font-size: 14px; line-height: 1.9; }
+.monthly-findings p:first-child { border-top: 0; }
+.monthly-findings b { color: #8a6842; margin-right: 12px; }
+.monthly-table { width: 100%; border-collapse: collapse; margin: 25px 0 15px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.monthly-table caption { text-align: left; color: #708162; font-size: 11px; margin-bottom: 13px; }
+.monthly-table th, .monthly-table td { text-align: right; padding: 13px 10px; border-bottom: 1px solid #d4deca; font-weight: 500; }
+.monthly-table tr > :first-child { text-align: left; padding-left: 0; }
+.monthly-table tr > :last-child { padding-right: 0; }
+.monthly-table thead { font-size: 11px; color: #69815a; }
+.monthly-table thead th { border-bottom: 1px solid #8fa87c; }
+.monthly-table small { display: block; color: #7a896d; font-size: 10px; margin: 3px 0; font-weight: 400; }
+.monthly-table tbody tr:last-child { border-bottom: 1px solid #9eb38c; }
+.monthly-reading { margin: 27px 0; padding: 25px; background: #f2f3e9; border: 1px solid #d7dfc9; }
+.monthly-reading h3 { font-family: var(--serif); color: #355b3b; font-size: 21px; margin-bottom: 14px; }
+.monthly-reading p { color: #65775a; font-size: 13px; line-height: 1.9; margin: 8px 0; }
+.monthly-report .monthly-note { font-size: 11px; color: #78866c; line-height: 1.9; }
+.monthly-notices { list-style: none; padding: 0; margin: 20px 0; }
+.monthly-notices li { border-bottom: 1px solid #d1ddc4; padding: 20px 0; }
+.monthly-notices small { color: #7c896e; font-size: 11px; }
+.monthly-notices h3 { font-family: var(--serif); font-size: 22px; margin: 8px 0; }
+.monthly-notices p, .monthly-notices a { font-size: 13px; line-height: 1.8; }
+.monthly-notices h3 a { font-size: inherit; }
+.monthly-report .monthly-citation { border-top: 1px solid #d6dfcb; padding-top: 15px; margin-top: 24px; font-size: 10px; }
+.monthly-reading a, .monthly-note a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 750px) {
+  .monthly-library, .monthly-report { padding: 22px 18px 45px; }
+  .monthly-region-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .monthly-region-card { padding: 20px 16px; }
+  .monthly-library-edition { align-items: start; flex-direction: column; gap: 13px; }
+  .monthly-report-tools { align-items: start; flex-direction: column; gap: 15px; }
+  .monthly-cover-image { height: 140px; }
+  .monthly-findings { padding: 6px 18px; }
+  .monthly-findings p, .monthly-chapter > p { font-size: 13px; }
+  .monthly-table { font-size: 11px; }
+  .monthly-table th, .monthly-table td { padding: 10px 4px; }
+  .monthly-table thead { font-size: 10px; }
+  .monthly-reading { padding: 18px; }
+}
+@media (max-width: 420px) {
+  .monthly-region-list { grid-template-columns: 1fr; }
+  .monthly-region-card h3 { margin-bottom: 13px; }
+  .monthly-library-head { padding-block: 28px 35px; }
+  .monthly-mobile-break { display: block; }
+}
+@media print {
+  .monthly-report { width: 100%; max-width: none; padding: 0; }
+  .monthly-report-tools, .desk-mast, .desk-foot, .skip-link { display: none !important; }
+  .monthly-report .monthly-cover-price { font-size: 15pt; white-space: nowrap; }
+  .monthly-cover-image { height: 56mm; margin-top: 10mm; }
+  .monthly-report .report-cover-top { margin-bottom: 13mm; }
+  .monthly-report .report-cover h1 { font-size: 33pt; }
+  .monthly-chapter { margin: 0; break-before: page; }
+  .monthly-chapter > p { font-size: 9pt; }
+  .monthly-findings { padding: 2mm 5mm; margin: 5mm 0; }
+  .monthly-findings p { font-size: 9pt; padding: 3mm 0; }
+  .monthly-table { margin: 6mm 0 4mm; font-size: 9pt; }
+  .monthly-table caption { font-size: 7.5pt; margin-bottom: 3mm; }
+  .monthly-table th, .monthly-table td { padding: 2mm; }
+  .monthly-table thead { font-size: 8pt; }
+  .monthly-table small { font-size: 7.5pt; }
+  .monthly-report .monthly-note { font-size: 8pt; }
+  .monthly-reading { padding: 5mm; margin: 6mm 0; break-inside: avoid; }
+  .monthly-reading h3 { font-size: 14pt; }
+  .monthly-reading p { font-size: 9pt; }
+  .monthly-notices li { padding: 5mm 0; break-inside: avoid; }
+  .monthly-notices h3 { font-size: 14pt; }
+  .monthly-notices p, .monthly-notices a { font-size: 9pt; }
+  .monthly-report .monthly-citation { font-size: 7pt; }
+}
