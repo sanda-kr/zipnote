@@ -47,6 +47,7 @@ export function DeskFoot() {
       <Brand />
       <div>
         <Link href="/calendar">청약 캘린더</Link>
+        <Link href="/regions">지역별 매매·전세 시세</Link>
         <Link href="/market">서울 실거래</Link>
         <Link href="/pro">Pro 이용 안내</Link>
         <Link href="/weekly">리포트 보관함</Link>

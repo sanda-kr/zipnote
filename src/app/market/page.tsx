@@ -1,16 +1,17 @@
 import { DeskHeader, DeskFoot } from "@/components/property-desk";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarketHeader, MarketReport } from "@/components/market-report";
 import { latestReport } from "@/lib/market/live";
 import { defaultDistrict, districts } from "@/lib/market/seoul";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "서울 아파트 월간 실거래 리포트",
   description:
     "서울 25개 자치구의 최근 두 달 아파트 거래와 전용 84㎡대 중앙값을 계약일 기준으로 비교합니다.",
-};
+  path: "/market",
+});
 export default async function Market({
   searchParams,
 }: {

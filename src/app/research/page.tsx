@@ -2,12 +2,14 @@ import { DeskHeader, DeskFoot } from "@/components/property-desk";
 import { ResearchDesk } from "@/components/research-desk";
 import { briefing, library, searchGroups } from "@/lib/research/library";
 import { districts } from "@/lib/market/seoul";
+import { pageMetadata } from "@/lib/seo";
 import "./research.css";
-export const metadata = {
-  title: "내 집 비교 리포트 · 서울 아파트 실거래와 자금 계획",
+export const metadata = pageMetadata({
+  title: "서울 아파트 실거래가 비교 · 내 집 자금 계획",
   description:
     "관심 있는 서울 아파트와 전용면적을 고르면 최근 12주 실거래, 이전 호 대비 변화와 내 자금 차이를 확인할 수 있습니다.",
-};
+  path: "/research",
+});
 export default async function Page({
   searchParams,
 }: {

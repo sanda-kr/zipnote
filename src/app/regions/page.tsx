@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { books } from "@/lib/weekly/catalog";
 import { regionLabel } from "@/lib/weekly/regional";
+import { pageMetadata } from "@/lib/seo";
 import {
   DeskHeader,
   DeskFoot,
@@ -8,11 +9,12 @@ import {
   Trend,
   Price,
 } from "@/components/property-desk";
-export const metadata = {
-  title: "지역 시세 비교 · 매매와 전세",
+export const metadata = pageMetadata({
+  title: "지역별 아파트 시세 비교 · 중위 매매가와 전세가",
   description:
     "한국부동산원 공식 조사로 지역별 아파트 중위 매매·전세가격과 최근 6개월을 같은 기준으로 비교합니다.",
-};
+  path: "/regions",
+});
 export default async function Regions({
   searchParams,
 }: {

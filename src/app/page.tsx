@@ -5,6 +5,15 @@ import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { issues, readIssue } from "@/lib/weekly/archive";
 import { books, catalogs } from "@/lib/weekly/catalog";
 import { DeskHeader, DeskFoot, Price } from "@/components/property-desk";
+import { StructuredData } from "@/components/structured-data";
+import { absoluteUrl, pageMetadata, siteDescription } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "아파트 실거래가 비교·청약 캘린더·주택시장 리포트",
+  description: siteDescription,
+  path: "/",
+});
+
 export default async function HomePage() {
   const [[id], [c], [b]] = await Promise.all([issues(), catalogs(), books()]);
   const w = await readIssue(id),
@@ -21,6 +30,17 @@ export default async function HomePage() {
     .slice(0, 4);
   return (
     <>
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": absoluteUrl("/#website"),
+        name: "집노트",
+        alternateName: "ZIPNOTE",
+        url: absoluteUrl("/"),
+        description: siteDescription,
+        inLanguage: "ko-KR",
+        publisher: { "@type": "Organization", name: "산다" },
+      }} />
       <DeskHeader />
       <main id="main-content" className="desk-shell front-desk">
         <div className="front-date">
@@ -40,7 +60,7 @@ export default async function HomePage() {
               비교하는 집값
             </h1>
             <p>
-              관심 단지의 <b>최근 12주 실제 계약</b>을 비교하세요.<br />
+              서울 아파트 관심 단지의 <b>최근 12주 실제 계약</b>을 비교하세요.<br />
               내 현금으로 얼마가 더 필요한지 바로 계산합니다.
             </p>
             <div className="hero-actions">
@@ -193,6 +213,26 @@ export default async function HomePage() {
               </li>
             ))}
           </ul>
+        </section>
+        <section className="desk-panel">
+          <h2>청약·시세·실거래, 어떤 자료를 볼까요?</h2>
+          <p>
+            <Link href="/calendar">청약 캘린더</Link>에서는 수록된 분양·임대 공고의
+            접수일과 주택형별 공급조건을 확인합니다. 자격·금액·정정 사항은
+            단지 상세에 연결된 모집기관 원문을 함께 살펴보세요.
+          </p>
+          <p>
+            <Link href="/regions">지역별 아파트 시세</Link>는 한국부동산원 조사에
+            따른 중위 매매·전세가격입니다. 실제 계약을 비교하려면{" "}
+            <Link href="/research">서울 아파트 실거래가와 자금 비교</Link> 또는{" "}
+            <Link href="/market">자치구별 월간 실거래 리포트</Link>를 이용하세요.
+          </p>
+          <p>
+            <Link href="/weekly">주택시장 월요일 리포트</Link>는 서울 계약 흐름,
+            정부 발표, 기준금리와 청약 일정을 발행일별로 정리합니다.
+            각 자료의 기준일과 출처를 표시하며, 신고 시차와 정정에 따라 집계가
+            달라질 수 있습니다.
+          </p>
         </section>
         <section className="desk-demo" id="subscription">
           <h2>집노트 이용 안내</h2>

@@ -1,11 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Workspace, type WorkspaceView } from "@/components/workspace";
 import { demoWorkspace } from "@/lib/demo-data";
 
-export const metadata: Metadata = {
-  title: "집노트 둘러보기",
-  robots: { index: false, follow: false },
-};
+export const metadata = pageMetadata({
+  title: "샘플 브리핑 둘러보기",
+  description: "가상 단지·가격·사건을 사용한 집노트 회원 브리핑 샘플 화면입니다. 실제 계약이나 투자 판단 자료가 아닙니다.",
+  path: "/demo",
+  index: false,
+});
 
 export default async function DemoPage({
   searchParams,

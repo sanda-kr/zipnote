@@ -1,15 +1,23 @@
 import type { Metadata, Viewport } from "next";
+import { isPreview, siteDescription, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "집노트 — 청약 캘린더·지역 시세·주택시장 리포트",
     template: "%s | 집노트",
   },
-  description:
-    "공식 청약 공고, 단지 주변 실거래·생활시설, 전국 지역별 매매·전세와 월요일 주택시장 리포트를 확인하세요.",
+  description: siteDescription,
   applicationName: "집노트",
   icons: { icon: "/icon.svg" },
+  robots: { index: !isPreview, follow: true },
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NAVER_SITE_VERIFICATION
+      ? { "naver-site-verification": process.env.NAVER_SITE_VERIFICATION }
+      : undefined,
+  },
 };
 export const viewport: Viewport = {
   width: "device-width",

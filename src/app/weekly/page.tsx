@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { DeskHeader, DeskFoot } from "@/components/property-desk";
 import { issues, readIssue } from "@/lib/weekly/archive";
+import { pageMetadata } from "@/lib/seo";
 import "./weekly.css";
-export const metadata = {
+export const metadata = pageMetadata({
   title: "월요일 주택시장 리포트",
   description:
     "월요일마다 지난주 서울 12주 실거래 흐름, 정부 발표와 금리 결정, 이번 주 청약 접수를 정리합니다.",
-};
+  path: "/weekly",
+});
 export default async function Archive() {
   const ids = await issues();
   return (

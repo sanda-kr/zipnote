@@ -11,18 +11,23 @@ import {
   Price,
 } from "@/components/property-desk";
 import { issues, readIssue } from "@/lib/weekly/archive";
+import { StructuredData } from "@/components/structured-data";
+import { absoluteUrl, breadcrumbData, pageMetadata } from "@/lib/seo";
 type Props = { params: Promise<{ id: string }> };
 export async function generateStaticParams() {
   return (await propertyIds()).map((id) => ({ id }));
 }
 export const dynamicParams = false;
 export async function generateMetadata({ params }: Props) {
-  const hit = await findProperty((await params).id);
-  return {
-    title: hit?.entry.name ?? "청약 공고",
+  const { id } = await params;
+  const hit = await findProperty(id);
+  if (!hit) notFound();
+  return pageMetadata({
+    title: `${hit.entry.name} · 청약 일정과 공급조건`,
     description:
-      hit?.entry.name + " 공급 위치, 주택형별 조건, 주변 주택가격과 접수 일정",
-  };
+      `${hit.entry.region} ${hit.entry.name}의 ${hit.entry.kind} 접수 일정, 공급 위치와 주택형별 조건을 확인하세요. 주변 주택가격·생활시설과 모집기관 원문을 함께 제공합니다.`,
+    path: `/calendar/${id}`,
+  });
 }
 export default async function Detail({ params }: Props) {
   const hit = await findProperty((await params).id);
@@ -45,6 +50,21 @@ export default async function Detail({ params }: Props) {
   ).filter((x) => x.match);
   return (
     <>
+      <StructuredData data={breadcrumbData([
+        { name: "집노트", path: "/" },
+        { name: "청약 캘린더", path: "/calendar" },
+        { name: e.name, path: `/calendar/${e.id}` },
+      ])} />
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: `${e.name} · 청약 일정과 공급조건`,
+        url: absoluteUrl(`/calendar/${e.id}`),
+        description: `${e.region} ${e.kind} 공고의 접수 일정과 주택형별 공급조건`,
+        inLanguage: "ko-KR",
+        citation: e.url,
+        isPartOf: { "@type": "WebSite", "@id": absoluteUrl("/#website"), name: "집노트" },
+      }} />
       <DeskHeader active="/calendar" />
       <main id="main-content" className="desk-shell">
         <Link className="desk-back" href="/calendar">

@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { DeskHeader, DeskFoot } from "@/components/property-desk";
 import { ProAccess } from "@/components/pro-access";
+import { pageMetadata } from "@/lib/seo";
 import "../research/research.css";
-export const metadata = {
-  title: "집노트 Pro · 내 후보 비교 체험",
+export const metadata = pageMetadata({
+  title: "Pro 이용 안내 · 아파트 세 후보 비교 체험",
   description:
-    "서울 아파트 세 후보를 같은 면적대의 계약과 내 예산으로 비교하고, 다음 호에서 바뀐 숫자를 확인하세요.",
-};
+    "집노트 무료 분석과 Pro 7일 체험의 제공 범위를 확인하세요. 서울 아파트 세 후보의 12주 실거래와 내 자금 차이를 비교하며, 체험 후 자동 청구는 없습니다.",
+  path: "/pro",
+});
 export default function Page() {
   return (
     <>

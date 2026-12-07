@@ -8,6 +8,8 @@ import { Brand } from "@/components/brand";
 import { issues, readIssue } from "@/lib/weekly/archive";
 import { shift } from "@/lib/weekly/dates";
 import { money } from "@/lib/market/seoul";
+import { StructuredData } from "@/components/structured-data";
+import { absoluteUrl, breadcrumbData, pageMetadata } from "@/lib/seo";
 import "../weekly.css";
 
 export async function generateStaticParams() {
@@ -20,11 +22,15 @@ export async function generateMetadata({
   params: Promise<{ issue: string }>;
 }) {
   const { issue } = await params;
-  return {
-    title: issue + " 집노트 월요일판",
+  if (!(await issues()).includes(issue)) notFound();
+  const edition = await readIssue(issue);
+  return pageMetadata({
+    title: issue + " 주택시장 리포트 · 서울 실거래와 청약 일정",
     description:
-      "12주 서울 아파트 실거래, 정부 주택정책과 금리, 주간 청약 접수를 공식 자료로 정리했습니다.",
-  };
+      `${edition.start}~${edition.end} 서울 아파트 계약 흐름과 정부 주택정책·기준금리, 청약 접수 일정을 확인하세요. 집계 기간과 실제 발행일, 공식 출처를 함께 제공합니다.`,
+    path: `/weekly/${issue}`,
+    article: { publishedTime: edition.publishedAt },
+  });
 }
 const md = (s: string) => s.slice(5).replace("-", ".");
 const kr = (v: number) => v.toLocaleString("ko-KR");
@@ -67,6 +73,25 @@ export default async function Page({
     ) ?? [];
   return (
     <>
+      <StructuredData data={breadcrumbData([
+        { name: "집노트", path: "/" },
+        { name: "주택시장 리포트", path: "/weekly" },
+        { name: `${issue} 월요일판`, path: `/weekly/${issue}` },
+      ])} />
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "Article",
+        headline: `${issue} 주택시장 리포트 · 한 주의 주택시장`,
+        description: `${d.start}~${d.end} 서울 아파트 계약 흐름, 정부 주택정책과 기준금리, 청약 접수 일정`,
+        url: absoluteUrl(`/weekly/${issue}`),
+        mainEntityOfPage: absoluteUrl(`/weekly/${issue}`),
+        datePublished: d.publishedAt,
+        inLanguage: "ko-KR",
+        isAccessibleForFree: true,
+        author: { "@type": "Organization", name: "집노트", url: absoluteUrl("/") },
+        publisher: { "@type": "Organization", name: "집노트", url: absoluteUrl("/") },
+        citation: [...new Set(d.policy.map((item) => item.url))],
+      }} />
       <DeskHeader active="/weekly" />
       <main id="main-content" className="week-paper">
         <header className="week-mast">

@@ -3,11 +3,13 @@ import Link from "next/link";
 import { DeskHeader, DeskFoot } from "@/components/property-desk";
 import { CalendarView } from "@/components/calendar-view";
 import { catalogs } from "@/lib/weekly/catalog";
-export const metadata = {
-  title: "청약 캘린더 · 분양가와 주변 시세",
+import { pageMetadata } from "@/lib/seo";
+export const metadata = pageMetadata({
+  title: "청약 캘린더 · 분양·임대 접수 일정과 공급조건",
   description:
-    "날짜·지역·공급유형별 청약 접수와 단지별 공급조건, 주변 실거래를 확인하세요.",
-};
+    "날짜·지역·공급유형별 청약 접수 일정을 확인하세요. LH·3기 신도시 등 수록 공고의 공급조건과 주변 실거래, 모집기관 원문을 함께 제공합니다.",
+  path: "/calendar",
+});
 export default async function Calendar({
   searchParams,
 }: {

@@ -1,14 +1,16 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { LoginForm } from "@/components/login-form";
 import { isSupabaseConfigured } from "@/lib/auth";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "로그인",
-  robots: { index: false, follow: false },
-};
+  description: "집노트 계정에 이메일 로그인 링크로 접속합니다.",
+  path: "/login",
+  index: false,
+});
 export default async function LoginPage({
   searchParams,
 }: {

@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { propertyIds } from "@/lib/weekly/catalog";
 import { issues } from "@/lib/weekly/archive";
+import { absoluteUrl, isPreview } from "@/lib/seo";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = "https://zipnote-alpha.vercel.app";
+  if (isPreview) return [];
   const [ids, editions] = await Promise.all([propertyIds(), issues()]);
   return [
     "/",
@@ -11,8 +12,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/calendar",
     "/regions",
     "/market",
+    "/market/sample",
     "/weekly",
     ...editions.map((i) => "/weekly/" + i),
     ...ids.map((i) => "/calendar/" + i),
-  ].map((p) => ({ url: base + (p === "/" ? "/" : p) }));
+  ].map((p) => ({ url: absoluteUrl(p) }));
 }
