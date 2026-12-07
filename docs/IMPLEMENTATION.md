@@ -19,7 +19,7 @@ Pro 최종 예정 가격은 **월 19,800원(VAT 포함)**이다. 관심 지역 �
 | PG·결제 | 서버 주문·서명 웹훅·승인 재조회·결제/권한 원장·취소 검증 어댑터 | PG 실연동·실제 판매·수납·자동 청구 없음 |
 | 월간 이메일 | 현재 발행본·verified 이메일·동의·유효 권한 확인, 월+UID 중복 방지·서명 해지 | 기본 disabled/dry-run. 실제 Resend 발송·자동 예약 미가동 |
 | 기존 Supabase 화면 | SSR/PKCE·관심 목록·개인 보고서·RLS 초기 기반 | Firebase 고객 계정과 별도. 코드 지원을 hosted Auth 검증으로 해석하지 않음 |
-| 배포 | 구현·PDF·폰트·이미지를 PR #8에 보존, Vercel 검토 배포 제공 | 검토 배포와 운영 main을 구별. 실제 API 검증·최종 SHA·CI는 PR #8 및 OPS-24에서 추적 |
+| 배포 | 구현·PDF·폰트·이미지를 PR #8에 보존, 수정 SHA `8ca3637` 검토 배포 READY | 실제 pass/guide/login API 200 및 UI 준비 상태 확인. 운영 main은 미전환, 전체 근거는 DEPLOYMENT·PR #8·OPS-24 |
 
 공개 보고서의 현재 열람 범위와 Free 1곳 요약/Pro 최대 3곳이라는 정식 구독 구성을 구분한다. 현재 공개 보고서에 유료 지역 제한을 강제한 것으로 표현하지 않는다. [MONTHLY.md](MONTHLY.md), [개인 분석·체험](PERSONAL-RESEARCH.md), [이메일 인증](EMAIL-VERIFICATION.md), [월간 이메일](MONTHLY-EMAIL.md).
 

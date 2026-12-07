@@ -71,3 +71,11 @@
 - 검증: 원래 외부 SDK 로딩은 재현 조건에서 `ERR_REQUIRE_ESM`; 수정 후 production build와 TypeScript, 83개 정적 경로 생성 통과. 회귀 검사 다섯 모듈 통과, 수정 config/script ESLint 통과. 동일 플래그의 로컬 production server에서 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login` 모두 HTTP 200; free/비인증/AI 비활성/재로그인 비활성 응답 확인. 실제 인증·AI·메일·결제는 실행하지 않았다.
 - 로컬 환경: 기존 바깥 경로 node_modules symlink 때문에 첫 Turbo 빌드가 패키지 경로를 찾지 못했다. 이미 설치된 동일 의존성을 현재 디렉터리에 복사해 해결했다. 이 변경은 Git에 포함되지 않는다. 검증용 서버는 종료했다.
 - 다음 한 가지: root가 수정 SHA를 원격에 보존하고 새 Vercel Preview에서 동일 API HTTP 200과 UI 상태를 다시 확인한다. 로컬 검증을 새 Vercel 완료로 표현하지 않는다.
+
+### 수정 배포의 실제 확인
+
+- 원격 수정 SHA `8ca3637289f48721532ae5723120aa507efadf93`, tree `2eb911a2a0a23d11dc379389db5263b0dc394549`가 로컬 통합 tree와 일치한다.
+- Vercel `dpl_Bnxw9FuwLDrScAg1KXjUFAeHWvJ7`, `https://zipnote-k9lertvao-sanda-krs-projects.vercel.app/` READY. `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login` 실제 HTTP 200, private/no-store JSON 확인. 인증되지 않은 요청의 free/disabled 상태가 정상이고 외부 연동을 활성화한 것은 아니다.
+- 실제 브라우저에서 수정본 홈과 가이드 진입 후 이용권 확인 중 상태가 끝나고 생성 준비 중 disabled 버튼이 표시됨을 확인했다. 해당 배포의 검증 시점 error/fatal 로그는 없었다.
+- CI `47780782835` / job `146498968768`: lint·typecheck·90개 단위 테스트·10개 테이블 RLS·build·5개 모듈 회귀 검사 통과. E2E 37개 최초 성공·1개 재시도 성공. 최초 SDK 오류와 상태 선택자 충돌은 재발하지 않았으며 개발 서버 모드의 첫 실행에서 가이드 준비 상태를 5초 안에 찾지 못했다. 컴파일 지연은 가능한 원인이며 로그로 확정하지 않았다.
+- CI의 E2E 실행에 `PLAYWRIGHT_USE_PRODUCTION=true`를 지정해 직전 단계에서 만든 production build로 확인한다. 앱 동작·의존성은 변경하지 않는다. 최종 CI와 Ops 저장 결과는 PR #8 및 OPS-24에 연결한다.

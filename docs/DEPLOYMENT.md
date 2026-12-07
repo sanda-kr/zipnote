@@ -25,6 +25,8 @@
 - 이 배포의 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login`에서 Firebase Admin → jwks-rsa → jose의 CommonJS/ESM 로딩 오류로 500 응답을 발견했다. 빌드 성공만으로 서버 API 검증을 대체하지 않는다.
 - `transpilePackages: ["firebase-admin"]`로 해당 의존성 체인을 번들링하고, production 빌드 후 `npm run test:runtime`에서 `require(ESM)`을 비활성화한 Node로 5개 인증·권한 API 모듈을 로드한다. CI에도 같은 회귀 검사를 추가했다. 실제 배포 API 응답까지 확인한 최종 SHA·URL·CI 결과는 PR #8과 [OPS-24](https://github.com/sanda-kr/sanda-ops/blob/main/docs/tasks/OPS-24-zipnote-monthly-release.md)에 기록한다.
 - 최초 원격 CI는 lint·typecheck·90개 단위 테스트·DB/RLS·build를 통과했고 E2E 38개 중 1개가 재시도 후 통과했다. 앱의 상태 메시지와 Next 개발 표시가 같은 role을 써서 생긴 선택자 충돌을 main 영역으로 한정해 수정했다.
+- 수정 커밋 `8ca3637289f48721532ae5723120aa507efadf93`의 [검토 배포](https://zipnote-k9lertvao-sanda-krs-projects.vercel.app/) `dpl_Bnxw9FuwLDrScAg1KXjUFAeHWvJ7`는 READY다. 실제 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login`이 모두 HTTP 200과 의도한 free/비활성 JSON을 반환했고, 브라우저에서도 가이드의 이용권 조회가 끝나 생성 준비 중 상태가 표시됐다. 검증 시점의 해당 배포 error/fatal 로그는 없었다.
+- [수정본 CI 47780782835](https://github.com/sanda-kr/zipnote/actions/runs/47780782835)는 90개 단위 테스트·10개 테이블 RLS·production build·5개 API 모듈 회귀 검사를 통과했다. E2E는 37개 최초 성공·1개 재시도 성공으로, 개발 서버 모드의 첫 실행에서 가이드 준비 상태를 5초 안에 찾지 못했다. 이후 CI E2E는 이미 빌드한 production 서버를 사용하도록 `PLAYWRIGHT_USE_PRODUCTION=true`를 지정한다. 애플리케이션 코드는 바꾸지 않으며 최종 CI 결과는 PR #8에서 확인한다.
 - 운영 main은 `cbc05d9b292b118021889f722daafecd880bbea0`이며, 이 개편 검토 배포를 운영 도메인 전환으로 표현하지 않는다. 실제 AI 생성·PG·고객 메일 발송은 여전히 비활성이다.
 
 ## 배포 대상
