@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "start": "2026-12-07",
   "end": "2027-01-03",
   "entries": [
@@ -1004,301 +1004,6 @@
       ]
     },
     {
-      "id": "d652b939241283d8",
-      "name": "서울가좌,휘경 행복주택 예비입주자 모집공고",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "kind": "공공임대",
-      "region": "서울",
-      "published": "2026-11-30",
-      "profile": {
-        "sites": [
-          {
-            "name": "서울가좌역 행복주택",
-            "address": "서울특별시 마포구 성암로 28(성산동,가좌행복주택) 일원 서울가좌 행복주택",
-            "homes": "362",
-            "move": "2020.12",
-            "units": [
-              {
-                "name": "16형(대학생)",
-                "area": 16.19,
-                "count": 100
-              },
-              {
-                "name": "16형(청년)",
-                "area": 16.19,
-                "count": 30
-              },
-              {
-                "name": "29형(주거급여)",
-                "area": 29.66,
-                "count": 20
-              },
-              {
-                "name": "36형(신혼부부)",
-                "area": 36.39,
-                "count": 30
-              }
-            ],
-            "places": [
-              {
-                "name": "서울성서초등학교",
-                "category": "학교",
-                "sub": "초등학교",
-                "address": "서울특별시 마포구 성산동 31-1",
-                "lat": 37.56059575,
-                "lon": 126.9109242,
-                "date": "2026-10-01"
-              },
-              {
-                "name": "서울성원초등학교",
-                "category": "학교",
-                "sub": "초등학교",
-                "address": "서울특별시 마포구 성산동 175-1",
-                "lat": 37.56698252,
-                "lon": 126.9050853,
-                "date": "2026-10-01"
-              },
-              {
-                "name": "서울중동초등학교",
-                "category": "학교",
-                "sub": "초등학교",
-                "address": "서울특별시 마포구 성산동 94-1",
-                "lat": 37.56641061,
-                "lon": 126.9117752,
-                "date": "2026-10-01"
-              },
-              {
-                "name": "다솜어린이공원",
-                "category": "공원",
-                "sub": "어린이공원",
-                "address": "서울특별시 마포구 성산동 113-2",
-                "lat": 37.562273,
-                "lon": 126.915497,
-                "date": "2025-12-03"
-              },
-              {
-                "name": "뒤뜰어린이공원",
-                "category": "공원",
-                "sub": "어린이공원",
-                "address": "서울특별시 마포구 성산동 588-8",
-                "lat": 37.563171,
-                "lon": 126.909337,
-                "date": "2025-12-03"
-              },
-              {
-                "name": "샛터공원",
-                "category": "공원",
-                "sub": "근린공원",
-                "address": "서울특별시 마포구 성산동 200-326 등 19필지",
-                "lat": 37.566196,
-                "lon": 126.906188,
-                "date": "2025-12-03"
-              },
-              {
-                "name": "마포구청",
-                "category": "전철역",
-                "sub": "서울 도시철도 6호선",
-                "address": "서울특별시 마포구 월드컵로 지하190 (성산동)",
-                "lat": 37.56350657,
-                "lon": 126.9031935,
-                "date": "2021-04-09"
-              },
-              {
-                "name": "월드컵경기장",
-                "category": "전철역",
-                "sub": "서울 도시철도 6호선",
-                "address": "서울특별시 마포구 월드컵로 지하240 (성산동)",
-                "lat": 37.56938269,
-                "lon": 126.8990612,
-                "date": "2021-04-09"
-              }
-            ]
-          },
-          {
-            "name": "서울휘경 행복주택",
-            "address": "서울특별시 동대문구 장안벚꽃로 317(휘경동,서울휘경 행복 아파트)",
-            "homes": "200",
-            "move": "2021.07",
-            "units": [
-              {
-                "name": "14A(대학생)",
-                "area": 14.97,
-                "count": 100
-              },
-              {
-                "name": "14B(대학생)",
-                "area": 14.97,
-                "count": 20
-              }
-            ],
-            "places": [
-              {
-                "name": "서울반도체고등학교",
-                "category": "학교",
-                "sub": "고등학교",
-                "address": "서울특별시 동대문구 휘경동 49-327",
-                "lat": 37.58521558,
-                "lon": 127.0697283,
-                "date": "2026-10-01"
-              },
-              {
-                "name": "서울휘경초등학교",
-                "category": "학교",
-                "sub": "초등학교",
-                "address": "서울특별시 동대문구 휘경동 302-2",
-                "lat": 37.58573583,
-                "lon": 127.0582142,
-                "date": "2026-10-01"
-              },
-              {
-                "name": "서울휘봉초등학교",
-                "category": "학교",
-                "sub": "초등학교",
-                "address": "서울특별시 동대문구 휘경동 49-27",
-                "lat": 37.58567641,
-                "lon": 127.0700416,
-                "date": "2026-10-01"
-              },
-              {
-                "name": "내길",
-                "category": "공원",
-                "sub": "소공원",
-                "address": "서울특별시 동대문구 휘경동 368-4",
-                "lat": 37.59029026,
-                "lon": 127.0650995,
-                "date": "2026-06-18"
-              },
-              {
-                "name": "아름",
-                "category": "공원",
-                "sub": "어린이공원",
-                "address": "서울특별시 동대문구 휘경동 43-275",
-                "lat": 37.5868279,
-                "lon": 127.0693157,
-                "date": "2026-06-18"
-              },
-              {
-                "name": "진달래",
-                "category": "공원",
-                "sub": "어린이공원",
-                "address": "서울특별시 동대문구 휘경동 49-384",
-                "lat": 37.58449851,
-                "lon": 127.0686626,
-                "date": "2026-06-18"
-              }
-            ]
-          }
-        ],
-        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69619489",
-        "compare": [
-          {
-            "locality": "서울가좌역 행복주택 · 성산동 / 전용면적 차이 3㎡ 이내",
-            "checked": "2026-12-08",
-            "url": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
-            "contracts": [
-              {
-                "name": "가좌행복주택",
-                "area": 36.39,
-                "day": "2026-12-02",
-                "floor": "9층",
-                "kind": "월세",
-                "price": "보증금 1억 695만 원 / 월 20만 원"
-              },
-              {
-                "name": "가좌행복주택",
-                "area": 16.19,
-                "day": "2026-12-02",
-                "floor": "9층",
-                "kind": "월세",
-                "price": "보증금 3,960만 원 / 월 17만 원"
-              },
-              {
-                "name": "가좌행복주택",
-                "area": 16.19,
-                "day": "2026-12-02",
-                "floor": "5층",
-                "kind": "월세",
-                "price": "보증금 5,240만 원 / 월 7만 원"
-              },
-              {
-                "name": "블룸에비뉴",
-                "area": 30.922,
-                "day": "2026-11-27",
-                "floor": "6층",
-                "kind": "월세",
-                "price": "보증금 1억 8,800만 원 / 월 59만 원"
-              }
-            ]
-          },
-          {
-            "locality": "서울휘경 행복주택 · 휘경동 / 전용면적 차이 3㎡ 이내",
-            "checked": "2026-12-08",
-            "url": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
-            "contracts": [
-              {
-                "name": "이문휘경지웰에스테이트",
-                "area": 14.144,
-                "day": "2026-12-04",
-                "floor": "10층",
-                "kind": "월세",
-                "price": "보증금 1,000만 원 / 월 77만 원"
-              },
-              {
-                "name": "이문휘경지웰에스테이트",
-                "area": 14.144,
-                "day": "2026-11-27",
-                "floor": "17층",
-                "kind": "월세",
-                "price": "보증금 1억 3,000만 원 / 월 20만 원"
-              },
-              {
-                "name": "이문휘경지웰에스테이트",
-                "area": 14.144,
-                "day": "2026-11-26",
-                "floor": "6층",
-                "kind": "월세",
-                "price": "보증금 1억 5,400만 원 / 월 8만 원"
-              },
-              {
-                "name": "이문휘경지웰에스테이트",
-                "area": 14.144,
-                "day": "2026-11-21",
-                "floor": "6층",
-                "kind": "월세",
-                "price": "보증금 1억 5,400만 원 / 월 8만 원"
-              }
-            ]
-          }
-        ],
-        "rentTable": {
-          "pages": [
-            2
-          ],
-          "verifiedPairs": 7,
-          "low": {
-            "deposit": 36040000,
-            "rent": 150160,
-            "page": 2
-          },
-          "high": {
-            "deposit": 94800000,
-            "rent": 395000,
-            "page": 2
-          }
-        }
-      },
-      "stages": [
-        {
-          "name": "서울가좌,휘경 행복주택 예비입주자 모집공고(2026.11.30)",
-          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-          "published": "2026-11-30",
-          "start": "2026-12-14",
-          "end": "2026-12-15",
-          "type": "LH 주거 모집"
-        }
-      ]
-    },
-    {
       "id": "caae487292a7f91f",
       "name": "하남풍산3단지 국민임대 예비입주자 모집",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
@@ -1961,6 +1666,120 @@
           "published": "2026-12-04",
           "start": "2026-12-22",
           "end": "2026-12-22",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "67be8c019332897c",
+      "name": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "공공임대",
+      "region": "강원",
+      "published": "2026-12-08",
+      "profile": {
+        "sites": [
+          {
+            "name": "동해천곡5",
+            "address": "강원특별자치도 동해시 동굴로 15(천곡동,동해천곡주공5차아파트)",
+            "homes": "803",
+            "move": "1994.12",
+            "units": [
+              {
+                "name": "16평(503동)",
+                "area": 37.67,
+                "count": 50
+              },
+              {
+                "name": "20평(504~507동)",
+                "area": 49.69,
+                "count": 100
+              }
+            ],
+            "places": [
+              {
+                "name": "동해삼육고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "강원특별자치도 동해시 천곡동 566-3",
+                "lat": 37.52207648,
+                "lon": 129.0997495,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "동해삼육중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "강원특별자치도 동해시 천곡동 566-3",
+                "lat": 37.5220721,
+                "lon": 129.0997495,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "동해삼육초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "강원특별자치도 동해시 천곡동 566-3",
+                "lat": 37.5220721,
+                "lon": 129.0997495,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "냉천공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "강원특별자치도 동해시 천곡동 933일원",
+                "lat": 37.51924086,
+                "lon": 129.1192275,
+                "date": "2026-08-10"
+              },
+              {
+                "name": "용정공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "강원특별자치도 동해시 천곡동 산16-1일원",
+                "lat": 37.51257845,
+                "lon": 129.1110402,
+                "date": "2026-08-10"
+              },
+              {
+                "name": "천곡10호공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "강원특별자치도 동해시 천곡동 1036일원",
+                "lat": 37.5188733,
+                "lon": 129.113317,
+                "date": "2026-08-10"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761258",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 11260000,
+            "rent": 212190,
+            "page": 3
+          },
+          "high": {
+            "deposit": 14689000,
+            "rent": 247830,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+          "published": "2026-12-08",
+          "start": "2026-12-29",
+          "end": "2026-12-30",
           "type": "LH 주거 모집"
         }
       ]
