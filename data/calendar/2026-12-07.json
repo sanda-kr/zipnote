@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "start": "2026-12-07",
   "end": "2027-01-03",
   "entries": [
@@ -1171,6 +1171,179 @@
           "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
           "published": "2026-12-03",
           "start": "2026-12-18",
+          "end": "2026-12-23",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "3cfc099ded824863",
+      "name": "2026 하남시 장기전세 예비입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "kind": "공공임대",
+      "region": "경기",
+      "published": "2026-12-10",
+      "profile": {
+        "sites": [
+          {
+            "name": "하남감일 B1BL 장기전세",
+            "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
+            "homes": "307",
+            "move": "2021.05",
+            "units": [
+              {
+                "name": "74형",
+                "area": 74.93,
+                "count": 15
+              },
+              {
+                "name": "84형",
+                "area": 84.95,
+                "count": 5
+              }
+            ],
+            "places": [
+              {
+                "name": "감일백제중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 하남시 감일동 459-5",
+                "lat": 37.50986274,
+                "lon": 127.1509199,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "서부초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 감일동 14-8",
+                "lat": 37.51574263,
+                "lon": 127.1620385,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "신우초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 감일동 532",
+                "lat": 37.5108164,
+                "lon": 127.1611646,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "능안 근린공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경기도 하남시 감일동 504",
+                "lat": 37.51009736,
+                "lon": 127.1529834,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "벌말천 수변공원(수변2호공원)",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "경기도 하남시 감일동 536",
+                "lat": 37.51052186,
+                "lon": 127.1627976,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "으뜸소공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경기도 하남시 감일동 448-1",
+                "lat": 37.51047013,
+                "lon": 127.1515202,
+                "date": "2025-12-18"
+              }
+            ]
+          },
+          {
+            "name": "하남미사 A26BL 장기전세",
+            "address": "경기도 하남시 미사강변중앙로 100(풍산동) 하남미사A26BL",
+            "homes": "588",
+            "move": "",
+            "units": [
+              {
+                "name": "51형",
+                "area": 51.37,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "청아초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 풍산동 561",
+                "lat": 37.55870172,
+                "lon": 127.1941911,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "한홀중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 하남시 풍산동 537-1",
+                "lat": 37.55462951,
+                "lon": 127.1913935,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "한홀초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 풍산동 483",
+                "lat": 37.55637026,
+                "lon": 127.1853152,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "느티나무 공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경기도 하남시 풍산동 484",
+                "lat": 37.55563836,
+                "lon": 127.1850578,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "미사 수변 12호 공원",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "경기도 하남시 풍산동 538",
+                "lat": 37.55626589,
+                "lon": 127.1904409,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "미사 수변 13호 공원",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "경기도 하남시 풍산동 584",
+                "lat": 37.5510559,
+                "lon": 127.1899443,
+                "date": "2025-12-18"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867281",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 0
+        }
+      },
+      "stages": [
+        {
+          "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+          "published": "2026-12-10",
+          "start": "2026-12-21",
           "end": "2026-12-23",
           "type": "LH 주거 모집"
         }
