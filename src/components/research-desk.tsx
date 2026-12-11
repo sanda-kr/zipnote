@@ -331,7 +331,7 @@ export function ResearchDesk({
             {gate && (
               <p className="hint" role="status">
                 두 번째 후보부터 세 곳을 나란히 볼 수 있어요.{" "}
-                <Link href="/pro#access">7일 무료 체험 →</Link>
+                <Link href="/pro#access">1개월 무료 체험 →</Link>
               </p>
             )}
           </div>

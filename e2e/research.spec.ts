@@ -3,7 +3,7 @@ test("검색한 단지로 예산을 계산하고 저장, 재방문, 두 번째 �
   page,
 }) => {
   await page.goto("/");
-  await page.getByRole("link", { name: "내 후보 분석하기" }).click();
+  await page.getByRole("link", { name: "내 후보 비교하기" }).click();
   await expect(
     page.getByRole("heading", { name: "내 집 후보 비교" }),
   ).toBeVisible();
@@ -23,9 +23,9 @@ test("검색한 단지로 예산을 계산하고 저장, 재방문, 두 번째 �
   await page
     .getByRole("button", { name: "은마 84㎡대 비교 추가", exact: true })
     .click();
-  await page.getByRole("link", { name: "7일 무료 체험 →" }).click();
+  await page.getByRole("link", { name: "1개월 무료 체험 →" }).click();
   await expect(
-    page.getByRole("button", { name: "7일 무료 체험 시작" }),
+    page.getByRole("button", { name: /무료 체험 시작/ }),
   ).toBeVisible();
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth),

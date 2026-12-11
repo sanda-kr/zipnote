@@ -10,7 +10,9 @@ import { shift } from "@/lib/weekly/dates";
 import { money } from "@/lib/market/seoul";
 import { StructuredData } from "@/components/structured-data";
 import { absoluteUrl, breadcrumbData, pageMetadata } from "@/lib/seo";
+import { ReportChapterHeading, ReportVolumeChart } from "@/components/report-graphics";
 import "../weekly.css";
+import "@/components/report-editorial.css";
 
 export async function generateStaticParams() {
   return (await issues()).map((issue) => ({ issue }));
@@ -93,7 +95,7 @@ export default async function Page({
         citation: [...new Set(d.policy.map((item) => item.url))],
       }} />
       <DeskHeader active="/weekly" />
-      <main id="main-content" className="week-paper">
+      <main id="main-content" className="week-paper report-edition">
         <header className="week-mast">
           <Brand />
           <div className="week-tools">
@@ -102,34 +104,45 @@ export default async function Page({
           </div>
         </header>
         <article>
+          <header className="report-cover week-cover">
+          <div className="report-cover-top"><b>집노트 <span>ZIPNOTE</span></b><span>WEEKLY HOUSING REPORT</span></div>
           <p className="week-label">집노트 월요일판 · {issue} 기준호</p>
-          <h1>한 주의 주택시장</h1>
-          <p className="week-deck">
+          <h1>한 주의<br />주택시장</h1>
+          <p className="week-deck report-cover-subtitle">
             서울 아파트 계약, 정부 주택정책, 대출 예산과 청약 접수 일정을 한
             번에 읽습니다.
           </p>
-          <p className="week-date">
+          <p className="week-date report-cover-date">
             집계 {d.start} ~ {d.end} · 실제 발행 {pub} KST
             {pub !== issue ? " · 소급 작성" : ""}
           </p>
-          <Link className="wk-personal" href="/research">
-            내 관심 단지의 최신 실거래와 자금 차이 비교 →
-          </Link>
+          <dl className="report-cover-stats">
+            <div><dt>지난주 서울 일반 매매</dt><dd>{kr(last.n)}<small>건</small></dd><span>계약일 기준 · 신고 추가 가능</span></div>
+            <div><dt>전용 84㎡대 계약</dt><dd>{kr(last.band)}<small>건</small></dd><span>전용 84㎡ 이상 85㎡ 미만</span></div>
+            <div><dt>한국은행 기준금리</dt><dd>{current.value.toFixed(2)}<small>%</small></dd><span>{current.day} 결정 · 주 마감일 기준</span></div>
+          </dl>
           <nav className="week-contents" aria-label="이 호의 목차">
             {[
-              ["market", "실거래"],
-              ["areas", "지역 비교"],
-              ["national", "전국 시세"],
-              ["rates", "금리"],
-              ["policy", "정부 발표"],
-              ["apply", "청약 일정"],
-            ].map(([k, v]) => (
+              ["market", "실거래", "01"],
+              ["areas", "지역 비교", "02"],
+              ["national", "전국 시세", "03"],
+              ["rates", "금리", "04"],
+              ["policy", "정부 발표", "05"],
+              ["apply", "청약 일정", "06"],
+            ].filter(([k]) => k !== "national" || book).map(([k, v, number]) => (
               <a key={k} href={"#" + k}>
-                {v}
+                <span>{number}</span>{v}
               </a>
             ))}
           </nav>
+          <p className="week-cover-guide">계약일·발표일·접수일을 구분하고,<br />숫자 옆에 자료의 범위와 공식 출처를 남깁니다.</p>
+          <div className="report-cover-bottom"><span>PUBLIC DATA · INDEPENDENT RESEARCH</span><span>{issue.replaceAll("-", ".")}</span></div>
+          </header>
+          <Link className="wk-personal" href="/research">
+            내 관심 단지의 최신 실거래와 자금 차이 비교 →
+          </Link>
           <section className="week-lead">
+            <p className="report-eyebrow">KEY FINDINGS</p>
             <h2>이번 호에서 먼저 볼 세 가지</h2>
             <p>
               <b>매매</b> {md(last.start)}~{md(last.end)} 계약분 중 서울시
@@ -151,17 +164,22 @@ export default async function Page({
               같은 단지라도 신청일이 다를 수 있습니다.
             </p>
           </section>
-          <section id="market">
-            <p className="week-label">계약일 기준 · 서울 아파트</p>
-            <h2>최근 12주, 얼마나 거래됐나</h2>
+          <section id="market" className="week-chapter">
+            <ReportChapterHeading number="01" eyebrow="SEOUL APARTMENT TRANSACTIONS" title="최근 12주, 얼마나 거래됐나" />
             <p>
               직전 주에는 {kr(prev.n)}건이 공개돼 있습니다. 최근 계약은 신고와
               취소가 더 들어옵니다. 아래 막대는 발행 시점까지 확인한 계약
               건수이며, 최근 막대가 짧다는 이유만으로 수요가 줄었다고 판단하기
               어렵습니다.
             </p>
+            <ReportVolumeChart
+              id="weekly-volume"
+              title="그림 1. 서울 아파트 주간 일반 매매 건수"
+              points={d.market.weeks.map((w) => ({ label: md(w.start), value: w.n }))}
+              source={`자료: 서울 열린데이터광장 OA-21275 · ${pub} 발행 시점 고정 집계. 가로축은 계약 주간의 시작일이며, 최근 주는 신고가 추가될 수 있습니다.`}
+            />
             <table>
-              <caption>주별 일반 매매와 전용 84㎡대 거래</caption>
+              <caption>표 1. 주별 일반 매매와 전용 84㎡대 거래 · 단위: 건, 원</caption>
               <thead>
                 <tr>
                   <th>계약 주간</th>
@@ -195,15 +213,15 @@ export default async function Page({
               <a href={d.market.sourceUrl}>서울시 실거래 원본 ↗</a>
             </p>
           </section>
-          <section id="areas">
-            <h2>내가 보는 구는 어떤가</h2>
+          <section id="areas" className="week-chapter">
+            <ReportChapterHeading number="02" eyebrow="DISTRICT COMPARISON" title="내가 보는 구는 어떤가" />
             <p>
               지난 한 주와 앞선 4주의 주당 평균을 같은 표에서 확인하세요. 중앙값
               옆의 건수가 적을수록 단지 한 곳의 거래가 대표값을 크게 움직일 수
               있습니다.
             </p>
             <table>
-              <caption>서울 25개 구 · 지난주 공개 계약 건수 순</caption>
+              <caption>표 2. 서울 25개 구 · 지난주 공개 계약 건수 순</caption>
               <thead>
                 <tr>
                   <th>자치구</th>
@@ -228,7 +246,7 @@ export default async function Page({
               </tbody>
             </table>
             {d.market.examples.length > 0 && (
-              <>
+              <div className="week-examples">
                 <h3>같은 면적대의 실제 계약</h3>
                 <p>
                   최근 계약일부터 자치구당 한 건씩 골랐습니다. 가격을 비교할
@@ -247,13 +265,12 @@ export default async function Page({
                     </li>
                   ))}
                 </ul>
-              </>
+              </div>
             )}
           </section>
           {book && (
-            <section id="national" className="wk-bench">
-              <p className="week-label">전국주택가격동향조사 · {book.period}</p>
-              <h2>서울 밖에서는 집값과 전셋값이 어느 수준일까</h2>
+            <section id="national" className="wk-bench week-chapter">
+              <ReportChapterHeading number="03" eyebrow={`REGIONAL BENCHMARK · ${book.period}`} title="지역별 매매와 전세의 가격 수준" />
               <p>
                 한국부동산원의 같은 조사에서 뽑은 지역별 아파트 중위가격입니다.
                 앞의 서울 표는 그 주에 계약한 집을, 아래 표는 크기와 연식이
@@ -261,7 +278,7 @@ export default async function Page({
               </p>
               <table>
                 <caption>
-                  기준월 {book.period} · 공표 {book.published}
+                  표 3. 기준월 {book.period} · 공표 {book.published}
                 </caption>
                 <thead>
                   <tr>
@@ -290,16 +307,15 @@ export default async function Page({
               </p>
             </section>
           )}
-          <section id="rates">
-            <p className="week-label">자금 계획</p>
-            <h2>기준금리 {current.value.toFixed(2)}%, 내 대출에서 볼 항목</h2>
+          <section id="rates" className="week-chapter">
+            <ReportChapterHeading number="04" eyebrow="FINANCING NOTES" title={<>기준금리 {current.value.toFixed(2)}%,<br />내 대출에서 볼 항목</>} />
             <p>
               한국은행의 결정과 개별 은행 대출의 금리 변경일은 다를 수 있습니다.
               변동형 대출은 다음 재산정일과 기준지표를, 고정형은 고정기간
               종료일을 약정서에서 확인하세요.
             </p>
             <table>
-              <caption>최근 기준금리 결정 · 주 마감일 이전</caption>
+              <caption>표 4. 최근 기준금리 결정 · 주 마감일 이전</caption>
               <thead>
                 <tr>
                   <th>변경일</th>
@@ -322,9 +338,8 @@ export default async function Page({
             </p>
             <a href={d.interest.sourceUrl}>한국은행 기준금리 이력 ↗</a>
           </section>
-          <section id="policy">
-            <p className="week-label">발표일 기준 · 전국</p>
-            <h2>지난주 정부가 발표한 주택정책과 뉴스</h2>
+          <section id="policy" className="week-chapter">
+            <ReportChapterHeading number="05" eyebrow="POLICY & ANNOUNCEMENTS" title="지난주 주택정책과 정부 발표" />
             {d.policy.length === 0 ? (
               <p>
                 이번 검색 범위에서 해당 주에 실을 주택 관련 발표를 확인하지
@@ -351,11 +366,11 @@ export default async function Page({
               ))
             )}
           </section>
-          <section id="apply">
+          <section id="apply" className="week-chapter">
+            <ReportChapterHeading number="06" eyebrow="SUBSCRIPTION CALENDAR" title="이번 주 청약 달력" />
             <p className="week-label">
               {issue} ~ {shift(issue, 6)} · 접수일 기준
             </p>
-            <h2>이번 주 청약 달력</h2>
             <p className="week-note">
               <Link href="/calendar">전체 청약 캘린더 열기 →</Link> · 단지명을
               누르면 공급조건과 주변 시세를 볼 수 있습니다.
@@ -441,7 +456,14 @@ export default async function Page({
               <a href="https://www.applyhome.co.kr/">청약홈 ↗</a>
             </p>
           </section>
-          <footer>
+          <footer className="report-method">
+            <h2>자료와 읽는 기준</h2>
+            <dl>
+              <dt>실거래</dt><dd>서울시 공개 원본의 아파트 일반 매매를 계약일로 집계했습니다. 취소·권리 거래는 제외하고 전용 84㎡ 이상 85㎡ 미만의 중앙값을 함께 표시합니다. 최근 주는 신고가 덜 반영될 수 있습니다.</dd>
+              <dt>지역 통계</dt><dd>한국부동산원 조사 표본의 중위가격과 실제 계약금액은 집계 대상이 다릅니다. 각 표의 기준월·공표일을 확인하세요.</dd>
+              <dt>청약 일정</dt><dd>실제 발행 당시 확인한 공식 공고를 선별했습니다. 접수 가능 여부와 유형별 마감 시각은 최종 정정 공고를 기준으로 확인하세요.</dd>
+            </dl>
+            <div className="report-source-list"><a href={d.market.sourceUrl}>서울시 실거래</a><a href={d.interest.sourceUrl}>한국은행 기준금리</a>{book && <a href={book.source}>한국부동산원 통계</a>}</div>
             <p>
               집노트 월요일판 · 실제 집계와 원문이 확인된 항목만 싣습니다.{" "}
               {d.editor.provider === "ollama" ? "로컬 모델" : "모델"}{" "}

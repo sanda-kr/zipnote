@@ -1,0 +1,5 @@
+.generated-guide-status { max-width: 760px; margin: 40px auto 70px; padding: 40px; border: 1px solid #d8ded9; background: white; color: #23332f; font-size: 16px; line-height: 1.75; }
+.generated-guide-status h1 { font-size: 26px; color: #153f38; }
+.generated-guide-status p { margin: 16px 0; }
+@media (max-width: 720px) { .generated-guide-status { margin: 24px 16px; padding: 24px; } }
+@media print { body:has(.guide-document) .desk-mast, body:has(.guide-document) .desk-foot { display: none !important; } }

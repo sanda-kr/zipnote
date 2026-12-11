@@ -14,22 +14,22 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#f7f5f0",
-          color: "#161616",
+          background: "#f7f5ee",
+          color: "#173e32",
           padding: "62px 70px",
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ display: "flex", justifyContent: "space-between", borderBottom: "2px solid #161616", paddingBottom: 26 }}>
+        <div style={{ display: "flex", justifyContent: "space-between", borderBottom: "2px solid #173e32", paddingBottom: 26 }}>
           <span style={{ fontSize: 34, fontWeight: 700, letterSpacing: 4 }}>ZIPNOTE</span>
-          <span style={{ fontSize: 20 }}>HOUSING RESEARCH</span>
+          <span style={{ fontSize: 20 }}>MONTHLY REGIONAL RESEARCH</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", fontSize: 76, lineHeight: 1.08, fontWeight: 700, letterSpacing: -3 }}>
-          <span>Housing market,</span>
-          <span>in context.</span>
+          <span>Your next neighborhood,</span>
+          <span>in perspective.</span>
         </div>
         <div style={{ display: "flex", borderTop: "1px solid #9c9992", paddingTop: 25, fontSize: 23 }}>
-          Applications · Regional prices · Weekly briefings
+          Monthly reports · Regional comparisons · Research guides
         </div>
       </div>
     ),

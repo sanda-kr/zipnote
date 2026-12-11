@@ -4,6 +4,8 @@ import { briefing, library, searchGroups } from "@/lib/research/library";
 import { districts } from "@/lib/market/seoul";
 import { pageMetadata } from "@/lib/seo";
 import "./research.css";
+import "@/components/report-editorial.css";
+import "./report-personal.css";
 export const metadata = pageMetadata({
   title: "서울 아파트 실거래가 비교 · 내 집 자금 계획",
   description:
@@ -28,7 +30,7 @@ export default async function Page({
   return (
     <>
       <DeskHeader active="/research" />
-      <main id="main-content" className="desk-shell research">
+      <main id="main-content" className="desk-shell research report-edition">
         <header className="research-title">
           <p className="eyebrow">서울 아파트 · 개인 리포트</p>
           <h1>내 집 후보 비교</h1>

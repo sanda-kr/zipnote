@@ -1,6 +1,33 @@
 # 집노트 Vercel 배포
 
-기준일: 2026-12-04
+기준일: 2026-12-07
+
+## 2026-12-07 개편 검토 배포
+
+이번 개편은 `codex/zipnote-proptech-redesign-20261207` 브랜치에서 검토한다. 실제 사용자가 지정한 월 19,800원·월간 지역 리포트·AI 비교 가이드 1크레딧 구성이며, 현재 체험은 Pro 비교 기능 30일이다. 정식 AI 패키지의 체험 모집은 핵심 연결을 완료한 뒤 시작한다.
+
+- 로컬 통합 검사: lint, typecheck, 90개 단위 테스트, 최종 production build(83개 정적 경로) 통과.
+- 최종 변경 후 브라우저 검사: production 빌드에서 데스크톱·모바일 가입/수신변경/삭제, 연구 비교, AI 비활성·재시도, 재로그인 UI/API 경계 16개 통과. 앞선 전체 32개 시나리오도 확인했고 기존 회원 콜백의 production 환경 기대값을 수정해 재검증했다.
+- 실제 Firebase 합성 가입 검사: 소유자 저장·조회, 타인·공개 조회 거절, 30일 고정·재발급 거절, 수신 변경·삭제 확인. 시험 문서와 Auth 계정 정리 완료.
+- 월간 PDF 25개(각 5쪽), 기존 시장 보고서와 주간 보고서의 한글·표·페이지 구분 확인.
+- Firebase 이메일 링크 공급자와 `zipnote-alpha.vercel.app` 승인 도메인 설정 완료. 실제 인증메일 왕복, AI 모델 실행, PG 승인/취소, 월간 발송은 미검증이다.
+
+이전 설정 확인 기록의 Vercel 플랜은 Hobby이며, 이번 재인수 조회에서는 현재 요금제까지 재확인하지 않았다. 상업 운영 전에 [현행 Vercel 약관 §4](https://vercel.com/legal/terms)에 맞는 플랜인지 확인한다. Firebase Spark 이메일 링크 로그인 발송은 [하루 5통](https://firebase.google.com/docs/auth/limits)이며 공개 모집 전에 실제 프로젝트의 인증 처리량을 확보한다.
+
+프로덕션에 `APP_URL`과 별도로 유지관리 인증키·수신해지 서명키를 설정했다. 이 설정만으로 AI·월간 메일·결제가 활성화되지는 않는다. 비밀값은 이 저장소에 보관하지 않는다. 전용 Firebase Admin, 실제 AI 사용 가능 모델/예산, PG, 발신 도메인·키 연결은 아직 필요하다. [출시 검토](LAUNCH-REVIEW.md), [이메일](MONTHLY-EMAIL.md), [결제](BILLING.md), [재로그인](RETURNING-LOGIN.md)을 따른다.
+
+이하 기존 운영 주소·프로젝트 설정은 12월 4일 배포 기반의 기록이다. 코드 push나 검토 배포를 실제 판매 개시로 간주하지 않는다.
+
+### 재인수 후 원격 보존과 검토 배포
+
+- [개편 PR #8](https://github.com/sanda-kr/zipnote/pull/8)에 구현·27개 PDF·폰트·이미지 전체를 보존했다. 첫 원격 커밋은 `56833c1568f5a98bd0b312539f96ae9684881bea`다.
+- 첫 Vercel 검토 배포 `dpl_HjrPAaB4Yu1bV9oRnmjgXDXoXhKQ`는 READY였고 홈·요금·월간 목록·지역 보고서·가이드 예시와 PDF를 확인했다. 390px 모바일 보고서의 가로 넘침도 없었다.
+- 이 배포의 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login`에서 Firebase Admin → jwks-rsa → jose의 CommonJS/ESM 로딩 오류로 500 응답을 발견했다. 빌드 성공만으로 서버 API 검증을 대체하지 않는다.
+- `transpilePackages: ["firebase-admin"]`로 해당 의존성 체인을 번들링하고, production 빌드 후 `npm run test:runtime`에서 `require(ESM)`을 비활성화한 Node로 5개 인증·권한 API 모듈을 로드한다. CI에도 같은 회귀 검사를 추가했다. 실제 배포 API 응답까지 확인한 최종 SHA·URL·CI 결과는 PR #8과 [OPS-24](https://github.com/sanda-kr/sanda-ops/blob/main/docs/tasks/OPS-24-zipnote-monthly-release.md)에 기록한다.
+- 최초 원격 CI는 lint·typecheck·90개 단위 테스트·DB/RLS·build를 통과했고 E2E 38개 중 1개가 재시도 후 통과했다. 앱의 상태 메시지와 Next 개발 표시가 같은 role을 써서 생긴 선택자 충돌을 main 영역으로 한정해 수정했다.
+- 수정 커밋 `8ca3637289f48721532ae5723120aa507efadf93`의 [검토 배포](https://zipnote-k9lertvao-sanda-krs-projects.vercel.app/) `dpl_Bnxw9FuwLDrScAg1KXjUFAeHWvJ7`는 READY다. 실제 `/api/pro/pass`, `/api/pro/guide`, `/api/pro/login`이 모두 HTTP 200과 의도한 free/비활성 JSON을 반환했고, 브라우저에서도 가이드의 이용권 조회가 끝나 생성 준비 중 상태가 표시됐다. 검증 시점의 해당 배포 error/fatal 로그는 없었다.
+- [수정본 CI 47780782835](https://github.com/sanda-kr/zipnote/actions/runs/47780782835)는 90개 단위 테스트·10개 테이블 RLS·production build·5개 API 모듈 회귀 검사를 통과했다. E2E는 37개 최초 성공·1개 재시도 성공으로, 개발 서버 모드의 첫 실행에서 가이드 준비 상태를 5초 안에 찾지 못했다. 이후 CI E2E는 이미 빌드한 production 서버를 사용하도록 `PLAYWRIGHT_USE_PRODUCTION=true`를 지정한다. 애플리케이션 코드는 바꾸지 않으며 최종 CI 결과는 PR #8에서 확인한다.
+- 운영 main은 `cbc05d9b292b118021889f722daafecd880bbea0`이며, 이 개편 검토 배포를 운영 도메인 전환으로 표현하지 않는다. 실제 AI 생성·PG·고객 메일 발송은 여전히 비활성이다.
 
 ## 배포 대상
 
