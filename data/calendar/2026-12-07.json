@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "start": "2026-12-07",
   "end": "2027-01-03",
   "entries": [
@@ -1004,9 +1004,9 @@
       ]
     },
     {
-      "id": "caae487292a7f91f",
+      "id": "45d4dcc9e655e18d",
       "name": "하남풍산3단지 국민임대 예비입주자 모집",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "kind": "공공임대",
       "region": "경기",
       "published": "2026-12-04",
@@ -1082,19 +1082,24 @@
             ]
           }
         ],
-        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763955",
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69896273",
         "compare": [],
         "rentTable": {
           "pages": [
             4
           ],
-          "verifiedPairs": 0
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 25688000,
+            "rent": 219760,
+            "page": 4
+          }
         }
       },
       "stages": [
         {
-          "name": "하남풍산3단지 국민임대 예비입주자 모집",
-          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+          "name": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
           "published": "2026-12-04",
           "start": "2026-12-15",
           "end": "2026-12-16",
