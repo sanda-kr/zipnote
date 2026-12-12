@@ -14,7 +14,7 @@
 
 - 기존 월요일 발행 워커가 한국시간 월요일 08시부터 `data/research/YYYY-MM-DD.json.gz`를 공식 서울시 월 파일에서 생성한다. 12주 계약 원문, 계약일·정확한 면적·층, 원본 SHA-256과 실제 확인시각을 보존한다. 이미 발행한 호는 다시 쓰지 않는다. 앱은 날짜순 보관본으로 현재·이전 호를 비교한다.
 - 집노트 전용 Firebase Spark 프로젝트 `sanda-zipnote`를 SANDA 계정으로 만들었다. 청구 계정 연결 없이 서울 Firestore를 사용한다. 웹 익명 인증은 이용권 생성에만 쓰이고 기존 Supabase 회원과 독립적이다. 체험은 서버 시각으로 7일이다. 256비트 복구코드와 별개로 파생한 주소를 이용권과 관심 의사에 사용한다. 열람 코드는 URL에 넣지 않는다. 고객 요청으로 유효기간이나 등급을 수정할 수 없고 문서 목록 탐색은 차단된다.
-- 발행용 맥에서 `node scripts/research/pilot-stats.mjs`를 실행하면 발급한 이용권 수·현재 가격 관심 수를 집계한다. 정기 점검은 로그인된 운영 맥의 `~/Library/Application Support/SANDA/Zipnote Weekly/pro-metrics.json`에 최신 결과를 기록한다. 기기별 익명 이용권 수로만 해석한다. 발급 수나 구매 의사는 실제 결제 실적이 아니다.
+- 발행용 맥에서 `node scripts/research/pilot-stats.mjs`를 실행하면 발급한 이용권 수·현재 가격 관심 수를 집계한다. 정기 점검은 로그인된 운영 맥의 `~/Library/Application Support/SANDA/Zipnote Weekly/pro-metrics.json`에 최신 결과를 기록한다. 기기별 익명 이용권 수로만 해석한다. 운영 검증으로 만든 이용권은 발행용 맥 전용 폴더의 verification-trial-id에 해당 문서 식별자를 기록하면 집계에서 제외한다. 관심 버튼은 공식 화면에서 해제한 뒤 재조회한다. 발급 수나 구매 의사는 실제 결제 실적이 아니다.
 - 개발 확인은 `npm run lint`, `npm run typecheck`, `npm test`, `npm run test:db`, `npm run build`, `npm run test:e2e`. 개별 원본 산출은 `node --import tsx scripts/research/build.ts YYYY-MM-DD /tmp/report.json.gz`. 클라우드 규칙과 익명 인증 설정은 `pilot/`에 보존한다. 신규 기기에서 복구 시 이용권만 이동하며 예산·단지 저장 기록은 원래 기기에 남는다.
 
 월 파일 전송이 느릴 때 개인 리포트 워커는 월별 최대 75초를 기다린다. 일시적 네트워크·시간초과·기관 서버 오류에는 한 번 재시도하며 모든 월 원본이 검증된 뒤 한 호를 기록한다. 두 번 모두 실패하면 예약 워커가 다음 점검에서 다시 수집한다.
