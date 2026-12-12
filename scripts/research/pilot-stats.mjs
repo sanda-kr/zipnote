@@ -1,11 +1,24 @@
 import {join} from "node:path";
 import {homedir} from "node:os";
-import {writeFileSync,renameSync} from "node:fs";
+import {readFileSync,writeFileSync,renameSync} from "node:fs";
 import {pathToFileURL} from "node:url";
 const project = "sanda-zipnote",
   accountEmail = "official.sanda.kr@gmail.com";
 async function run() {
   const home = homedir();
+  let verificationFilter;
+  try {
+    const file = join(home, "Library/Application Support/SANDA/Zipnote Weekly/verification-trial-id");
+    const id = readFileSync(file, "utf8").trim();
+    if (!/^[a-f0-9]{64}$/.test(id)) throw Error("운영 검증용 문서 식별자를 확인하세요.");
+    verificationFilter = {
+      field: { fieldPath: "__name__" },
+      op: "NOT_EQUAL",
+      value: { referenceValue: "projects/" + project + "/databases/(default)/documents/trials/" + id },
+    };
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+  }
   process.env.XDG_CONFIG_HOME =
     process.env.SANDA_FIREBASE_CONFIG_HOME ||
     join(home, "Library/Application Support/SANDA/settlement-cli");
@@ -48,7 +61,7 @@ async function run() {
     return Number(n);
   }
   const [trials, interested] = await Promise.all([
-    count("trials"),
+    count("trials", verificationFilter),
     count("signals", {
       field: { fieldPath: "enabled" },
       op: "EQUAL",
