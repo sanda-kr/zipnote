@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "start": "2026-12-14",
   "end": "2027-01-10",
   "entries": [
@@ -565,9 +565,9 @@
       ]
     },
     {
-      "id": "3cfc099ded824863",
+      "id": "90c75caaf5076bd7",
       "name": "2026 하남시 장기전세 예비입주자 모집공고",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
       "kind": "공공임대",
       "region": "경기",
       "published": "2026-12-10",
@@ -717,7 +717,7 @@
             ]
           }
         ],
-        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867281",
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69979763",
         "compare": [],
         "rentTable": {
           "pages": [
@@ -729,7 +729,7 @@
       "stages": [
         {
           "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
-          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
           "published": "2026-12-10",
           "start": "2026-12-21",
           "end": "2026-12-23",
@@ -1827,6 +1827,97 @@
           "name": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
           "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
           "published": "2026-12-15",
+          "start": "2027-01-05",
+          "end": "2027-01-08",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "d1378fbaf89ca435",
+      "name": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "kind": "공공임대",
+      "region": "경북",
+      "published": "2026-12-16",
+      "profile": {
+        "sites": [
+          {
+            "name": "김천삼락 1블록 행복주택",
+            "address": "경상북도 김천시 물망골길 71(삼락동,김천삼락엘에이치아파트)",
+            "homes": "410",
+            "move": "2018.12",
+            "units": [
+              {
+                "name": "16A(대학생, 청년)",
+                "area": 16.87,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "금릉초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경상북도 김천시 삼락동 328",
+                "lat": 36.13952427,
+                "lon": 128.0920276,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "김천중앙중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 김천시 삼락동 548",
+                "lat": 36.14144223,
+                "lon": 128.0842226,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "교동택지 2호 공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 김천시 삼락동 1337",
+                "lat": 36.142235,
+                "lon": 128.094744,
+                "date": "2026-05-11"
+              },
+              {
+                "name": "삼락1공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경상북도 김천시 삼락동 1362",
+                "lat": 36.1400122937,
+                "lon": 128.0702715513,
+                "date": "2026-05-11"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934708",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 9860000,
+            "rent": 49300,
+            "page": 3
+          },
+          "high": {
+            "deposit": 10440000,
+            "rent": 52200,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+          "published": "2026-12-16",
           "start": "2027-01-05",
           "end": "2027-01-08",
           "type": "LH 주거 모집"
