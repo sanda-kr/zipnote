@@ -1,0 +1,562 @@
+{
+  "issue": "2026-12-21",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "publishedAt": "2026-12-21T00:03:13.608Z",
+  "market": {
+    "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21275/S/1/datasetView.do",
+    "receipts": [
+      {
+        "period": "202609",
+        "checkedAt": "2026-12-21T00:01:49.104Z",
+        "sha256": "e82ac8a491661e66a83bfefb78428bcd4495ba06174819c0d1af44a1ab5541cb"
+      },
+      {
+        "period": "202610",
+        "checkedAt": "2026-12-21T00:02:12.129Z",
+        "sha256": "cf1d652cdc2add7a04612e68bedb2ae5e662632ef5f6ba58cf5175a7b0746001"
+      },
+      {
+        "period": "202611",
+        "checkedAt": "2026-12-21T00:02:31.434Z",
+        "sha256": "b9174370313c6c14be7ec17fdc2d80f8798bde23c938741ba8e75ad8fb16a2c0"
+      },
+      {
+        "period": "202612",
+        "checkedAt": "2026-12-21T00:02:39.937Z",
+        "sha256": "239083ac87bf0ca4cc24ca0743671c43eb025b3ec5cda23562f1b2b40a3bef0b"
+      }
+    ],
+    "weeks": [
+      {
+        "start": "2026-09-28",
+        "end": "2026-10-04",
+        "n": 908,
+        "band": 279,
+        "median": 105000
+      },
+      {
+        "start": "2026-10-05",
+        "end": "2026-10-11",
+        "n": 1090,
+        "band": 236,
+        "median": 114750
+      },
+      {
+        "start": "2026-10-12",
+        "end": "2026-10-18",
+        "n": 916,
+        "band": 262,
+        "median": 121750
+      },
+      {
+        "start": "2026-10-19",
+        "end": "2026-10-25",
+        "n": 945,
+        "band": 278,
+        "median": 118500
+      },
+      {
+        "start": "2026-10-26",
+        "end": "2026-11-01",
+        "n": 1075,
+        "band": 369,
+        "median": 132000
+      },
+      {
+        "start": "2026-11-02",
+        "end": "2026-11-08",
+        "n": 1001,
+        "band": 280,
+        "median": 121000
+      },
+      {
+        "start": "2026-11-09",
+        "end": "2026-11-15",
+        "n": 910,
+        "band": 261,
+        "median": 125800
+      },
+      {
+        "start": "2026-11-16",
+        "end": "2026-11-22",
+        "n": 762,
+        "band": 200,
+        "median": 125000
+      },
+      {
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "n": 683,
+        "band": 171,
+        "median": 115000
+      },
+      {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "n": 509,
+        "band": 116,
+        "median": 95000
+      },
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-13",
+        "n": 368,
+        "band": 56,
+        "median": 109000
+      },
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "n": 261,
+        "band": 14,
+        "median": 91250
+      }
+    ],
+    "canceled": 1,
+    "rights": 4,
+    "areas": [
+      {
+        "code": "11650",
+        "name": "서초구",
+        "n": 201,
+        "band": 0,
+        "median": null,
+        "prior": 43
+      },
+      {
+        "code": "11500",
+        "name": "강서구",
+        "n": 9,
+        "band": 2,
+        "median": 120750,
+        "prior": 170
+      },
+      {
+        "code": "11320",
+        "name": "도봉구",
+        "n": 7,
+        "band": 3,
+        "median": 73000,
+        "prior": 94
+      },
+      {
+        "code": "11620",
+        "name": "관악구",
+        "n": 6,
+        "band": 1,
+        "median": 90000,
+        "prior": 82
+      },
+      {
+        "code": "11470",
+        "name": "양천구",
+        "n": 5,
+        "band": 2,
+        "median": 74000,
+        "prior": 86
+      },
+      {
+        "code": "11710",
+        "name": "송파구",
+        "n": 4,
+        "band": 1,
+        "median": 275000,
+        "prior": 123
+      },
+      {
+        "code": "11680",
+        "name": "강남구",
+        "n": 3,
+        "band": 0,
+        "median": null,
+        "prior": 89
+      },
+      {
+        "code": "11350",
+        "name": "노원구",
+        "n": 3,
+        "band": 0,
+        "median": null,
+        "prior": 257
+      },
+      {
+        "code": "11230",
+        "name": "동대문구",
+        "n": 3,
+        "band": 1,
+        "median": 70000,
+        "prior": 124
+      },
+      {
+        "code": "11410",
+        "name": "서대문구",
+        "n": 3,
+        "band": 0,
+        "median": null,
+        "prior": 90
+      },
+      {
+        "code": "11290",
+        "name": "성북구",
+        "n": 3,
+        "band": 1,
+        "median": 111500,
+        "prior": 117
+      },
+      {
+        "code": "11380",
+        "name": "은평구",
+        "n": 3,
+        "band": 1,
+        "median": 92500,
+        "prior": 141
+      },
+      {
+        "code": "11740",
+        "name": "강동구",
+        "n": 2,
+        "band": 0,
+        "median": null,
+        "prior": 142
+      },
+      {
+        "code": "11305",
+        "name": "강북구",
+        "n": 2,
+        "band": 0,
+        "median": null,
+        "prior": 62
+      },
+      {
+        "code": "11530",
+        "name": "구로구",
+        "n": 2,
+        "band": 0,
+        "median": null,
+        "prior": 111
+      },
+      {
+        "code": "11560",
+        "name": "영등포구",
+        "n": 2,
+        "band": 0,
+        "median": null,
+        "prior": 82
+      },
+      {
+        "code": "11590",
+        "name": "동작구",
+        "n": 1,
+        "band": 1,
+        "median": 220000,
+        "prior": 36
+      },
+      {
+        "code": "11440",
+        "name": "마포구",
+        "n": 1,
+        "band": 0,
+        "median": null,
+        "prior": 57
+      },
+      {
+        "code": "11200",
+        "name": "성동구",
+        "n": 1,
+        "band": 1,
+        "median": 228500,
+        "prior": 97
+      },
+      {
+        "code": "11215",
+        "name": "광진구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 16
+      },
+      {
+        "code": "11545",
+        "name": "금천구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 181
+      },
+      {
+        "code": "11170",
+        "name": "용산구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 15
+      },
+      {
+        "code": "11110",
+        "name": "종로구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 10
+      },
+      {
+        "code": "11140",
+        "name": "중구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 27
+      },
+      {
+        "code": "11260",
+        "name": "중랑구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 70
+      }
+    ],
+    "examples": [
+      {
+        "day": "2026-12-17",
+        "code": "11620",
+        "name": "한일유앤아이2차",
+        "dong": "남현동",
+        "area": 84.99,
+        "amount": 90000,
+        "floor": 1,
+        "district": "관악구"
+      },
+      {
+        "day": "2026-12-16",
+        "code": "11320",
+        "name": "브라운스톤방학아파트",
+        "dong": "방학동",
+        "area": 84.9,
+        "amount": 73000,
+        "floor": 10,
+        "district": "도봉구"
+      },
+      {
+        "day": "2026-12-16",
+        "code": "11200",
+        "name": "텐즈힐(1단지)",
+        "dong": "하왕십리동",
+        "area": 84.88,
+        "amount": 228500,
+        "floor": 15,
+        "district": "성동구"
+      },
+      {
+        "day": "2026-12-16",
+        "code": "11500",
+        "name": "현대아이파크",
+        "dong": "염창동",
+        "area": 84.84,
+        "amount": 125000,
+        "floor": 13,
+        "district": "강서구"
+      },
+      {
+        "day": "2026-12-15",
+        "code": "11470",
+        "name": "삼정그린뷰",
+        "dong": "신월동",
+        "area": 84.14,
+        "amount": 77000,
+        "floor": 14,
+        "district": "양천구"
+      },
+      {
+        "day": "2026-12-15",
+        "code": "11230",
+        "name": "우성5차에비뉴",
+        "dong": "장안동",
+        "area": 84.17,
+        "amount": 70000,
+        "floor": 3,
+        "district": "동대문구"
+      }
+    ]
+  },
+  "interest": {
+    "sourceUrl": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSecd=00001&menuNo=200643",
+    "changes": [
+      {
+        "day": "2026-11-26",
+        "value": 3.25
+      },
+      {
+        "day": "2026-08-27",
+        "value": 3
+      },
+      {
+        "day": "2026-07-16",
+        "value": 2.75
+      },
+      {
+        "day": "2025-05-29",
+        "value": 2.5
+      },
+      {
+        "day": "2025-02-25",
+        "value": 2.75
+      }
+    ]
+  },
+  "policy": [
+    {
+      "title": "인천 제물포역에 주택 3,497호 첫 삽, 도심 공공주택 복합사업 본격화",
+      "agency": "국토교통부",
+      "day": "2026-12-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794578",
+      "quote": "도심복합사업 최초로 지방공사인 인천도시공사가 주도",
+      "reading": "관심 지구가 공급 계획, 착공, 입주자 모집 중 어느 단계에 있는지 구분해서 보세요.",
+      "summary": null
+    },
+    {
+      "title": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계, '27.1.1일부터 시행",
+      "agency": "국토교통부",
+      "day": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794222",
+      "quote": "안심신탁 임대수익과 주택 연금을 함께 받을 수 있도록 제도를 개선한다",
+      "reading": "발표일과 시행일, 적용 대상이 각각 어떻게 쓰였는지 확인하세요.",
+      "summary": null
+    },
+    {
+      "title": "전입세대정보 온라인 제공, 지방은행까지 확대... 주택담보대출 서류 부담 줄인다.",
+      "agency": "행정안전부",
+      "day": "2026-12-17",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794246",
+      "quote": "고객은 행정복지센터 방문과 서류 제출에 따른 부담을 덜고",
+      "reading": "현장 점검 뒤 확정된 일정이 있다면 사업 주체의 후속 공고에서 확인하세요.",
+      "summary": null
+    },
+    {
+      "title": "2026년 공동주택 우수관리단지 선정",
+      "agency": "국토교통부",
+      "day": "2026-12-20",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794581",
+      "quote": "주요 평가항목은 일반관리, 시설안전･유지관리, 공동체 활성화",
+      "reading": "조사 대상과 기준 시점을 확인해야 관심 지역의 수치와 비교할 수 있습니다.",
+      "summary": null
+    },
+    {
+      "title": "[보도자료] 한성숙 국무총리, 서울 서대문구 주택화재 관련 긴급지시",
+      "agency": "국무조정실",
+      "day": "2026-12-16",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793941",
+      "quote": "가용 소방력과 장비를 총동원하여 화재진압 및 인명구조",
+      "reading": "현장 점검 뒤 확정된 일정이 있다면 사업 주체의 후속 공고에서 확인하세요.",
+      "summary": "서울 서대문구 남가좌동 주택화재와 관련해 소방청에 가용 소방력과 장비 총동원을 지시하고, 관계기관에는 주민대피·구호조치에 만전을 기할 것을 요청했다."
+    }
+  ],
+  "editor": {
+    "provider": "omlx",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp"
+  },
+  "calendar": [
+    {
+      "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "published": "2026-12-10",
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "type": "LH 주거 모집",
+      "profile": {
+        "sites": [
+          {
+            "name": "하남감일 B1BL 장기전세",
+            "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
+            "homes": "307",
+            "move": "2021.05",
+            "units": [
+              {
+                "name": "74형",
+                "area": 74.93,
+                "count": 15
+              },
+              {
+                "name": "84형",
+                "area": 84.95,
+                "count": 5
+              }
+            ]
+          },
+          {
+            "name": "하남미사 A26BL 장기전세",
+            "address": "경기도 하남시 미사강변중앙로 100(풍산동) 하남미사A26BL",
+            "homes": "588",
+            "move": "",
+            "units": [
+              {
+                "name": "51형",
+                "area": 51.37,
+                "count": 30
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69979763"
+      }
+    },
+    {
+      "name": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "published": "2026-12-04",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "LH 주거 모집",
+      "profile": {
+        "sites": [
+          {
+            "name": "구미인의",
+            "address": "경상북도 구미시 인동16길 48-1(진평동,구미인의주공아파트)",
+            "homes": "",
+            "move": "",
+            "units": [
+              {
+                "name": "39",
+                "area": 39.64,
+                "count": 50
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69731860"
+      }
+    },
+    {
+      "name": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "published": "2026-12-14",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "type": "LH 주거 모집",
+      "profile": {
+        "sites": [
+          {
+            "name": "전주평화주공1단지",
+            "address": "전북특별자치도 전주시 완산구 덕적골2길 25(평화동1가,주공아파트)",
+            "homes": "1,650",
+            "move": "1991.10",
+            "units": [
+              {
+                "name": "39.8800",
+                "area": 26.37,
+                "count": 450
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69847087"
+      }
+    }
+  ],
+  "calendarSources": [
+    "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
+    "https://www.xn--3-3u6ey6lv7rsa.kr/kor/CMS/Board/Board.do?mCode=MN023"
+  ],
+  "hasApplyHome": false
+}
