@@ -1,0 +1,1041 @@
+{
+  "checked": "2026-12-21",
+  "start": "2026-12-21",
+  "end": "2027-01-17",
+  "entries": [
+    {
+      "id": "90c75caaf5076bd7",
+      "name": "2026 하남시 장기전세 예비입주자 모집공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "kind": "공공임대",
+      "region": "경기",
+      "published": "2026-12-10",
+      "profile": {
+        "sites": [
+          {
+            "name": "하남감일 B1BL 장기전세",
+            "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
+            "homes": "307",
+            "move": "2021.05",
+            "units": [
+              {
+                "name": "74형",
+                "area": 74.93,
+                "count": 15
+              },
+              {
+                "name": "84형",
+                "area": 84.95,
+                "count": 5
+              }
+            ],
+            "places": [
+              {
+                "name": "감일백제중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 하남시 감일동 459-5",
+                "lat": 37.50986274,
+                "lon": 127.1509199,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "서부초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 감일동 14-8",
+                "lat": 37.51574263,
+                "lon": 127.1620385,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "신우초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 감일동 532",
+                "lat": 37.5108164,
+                "lon": 127.1611646,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "능안 근린공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경기도 하남시 감일동 504",
+                "lat": 37.51009736,
+                "lon": 127.1529834,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "벌말천 수변공원(수변2호공원)",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "경기도 하남시 감일동 536",
+                "lat": 37.51052186,
+                "lon": 127.1627976,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "으뜸소공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경기도 하남시 감일동 448-1",
+                "lat": 37.51047013,
+                "lon": 127.1515202,
+                "date": "2025-12-18"
+              }
+            ]
+          },
+          {
+            "name": "하남미사 A26BL 장기전세",
+            "address": "경기도 하남시 미사강변중앙로 100(풍산동) 하남미사A26BL",
+            "homes": "588",
+            "move": "",
+            "units": [
+              {
+                "name": "51형",
+                "area": 51.37,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "청아초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 풍산동 561",
+                "lat": 37.55870172,
+                "lon": 127.1941911,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "한홀중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 하남시 풍산동 537-1",
+                "lat": 37.55462951,
+                "lon": 127.1913935,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "한홀초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 하남시 풍산동 483",
+                "lat": 37.55637026,
+                "lon": 127.1853152,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "느티나무 공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경기도 하남시 풍산동 484",
+                "lat": 37.55563836,
+                "lon": 127.1850578,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "미사 수변 12호 공원",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "경기도 하남시 풍산동 538",
+                "lat": 37.55626589,
+                "lon": 127.1904409,
+                "date": "2025-12-18"
+              },
+              {
+                "name": "미사 수변 13호 공원",
+                "category": "공원",
+                "sub": "수변공원",
+                "address": "경기도 하남시 풍산동 584",
+                "lat": 37.5510559,
+                "lon": 127.1899443,
+                "date": "2025-12-18"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69979763",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 0
+        }
+      },
+      "stages": [
+        {
+          "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+          "published": "2026-12-10",
+          "start": "2026-12-21",
+          "end": "2026-12-23",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "46797fa703b7b14c",
+      "name": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "공공임대",
+      "region": "경북",
+      "published": "2026-12-04",
+      "profile": {
+        "sites": [
+          {
+            "name": "구미인의",
+            "address": "경상북도 구미시 인동16길 48-1(진평동,구미인의주공아파트)",
+            "homes": "",
+            "move": "",
+            "units": [
+              {
+                "name": "39",
+                "area": 39.64,
+                "count": 50
+              }
+            ],
+            "places": [
+              {
+                "name": "진평중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 구미시 진평동 178",
+                "lat": 36.09501035,
+                "lon": 128.4218139,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "진평초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경상북도 구미시 진평동 1057",
+                "lat": 36.09135257,
+                "lon": 128.4274392,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "공단 소공원(장앤정)",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경상북도 구미시 진평동 644-1",
+                "lat": 36.10169005,
+                "lon": 128.4107912,
+                "date": "2026-04-02"
+              },
+              {
+                "name": "나들이공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 구미시 진평동 1062",
+                "lat": 36.09109291,
+                "lon": 128.4258905,
+                "date": "2026-04-02"
+              },
+              {
+                "name": "동락공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경상북도 구미시 진평동 766",
+                "lat": 36.09945258,
+                "lon": 128.4017511,
+                "date": "2026-04-02"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69731860",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            2
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 14198000,
+            "rent": 136080,
+            "page": 2
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "구미인의 50년 공공임대주택 예비입주자 모집 공고",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+          "published": "2026-12-04",
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "5021d7e43772dd88",
+      "name": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "kind": "공공임대",
+      "region": "전북",
+      "published": "2026-12-14",
+      "profile": {
+        "sites": [
+          {
+            "name": "전주평화주공1단지",
+            "address": "전북특별자치도 전주시 완산구 덕적골2길 25(평화동1가,주공아파트)",
+            "homes": "1,650",
+            "move": "1991.10",
+            "units": [
+              {
+                "name": "39.8800",
+                "area": 26.37,
+                "count": 450
+              }
+            ],
+            "places": []
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69847087",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            1
+          ],
+          "verifiedPairs": 1,
+          "low": {
+            "deposit": 2655000,
+            "rent": 52790,
+            "page": 1
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "전주평화1 영구임대주택 입주자격완화 예비입주자 모집 공고",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021175&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+          "published": "2026-12-14",
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "e6f7c32a9099de37",
+      "name": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "kind": "공공임대",
+      "region": "전남광주",
+      "published": "2026-12-15",
+      "profile": {
+        "sites": [
+          {
+            "name": "광주우산 행복주택",
+            "address": "전남광주통합특별시 광산구 무진대로 246-7(우산동,광주우산 LH 1단지)",
+            "homes": "361",
+            "move": "2019.10",
+            "units": [
+              {
+                "name": "26형(주거급여수급자)",
+                "area": 26.41,
+                "count": 5
+              }
+            ],
+            "places": [
+              {
+                "name": "광산중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "전남광주통합특별시 광산구 우산동 1317",
+                "lat": 35.15914091,
+                "lon": 126.8086801,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "광주자동화설비마이스터고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "전남광주통합특별시 광산구 우산동 1084",
+                "lat": 35.14949252,
+                "lon": 126.8133616,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "송우초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "전남광주통합특별시 광산구 우산동 1593-1",
+                "lat": 35.1588334,
+                "lon": 126.8099458,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "꿈꾸는",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전남광주통합특별시 광산구 우산동 1045-2 (광산 제1지구)",
+                "lat": 35.15496987,
+                "lon": 126.8114957,
+                "date": "2026-07-29"
+              },
+              {
+                "name": "꿈나눔",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전남광주통합특별시 광산구 우산동 1634",
+                "lat": 35.1643575009,
+                "lon": 126.814627409,
+                "date": "2026-07-29"
+              },
+              {
+                "name": "대덕",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전남광주통합특별시 광산구 우산동 1039-1 (광산 제1지구)",
+                "lat": 35.15553223,
+                "lon": 126.8148881,
+                "date": "2026-07-29"
+              }
+            ]
+          },
+          {
+            "name": "광주하남 행복주택",
+            "address": "전남광주통합특별시 광산구 용아로 175-6(우산동,광주하남 LH 천년나무)",
+            "homes": "300",
+            "move": "2019.01",
+            "units": [
+              {
+                "name": "26형(고령자주거약자용)",
+                "area": 26.03,
+                "count": 10
+              },
+              {
+                "name": "26형(주거급여수급자)",
+                "area": 26.03,
+                "count": 10
+              },
+              {
+                "name": "36형(신혼부부계층)",
+                "area": 36.02,
+                "count": 10
+              }
+            ],
+            "places": [
+              {
+                "name": "광산중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "전남광주통합특별시 광산구 우산동 1317",
+                "lat": 35.15914091,
+                "lon": 126.8086801,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "광주자동화설비마이스터고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "전남광주통합특별시 광산구 우산동 1084",
+                "lat": 35.14949252,
+                "lon": 126.8133616,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "송우초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "전남광주통합특별시 광산구 우산동 1593-1",
+                "lat": 35.1588334,
+                "lon": 126.8099458,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "꿈꾸는",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전남광주통합특별시 광산구 우산동 1045-2 (광산 제1지구)",
+                "lat": 35.15496987,
+                "lon": 126.8114957,
+                "date": "2026-07-29"
+              },
+              {
+                "name": "꿈나눔",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전남광주통합특별시 광산구 우산동 1634",
+                "lat": 35.1643575009,
+                "lon": 126.814627409,
+                "date": "2026-07-29"
+              },
+              {
+                "name": "대덕",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "전남광주통합특별시 광산구 우산동 1039-1 (광산 제1지구)",
+                "lat": 35.15553223,
+                "lon": 126.8148881,
+                "date": "2026-07-29"
+              }
+            ]
+          },
+          {
+            "name": "영광단주 행복주택",
+            "address": "전남광주통합특별시 영광군 영광읍 옥당로1길 34 영광단주 행복주택",
+            "homes": "300",
+            "move": "2024.06",
+            "units": [
+              {
+                "name": "26A(주거급여수급자)",
+                "area": 26.98,
+                "count": 10
+              },
+              {
+                "name": "26B(고령자(주거약자용))",
+                "area": 26.98,
+                "count": 5
+              },
+              {
+                "name": "44(신혼부부·한부모가족, 청년)",
+                "area": 44.58,
+                "count": 10
+              }
+            ],
+            "places": [
+              {
+                "name": "영광고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "전남광주통합특별시 영광군 영광읍 녹사리 299",
+                "lat": 35.26616723,
+                "lon": 126.507092,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "영광공업고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "전남광주통합특별시 영광군 영광읍 단주리 560-1",
+                "lat": 35.27959978,
+                "lon": 126.5017441,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "영광옥당중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "전남광주통합특별시 영광군 영광읍 무령리 317-1",
+                "lat": 35.27803334,
+                "lon": 126.5152929,
+                "date": "2026-10-01"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69931847",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            4,
+            5
+          ],
+          "verifiedPairs": 3,
+          "low": {
+            "deposit": 22762000,
+            "rent": 117600,
+            "page": 4
+          },
+          "high": {
+            "deposit": 33160000,
+            "rent": 171320,
+            "page": 4
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+          "published": "2026-12-15",
+          "start": "2026-12-28",
+          "end": "2026-12-29",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "67be8c019332897c",
+      "name": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "공공임대",
+      "region": "강원",
+      "published": "2026-12-08",
+      "profile": {
+        "sites": [
+          {
+            "name": "동해천곡5",
+            "address": "강원특별자치도 동해시 동굴로 15(천곡동,동해천곡주공5차아파트)",
+            "homes": "803",
+            "move": "1994.12",
+            "units": [
+              {
+                "name": "16평(503동)",
+                "area": 37.67,
+                "count": 50
+              },
+              {
+                "name": "20평(504~507동)",
+                "area": 49.69,
+                "count": 100
+              }
+            ],
+            "places": [
+              {
+                "name": "동해삼육고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "강원특별자치도 동해시 천곡동 566-3",
+                "lat": 37.52207648,
+                "lon": 129.0997495,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "동해삼육중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "강원특별자치도 동해시 천곡동 566-3",
+                "lat": 37.5220721,
+                "lon": 129.0997495,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "동해삼육초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "강원특별자치도 동해시 천곡동 566-3",
+                "lat": 37.5220721,
+                "lon": 129.0997495,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "냉천공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "강원특별자치도 동해시 천곡동 933일원",
+                "lat": 37.51924086,
+                "lon": 129.1192275,
+                "date": "2026-08-10"
+              },
+              {
+                "name": "용정공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "강원특별자치도 동해시 천곡동 산16-1일원",
+                "lat": 37.51257845,
+                "lon": 129.1110402,
+                "date": "2026-08-10"
+              },
+              {
+                "name": "천곡10호공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "강원특별자치도 동해시 천곡동 1036일원",
+                "lat": 37.5188733,
+                "lon": 129.113317,
+                "date": "2026-08-10"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761258",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 11260000,
+            "rent": 212190,
+            "page": 3
+          },
+          "high": {
+            "deposit": 14689000,
+            "rent": 247830,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+          "published": "2026-12-08",
+          "start": "2026-12-29",
+          "end": "2026-12-30",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "47e0c554a89f3a70",
+      "name": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "kind": "공공임대",
+      "region": "경북",
+      "published": "2026-12-15",
+      "profile": {
+        "sites": [
+          {
+            "name": "구미송정 행복주택",
+            "address": "경상북도 구미시 박정희로 491(송정동)",
+            "homes": "250",
+            "move": "2024.04",
+            "units": [
+              {
+                "name": "21A(대학생, 청년)",
+                "area": 21.99,
+                "count": 11
+              },
+              {
+                "name": "26A(주거급여수급자)",
+                "area": 26.95,
+                "count": 3
+              },
+              {
+                "name": "26B(고령자-주거약자)",
+                "area": 26.95,
+                "count": 3
+              },
+              {
+                "name": "44A(신혼부부, 한부모가족)",
+                "area": 44.96,
+                "count": 5
+              }
+            ],
+            "places": [
+              {
+                "name": "송정여자중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 구미시 송정동 485-1",
+                "lat": 36.11382632,
+                "lon": 128.3477053,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "송정초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경상북도 구미시 송정동 485",
+                "lat": 36.11400605,
+                "lon": 128.3479355,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "백산공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 구미시 송정동 43",
+                "lat": 36.12085843,
+                "lon": 128.3452358,
+                "date": "2026-04-02"
+              },
+              {
+                "name": "성직공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 구미시 송정동 468",
+                "lat": 36.11588039,
+                "lon": 128.3410349,
+                "date": "2026-04-02"
+              },
+              {
+                "name": "송리공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 구미시 송정동 476",
+                "lat": 36.1156483,
+                "lon": 128.3455535,
+                "date": "2026-04-02"
+              }
+            ]
+          },
+          {
+            "name": "김천평화 행복주택",
+            "address": "경상북도 김천시 평화길 134(평화동,LH김천평화 행복주택)",
+            "homes": "99",
+            "move": "2022.04",
+            "units": [
+              {
+                "name": "22A(대학생, 청년)",
+                "area": 22.69,
+                "count": 11
+              },
+              {
+                "name": "27B(고령자-주거약자)",
+                "area": 27.01,
+                "count": 2
+              },
+              {
+                "name": "44A(신혼부부, 한부모가족)",
+                "area": 44.23,
+                "count": 10
+              }
+            ],
+            "places": [
+              {
+                "name": "공학성의중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 김천시 평화동 406-6",
+                "lat": 36.11961289,
+                "lon": 128.1133186,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "성의여자고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "경상북도 김천시 평화동 406-6",
+                "lat": 36.11961289,
+                "lon": 128.1133186,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "평화 1공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 김천시 평화동 72-42",
+                "lat": 36.127511,
+                "lon": 128.114392,
+                "date": "2026-05-11"
+              }
+            ]
+          },
+          {
+            "name": "김천삼락 1블록 행복주택",
+            "address": "경상북도 김천시 물망골길 71(삼락동,김천삼락엘에이치아파트)",
+            "homes": "410",
+            "move": "2018.12",
+            "units": [
+              {
+                "name": "26A(주거급여수급자)",
+                "area": 26.95,
+                "count": 5
+              }
+            ],
+            "places": [
+              {
+                "name": "금릉초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경상북도 김천시 삼락동 328",
+                "lat": 36.13952427,
+                "lon": 128.0920276,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "김천중앙중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 김천시 삼락동 548",
+                "lat": 36.14144223,
+                "lon": 128.0842226,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "교동택지 2호 공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 김천시 삼락동 1337",
+                "lat": 36.142235,
+                "lon": 128.094744,
+                "date": "2026-05-11"
+              },
+              {
+                "name": "삼락1공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경상북도 김천시 삼락동 1362",
+                "lat": 36.1400122937,
+                "lon": 128.0702715513,
+                "date": "2026-05-11"
+              }
+            ]
+          },
+          {
+            "name": "경북의성 행복주택",
+            "address": "경상북도 의성군 안계면 용기리 484-34",
+            "homes": "98",
+            "move": "2024.12",
+            "units": [
+              {
+                "name": "26A(고령자)",
+                "area": 26.44,
+                "count": 4
+              },
+              {
+                "name": "26A(주거급여수급자)",
+                "area": 26.44,
+                "count": 3
+              },
+              {
+                "name": "26A(청년)",
+                "area": 26.44,
+                "count": 15
+              },
+              {
+                "name": "44A(신혼부부)",
+                "area": 44.78,
+                "count": 3
+              },
+              {
+                "name": "44A-1(고령자-주거약자)",
+                "area": 44.78,
+                "count": 2
+              }
+            ],
+            "places": [
+              {
+                "name": "안계고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "경상북도 의성군 안계면 용기리 810",
+                "lat": 36.38339339,
+                "lon": 128.4339089,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "안계중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 의성군 안계면 용기리 1009-1",
+                "lat": 36.38686212,
+                "lon": 128.4309268,
+                "date": "2026-10-01"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69923631",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 16,
+          "low": {
+            "deposit": 13260000,
+            "rent": 66300,
+            "page": 3
+          },
+          "high": {
+            "deposit": 45000000,
+            "rent": 206250,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+          "published": "2026-12-15",
+          "start": "2027-01-05",
+          "end": "2027-01-08",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "d1378fbaf89ca435",
+      "name": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "kind": "공공임대",
+      "region": "경북",
+      "published": "2026-12-16",
+      "profile": {
+        "sites": [
+          {
+            "name": "김천삼락 1블록 행복주택",
+            "address": "경상북도 김천시 물망골길 71(삼락동,김천삼락엘에이치아파트)",
+            "homes": "410",
+            "move": "2018.12",
+            "units": [
+              {
+                "name": "16A(대학생, 청년)",
+                "area": 16.87,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "금릉초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경상북도 김천시 삼락동 328",
+                "lat": 36.13952427,
+                "lon": 128.0920276,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "김천중앙중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경상북도 김천시 삼락동 548",
+                "lat": 36.14144223,
+                "lon": 128.0842226,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "교동택지 2호 공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경상북도 김천시 삼락동 1337",
+                "lat": 36.142235,
+                "lon": 128.094744,
+                "date": "2026-05-11"
+              },
+              {
+                "name": "삼락1공원",
+                "category": "공원",
+                "sub": "소공원",
+                "address": "경상북도 김천시 삼락동 1362",
+                "lat": 36.1400122937,
+                "lon": 128.0702715513,
+                "date": "2026-05-11"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69934708",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3
+          ],
+          "verifiedPairs": 2,
+          "low": {
+            "deposit": 9860000,
+            "rent": 49300,
+            "page": 3
+          },
+          "high": {
+            "deposit": 10440000,
+            "rent": 52200,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+          "published": "2026-12-16",
+          "start": "2027-01-05",
+          "end": "2027-01-08",
+          "type": "LH 주거 모집"
+        }
+      ]
+    }
+  ]
+}
