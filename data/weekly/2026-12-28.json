@@ -1,0 +1,537 @@
+{
+  "issue": "2026-12-28",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "publishedAt": "2026-12-27T23:00:58.648Z",
+  "market": {
+    "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21275/S/1/datasetView.do",
+    "receipts": [
+      {
+        "period": "202610",
+        "checkedAt": "2026-12-27T23:00:12.441Z",
+        "sha256": "90fdf04cd0118842a84c1d7e58b4157982420ee86fe60d04a86e977f30916644"
+      },
+      {
+        "period": "202611",
+        "checkedAt": "2026-12-27T23:00:23.074Z",
+        "sha256": "d70c0c5c484325208c631971bb45ceb4075e4ec0c1b4656f10dd85e68f199ccc"
+      },
+      {
+        "period": "202612",
+        "checkedAt": "2026-12-27T23:00:32.075Z",
+        "sha256": "8edb166f4e6f965b9eee24c615500b12e35c86773b53a9d014f7378c8a133550"
+      }
+    ],
+    "weeks": [
+      {
+        "start": "2026-10-05",
+        "end": "2026-10-11",
+        "n": 1090,
+        "band": 236,
+        "median": 114750
+      },
+      {
+        "start": "2026-10-12",
+        "end": "2026-10-18",
+        "n": 916,
+        "band": 262,
+        "median": 121750
+      },
+      {
+        "start": "2026-10-19",
+        "end": "2026-10-25",
+        "n": 945,
+        "band": 278,
+        "median": 118500
+      },
+      {
+        "start": "2026-10-26",
+        "end": "2026-11-01",
+        "n": 1076,
+        "band": 369,
+        "median": 134500
+      },
+      {
+        "start": "2026-11-02",
+        "end": "2026-11-08",
+        "n": 1001,
+        "band": 278,
+        "median": 121500
+      },
+      {
+        "start": "2026-11-09",
+        "end": "2026-11-15",
+        "n": 913,
+        "band": 261,
+        "median": 125800
+      },
+      {
+        "start": "2026-11-16",
+        "end": "2026-11-22",
+        "n": 779,
+        "band": 208,
+        "median": 127000
+      },
+      {
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "n": 777,
+        "band": 192,
+        "median": 116750
+      },
+      {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "n": 620,
+        "band": 141,
+        "median": 99000
+      },
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-13",
+        "n": 513,
+        "band": 99,
+        "median": 103000
+      },
+      {
+        "start": "2026-12-14",
+        "end": "2026-12-20",
+        "n": 624,
+        "band": 60,
+        "median": 85000
+      },
+      {
+        "start": "2026-12-21",
+        "end": "2026-12-27",
+        "n": 92,
+        "band": 15,
+        "median": 94000
+      }
+    ],
+    "canceled": 0,
+    "rights": 2,
+    "areas": [
+      {
+        "code": "11410",
+        "name": "서대문구",
+        "n": 41,
+        "band": 0,
+        "median": null,
+        "prior": 71
+      },
+      {
+        "code": "11320",
+        "name": "도봉구",
+        "n": 7,
+        "band": 2,
+        "median": 53850,
+        "prior": 91
+      },
+      {
+        "code": "11545",
+        "name": "금천구",
+        "n": 5,
+        "band": 2,
+        "median": 61900,
+        "prior": 185
+      },
+      {
+        "code": "11230",
+        "name": "동대문구",
+        "n": 5,
+        "band": 0,
+        "median": null,
+        "prior": 196
+      },
+      {
+        "code": "11560",
+        "name": "영등포구",
+        "n": 5,
+        "band": 3,
+        "median": 130000,
+        "prior": 87
+      },
+      {
+        "code": "11740",
+        "name": "강동구",
+        "n": 4,
+        "band": 1,
+        "median": 74000,
+        "prior": 123
+      },
+      {
+        "code": "11500",
+        "name": "강서구",
+        "n": 3,
+        "band": 1,
+        "median": 119000,
+        "prior": 152
+      },
+      {
+        "code": "11530",
+        "name": "구로구",
+        "n": 3,
+        "band": 0,
+        "median": null,
+        "prior": 78
+      },
+      {
+        "code": "11290",
+        "name": "성북구",
+        "n": 3,
+        "band": 2,
+        "median": 125750,
+        "prior": 102
+      },
+      {
+        "code": "11620",
+        "name": "관악구",
+        "n": 2,
+        "band": 1,
+        "median": 85000,
+        "prior": 71
+      },
+      {
+        "code": "11350",
+        "name": "노원구",
+        "n": 2,
+        "band": 1,
+        "median": 70500,
+        "prior": 249
+      },
+      {
+        "code": "11470",
+        "name": "양천구",
+        "n": 2,
+        "band": 1,
+        "median": 127500,
+        "prior": 76
+      },
+      {
+        "code": "11170",
+        "name": "용산구",
+        "n": 2,
+        "band": 1,
+        "median": 240000,
+        "prior": 15
+      },
+      {
+        "code": "11380",
+        "name": "은평구",
+        "n": 2,
+        "band": 0,
+        "median": null,
+        "prior": 135
+      },
+      {
+        "code": "11260",
+        "name": "중랑구",
+        "n": 2,
+        "band": 0,
+        "median": null,
+        "prior": 76
+      },
+      {
+        "code": "11680",
+        "name": "강남구",
+        "n": 1,
+        "band": 0,
+        "median": null,
+        "prior": 79
+      },
+      {
+        "code": "11650",
+        "name": "서초구",
+        "n": 1,
+        "band": 0,
+        "median": null,
+        "prior": 241
+      },
+      {
+        "code": "11110",
+        "name": "종로구",
+        "n": 1,
+        "band": 0,
+        "median": null,
+        "prior": 9
+      },
+      {
+        "code": "11140",
+        "name": "중구",
+        "n": 1,
+        "band": 0,
+        "median": null,
+        "prior": 19
+      },
+      {
+        "code": "11305",
+        "name": "강북구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 51
+      },
+      {
+        "code": "11215",
+        "name": "광진구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 13
+      },
+      {
+        "code": "11590",
+        "name": "동작구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 32
+      },
+      {
+        "code": "11440",
+        "name": "마포구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 181
+      },
+      {
+        "code": "11200",
+        "name": "성동구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 91
+      },
+      {
+        "code": "11710",
+        "name": "송파구",
+        "n": 0,
+        "band": 0,
+        "median": null,
+        "prior": 111
+      }
+    ],
+    "examples": [
+      {
+        "day": "2026-12-24",
+        "code": "11290",
+        "name": "길음뉴타운4단지(e편한세상)",
+        "dong": "길음동",
+        "area": 84.64,
+        "amount": 119000,
+        "floor": 17,
+        "district": "성북구"
+      },
+      {
+        "day": "2026-12-24",
+        "code": "11560",
+        "name": "신대림신동아파밀리에",
+        "dong": "대림동",
+        "area": 84.956,
+        "amount": 94000,
+        "floor": 12,
+        "district": "영등포구"
+      },
+      {
+        "day": "2026-12-23",
+        "code": "11545",
+        "name": "관악산벽산타운5",
+        "dong": "시흥동",
+        "area": 84.97,
+        "amount": 60000,
+        "floor": 5,
+        "district": "금천구"
+      },
+      {
+        "day": "2026-12-23",
+        "code": "11620",
+        "name": "관악산휴먼시아2단지",
+        "dong": "신림동",
+        "area": 84.97,
+        "amount": 85000,
+        "floor": 14,
+        "district": "관악구"
+      },
+      {
+        "day": "2026-12-21",
+        "code": "11170",
+        "name": "대림",
+        "dong": "이촌동",
+        "area": 84.78,
+        "amount": 240000,
+        "floor": 19,
+        "district": "용산구"
+      },
+      {
+        "day": "2026-12-21",
+        "code": "11470",
+        "name": "롯데캐슬",
+        "dong": "신월동",
+        "area": 84.966,
+        "amount": 127500,
+        "floor": 18,
+        "district": "양천구"
+      }
+    ]
+  },
+  "interest": {
+    "sourceUrl": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSecd=00001&menuNo=200643",
+    "changes": [
+      {
+        "day": "2026-11-26",
+        "value": 3.25
+      },
+      {
+        "day": "2026-08-27",
+        "value": 3
+      },
+      {
+        "day": "2026-07-16",
+        "value": 2.75
+      },
+      {
+        "day": "2025-05-29",
+        "value": 2.5
+      },
+      {
+        "day": "2025-02-25",
+        "value": 2.75
+      }
+    ]
+  },
+  "policy": [
+    {
+      "title": "공실 공적임대주택, 입주기준 완화해 무주택자에게 신속히 공급 추진",
+      "agency": "국토교통부",
+      "day": "2026-12-23",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795164",
+      "quote": "3개월 이상 공실은 소득·자산 기준 없이 무주택자에게 공급",
+      "reading": "모집 대상과 접수일은 단지별 입주자 모집공고에서 다시 확인하세요.",
+      "summary": null
+    },
+    {
+      "title": "[보도자료] 제25차 부동산 불법행위 대응협의회",
+      "agency": "국무조정실",
+      "day": "2026-12-22",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795007",
+      "quote": "543건의 위법의심행위(거래 383건)를 적발하여 관계기관에 통보하였다",
+      "reading": "발표일과 시행일, 적용 대상이 각각 어떻게 쓰였는지 확인하세요.",
+      "summary": null
+    }
+  ],
+  "editor": {
+    "provider": "omlx",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp"
+  },
+  "calendar": [
+    {
+      "name": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "published": "2026-12-15",
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "type": "LH 주거 모집",
+      "profile": {
+        "sites": [
+          {
+            "name": "광주우산 행복주택",
+            "address": "전남광주통합특별시 광산구 무진대로 246-7(우산동,광주우산 LH 1단지)",
+            "homes": "361",
+            "move": "2019.10",
+            "units": [
+              {
+                "name": "26형(주거급여수급자)",
+                "area": 26.41,
+                "count": 5
+              }
+            ]
+          },
+          {
+            "name": "광주하남 행복주택",
+            "address": "전남광주통합특별시 광산구 용아로 175-6(우산동,광주하남 LH 천년나무)",
+            "homes": "300",
+            "move": "2019.01",
+            "units": [
+              {
+                "name": "26형(고령자주거약자용)",
+                "area": 26.03,
+                "count": 10
+              },
+              {
+                "name": "26형(주거급여수급자)",
+                "area": 26.03,
+                "count": 10
+              },
+              {
+                "name": "36형(신혼부부계층)",
+                "area": 36.02,
+                "count": 10
+              }
+            ]
+          },
+          {
+            "name": "영광단주 행복주택",
+            "address": "전남광주통합특별시 영광군 영광읍 옥당로1길 34 영광단주 행복주택",
+            "homes": "300",
+            "move": "2024.06",
+            "units": [
+              {
+                "name": "26A(주거급여수급자)",
+                "area": 26.98,
+                "count": 10
+              },
+              {
+                "name": "26B(고령자(주거약자용))",
+                "area": 26.98,
+                "count": 5
+              },
+              {
+                "name": "44(신혼부부·한부모가족, 청년)",
+                "area": 44.58,
+                "count": 10
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69931847"
+      }
+    },
+    {
+      "name": "동해천곡5단지 50년 공공임대 예비입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021167&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "published": "2026-12-08",
+      "start": "2026-12-29",
+      "end": "2026-12-30",
+      "type": "LH 주거 모집",
+      "profile": {
+        "sites": [
+          {
+            "name": "동해천곡5",
+            "address": "강원특별자치도 동해시 동굴로 15(천곡동,동해천곡주공5차아파트)",
+            "homes": "803",
+            "move": "1994.12",
+            "units": [
+              {
+                "name": "16평(503동)",
+                "area": 37.67,
+                "count": 50
+              },
+              {
+                "name": "20평(504~507동)",
+                "area": 49.69,
+                "count": 100
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761258"
+      }
+    }
+  ],
+  "calendarSources": [
+    "https://apply.lh.or.kr/lhapply/apply/sc/list.do?mi=1312",
+    "https://www.xn--3-3u6ey6lv7rsa.kr/kor/CMS/Board/Board.do?mCode=MN023"
+  ],
+  "hasApplyHome": false
+}
