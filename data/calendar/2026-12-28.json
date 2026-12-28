@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "start": "2026-12-28",
   "end": "2027-01-24",
   "entries": [
@@ -825,6 +825,125 @@
           "published": "2026-12-23",
           "start": "2027-01-05",
           "end": "2027-01-07",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "52ba86bcc37e4407",
+      "name": "강원인제 통합공공임대주택 입주자 모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "공공임대",
+      "region": "강원",
+      "published": "2026-12-28",
+      "profile": {
+        "sites": [
+          {
+            "name": "강원인제 통합공공임대주택",
+            "address": "강원특별자치도 인제군 북면 금강로25번길 37",
+            "homes": "65",
+            "move": "2028.02",
+            "units": [
+              {
+                "name": "36A",
+                "area": 36.36,
+                "count": 33
+              },
+              {
+                "name": "36A1",
+                "area": 36.36,
+                "count": 4
+              },
+              {
+                "name": "46A",
+                "area": 46.36,
+                "count": 28
+              }
+            ],
+            "places": [
+              {
+                "name": "용대초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "강원특별자치도 인제군 북면 용대리 1025-1",
+                "lat": 38.19559876,
+                "lon": 128.329394,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "원통고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "강원특별자치도 인제군 북면 원통리 398-1",
+                "lat": 38.12747115,
+                "lon": 128.2129813,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "원통중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "강원특별자치도 인제군 북면 원통리 398-1",
+                "lat": 38.12747115,
+                "lon": 128.2129813,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "원통 제1공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "강원특별자치도 인제군 북면 원통리 789-1",
+                "lat": 38.11842825,
+                "lon": 128.2014556,
+                "date": "2024-12-13"
+              },
+              {
+                "name": "원통 제5공원",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "강원특별자치도 인제군 북면 원통리 1653-1",
+                "lat": 38.1291527,
+                "lon": 128.2200208,
+                "date": "2024-12-13"
+              },
+              {
+                "name": "원통공원(농공단지)",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "강원특별자치도 인제군 북면 원통리 1707",
+                "lat": 38.11629797,
+                "lon": 128.2015633,
+                "date": "2024-12-13"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70106761",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            6
+          ],
+          "verifiedPairs": 12,
+          "low": {
+            "deposit": 9028000,
+            "rent": 82430,
+            "page": 6
+          },
+          "high": {
+            "deposit": 29452000,
+            "rent": 268920,
+            "page": 6
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "강원인제 통합공공임대주택 입주자 모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+          "published": "2026-12-28",
+          "start": "2027-01-18",
+          "end": "2027-01-22",
           "type": "LH 주거 모집"
         }
       ]
