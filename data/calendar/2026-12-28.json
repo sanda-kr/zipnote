@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "start": "2026-12-28",
   "end": "2027-01-24",
   "entries": [
@@ -825,6 +825,117 @@
           "published": "2026-12-23",
           "start": "2027-01-05",
           "end": "2027-01-07",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "224e13d9c7fd1d1c",
+      "name": "문산당동1_(공임50년)예비입주자모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "kind": "LH 모집",
+      "region": "경기",
+      "published": "2026-12-29",
+      "profile": {
+        "sites": [
+          {
+            "name": "문산당동1단지",
+            "address": "경기도 파주시 문산읍 방촌로 1660(주공아파트)",
+            "homes": "567",
+            "move": "2019.02",
+            "units": [
+              {
+                "name": "39",
+                "area": 39.64,
+                "count": 30
+              }
+            ],
+            "places": [
+              {
+                "name": "마정초등학교",
+                "category": "학교",
+                "sub": "초등학교",
+                "address": "경기도 파주시 문산읍 마정리 540",
+                "lat": 37.892258,
+                "lon": 126.7600994,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "문산고등학교",
+                "category": "학교",
+                "sub": "고등학교",
+                "address": "경기도 파주시 문산읍 당동리 149",
+                "lat": 37.86250856,
+                "lon": 126.7760417,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "문산동중학교",
+                "category": "학교",
+                "sub": "중학교",
+                "address": "경기도 파주시 문산읍 당동리 140",
+                "lat": 37.85997082,
+                "lon": 126.7811351,
+                "date": "2026-10-01"
+              },
+              {
+                "name": "당동3근린공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경기도 파주시 문산읍 당동리 907",
+                "lat": 37.86320058,
+                "lon": 126.7808004,
+                "date": "2026-07-13"
+              },
+              {
+                "name": "당동공원",
+                "category": "공원",
+                "sub": "근린공원",
+                "address": "경기도 파주시 문산읍 당동리 884",
+                "lat": 37.86763382,
+                "lon": 126.7785382,
+                "date": "2026-07-13"
+              },
+              {
+                "name": "당동리어린이집",
+                "category": "공원",
+                "sub": "어린이공원",
+                "address": "경기도 파주시 문산읍 당동리 943",
+                "lat": 37.8627359,
+                "lon": 126.7717539,
+                "date": "2026-07-13"
+              },
+              {
+                "name": "문산역",
+                "category": "전철역",
+                "sub": "경의중앙선",
+                "address": "경기도 파주시 문산읍 문산역로 94",
+                "lat": 37.854565,
+                "lon": 126.787531,
+                "date": "2020-12-31"
+              },
+              {
+                "name": "임진강역",
+                "category": "전철역",
+                "sub": "경의중앙선",
+                "address": "경기도 파주시 문산읍 임진각로 115(문산읍)",
+                "lat": 37.888364,
+                "lon": 126.746777,
+                "date": "2020-12-31"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188775",
+        "compare": []
+      },
+      "stages": [
+        {
+          "name": "문산당동1_(공임50년)예비입주자모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+          "published": "2026-12-29",
+          "start": "2027-01-13",
+          "end": "2027-01-14",
           "type": "LH 주거 모집"
         }
       ]
