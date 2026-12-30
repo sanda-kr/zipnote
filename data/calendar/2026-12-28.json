@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "start": "2026-12-28",
   "end": "2027-01-24",
   "entries": [
@@ -825,6 +825,143 @@
           "published": "2026-12-23",
           "start": "2027-01-05",
           "end": "2027-01-07",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "68d4f781be6c0d29",
+      "name": "대구연호 A-2BL 고령자복지 통합공공임대주택 입주자모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021262&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "공공임대",
+      "region": "대구",
+      "published": "2026-12-30",
+      "profile": {
+        "sites": [
+          {
+            "name": "대구연호 A-2블록 통합공공임대",
+            "address": "대구광역시 수성구 이천동 236-1",
+            "homes": "622",
+            "move": "2027.12",
+            "units": [
+              {
+                "name": "31AS",
+                "area": 31.86,
+                "count": 100
+              }
+            ],
+            "places": []
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70206975",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            5
+          ],
+          "verifiedPairs": 6,
+          "low": {
+            "deposit": 13494000,
+            "rent": 108590,
+            "page": 5
+          },
+          "high": {
+            "deposit": 34700000,
+            "rent": 279250,
+            "page": 5
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "대구연호 A-2BL 고령자복지 통합공공임대주택 입주자모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021262&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+          "published": "2026-12-30",
+          "start": "2027-01-12",
+          "end": "2027-01-14",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "fbda8283c6f2aa88",
+      "name": "대구연호 A-3BL 일자리연계형 통합공공임대주택 입주자모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021261&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "공공임대",
+      "region": "대구",
+      "published": "2026-12-30",
+      "profile": {
+        "sites": [
+          {
+            "name": "대구연호 A-3블록 통합공공임대",
+            "address": "대구광역시 수성구 연호동 254-1",
+            "homes": "526",
+            "move": "2027.12",
+            "units": [
+              {
+                "name": "36A",
+                "area": 36.68,
+                "count": 84,
+                "deposit": "3,919,000",
+                "rent": "78,010"
+              },
+              {
+                "name": "46A",
+                "area": 46.89,
+                "count": 116,
+                "deposit": "5,010,000",
+                "rent": "99,730"
+              }
+            ],
+            "places": [
+              {
+                "name": "대공원",
+                "category": "전철역",
+                "sub": "대구 도시철도 2호선",
+                "address": "대구광역시 수성구 달구벌대로 지하2950 (연호동)",
+                "lat": 35.8426754,
+                "lon": 128.6797386,
+                "date": "2021-06-30"
+              },
+              {
+                "name": "연호",
+                "category": "전철역",
+                "sub": "대구 도시철도 2호선",
+                "address": "대구광역시 수성구 달구벌대로 지하2870 (연호동)",
+                "lat": 35.8463606,
+                "lon": 128.6712747,
+                "date": "2021-06-30"
+              }
+            ]
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70206785",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            3,
+            14
+          ],
+          "verifiedPairs": 11,
+          "low": {
+            "deposit": 3919000,
+            "rent": 78010,
+            "page": 14
+          },
+          "high": {
+            "deposit": 51086000,
+            "rent": 411120,
+            "page": 3
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "대구연호 A-3BL 일자리연계형 통합공공임대주택 입주자모집",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021261&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+          "published": "2026-12-30",
+          "start": "2027-01-12",
+          "end": "2027-01-14",
           "type": "LH 주거 모집"
         }
       ]
