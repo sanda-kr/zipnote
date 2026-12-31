@@ -14,9 +14,29 @@ const editions = cache(async () =>
     .sort()
     .reverse(),
 );
-const load = cache(async (f: string): Promise<ResearchBook> =>
-  JSON.parse(gunzipSync(await readFile(path.join(dir, f))).toString()),
-);
+// Only the two immutable, public editions bundled with this deployment.
+// Share in-flight reads on warm instances, never user selections or reports.
+const loaded = new Map<string, Promise<ResearchBook>>();
+async function readBook(f: string): Promise<ResearchBook> {
+  return JSON.parse(gunzipSync(await readFile(path.join(dir, f))).toString());
+}
+const load = cache((f: string) => {
+  if (process.env.NODE_ENV !== "production") return readBook(f);
+  const hit = loaded.get(f);
+  if (hit) return hit;
+  const pending = readBook(f).catch((error) => {
+    loaded.delete(f);
+    throw error;
+  });
+  loaded.set(f, pending);
+  return pending;
+});
+
+export async function latestBook() {
+  const [current] = await editions();
+  return load(current);
+}
+
 export async function library() {
   const files = await editions();
   const [book, prev] = await Promise.all([
@@ -31,27 +51,27 @@ export function searchGroups(
   query: string,
 ) {
   const words = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  return groups
-    .filter(
-      (g) =>
-        (!district || g.code === district) &&
-        words.every((w) =>
-          [districts[g.code], g.dong, g.name, g.band + "㎡"]
-            .join(" ")
-            .toLowerCase()
-            .includes(w),
-        ),
-    )
-    .slice(0, 28)
-    .map((g) => ({
-      id: g.id,
-      code: g.code,
-      dong: g.dong,
-      name: g.name,
-      lot: g.lot,
-      band: g.band,
-      count: g.deals.length,
-    }));
+  const matches: Series[] = [];
+  for (const g of groups) {
+    if (district && g.code !== district) continue;
+    if (words.length) {
+      const label = [districts[g.code], g.dong, g.name, g.band + "㎡"]
+        .join(" ")
+        .toLowerCase();
+      if (!words.every((word) => label.includes(word))) continue;
+    }
+    matches.push(g);
+    if (matches.length === 28) break;
+  }
+  return matches.map((g) => ({
+    id: g.id,
+    code: g.code,
+    dong: g.dong,
+    name: g.name,
+    lot: g.lot,
+    band: g.band,
+    count: g.deals.length,
+  }));
 }
 export async function briefing(ids: string[], noticeId: string | null) {
   const [{ book, prev }, [outlook]] = await Promise.all([

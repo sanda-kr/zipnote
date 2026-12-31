@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { library, searchGroups, briefing } from "@/lib/research/library";
+import { latestBook, searchGroups, briefing } from "@/lib/research/library";
 import { viewer, permit } from "@/lib/research/pass";
 export const dynamic = "force-dynamic";
 const reply = (v: unknown, s = 200) =>
@@ -10,7 +10,7 @@ const reply = (v: unknown, s = 200) =>
 export async function GET(r: NextRequest) {
   const q = r.nextUrl.searchParams;
   if (q.has("q")) {
-    const { book } = await library();
+    const book = await latestBook();
     return reply(
       searchGroups(
         book.groups,
