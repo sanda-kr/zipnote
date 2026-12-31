@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "start": "2026-12-28",
   "end": "2027-01-24",
   "entries": [
@@ -1073,6 +1073,65 @@
           "published": "2026-12-29",
           "start": "2027-01-13",
           "end": "2027-01-14",
+          "type": "LH 주거 모집"
+        }
+      ]
+    },
+    {
+      "id": "64355d43070cf51e",
+      "name": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+      "kind": "공공임대",
+      "region": "전남광주",
+      "published": "2026-12-31",
+      "profile": {
+        "sites": [
+          {
+            "name": "완도중도 통합공공임대",
+            "address": "전남광주통합특별시 완도군 완도읍 중도리 760-1",
+            "homes": "90",
+            "move": "2028.06",
+            "units": [
+              {
+                "name": "31AS",
+                "area": 31.74,
+                "count": 77
+              },
+              {
+                "name": "46AS",
+                "area": 46.9,
+                "count": 13
+              }
+            ],
+            "places": []
+          }
+        ],
+        "pdf": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215143",
+        "compare": [],
+        "rentTable": {
+          "pages": [
+            6
+          ],
+          "verifiedPairs": 12,
+          "low": {
+            "deposit": 8906000,
+            "rent": 128180,
+            "page": 6
+          },
+          "high": {
+            "deposit": 34060000,
+            "rent": 490220,
+            "page": 6
+          }
+        }
+      },
+      "stages": [
+        {
+          "name": "완도중도 통합공공임대(고령자복지주택) 최초 입주자모집(2026.12.31.공고)",
+          "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021214&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+          "published": "2026-12-31",
+          "start": "2027-01-15",
+          "end": "2027-01-20",
           "type": "LH 주거 모집"
         }
       ]
