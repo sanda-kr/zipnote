@@ -130,7 +130,13 @@ export function ResearchDesk({
     if (!ready) return;
     const c = new AbortController();
     let live = true;
-    fetchBrief(ids, notice, c.signal)
+    const matchesFirst =
+      ids.length === first.groups.length &&
+      ids.every((id, i) => id === first.groups[i].id);
+    const result = matchesFirst
+      ? Promise.resolve(first)
+      : fetchBrief(ids, notice, c.signal);
+    result
       .then((v) => {
         if (live) {
           setReport(v);
@@ -147,10 +153,22 @@ export function ResearchDesk({
       live = false;
       c.abort();
     };
-  }, [ready, ids, notice]);
+  }, [ready, ids, notice, first]);
   useEffect(() => {
     const c = new AbortController();
     let live = true;
+    if (query === "" && area === district) {
+      // The server already supplied the default results, including district filters.
+      Promise.resolve().then(() => {
+        if (!live) return;
+        setFound(options);
+        setSearchError(false);
+        setSearching(false);
+      });
+      return () => {
+        live = false;
+      };
+    }
     const timer = setTimeout(() => {
       setSearching(true);
       setSearchError(false);
@@ -180,7 +198,7 @@ export function ResearchDesk({
       c.abort();
       clearTimeout(timer);
     };
-  }, [area, query]);
+  }, [area, query, district, options]);
   const selected = report.groups,
     valid = validBudget(budget),
     settled =
